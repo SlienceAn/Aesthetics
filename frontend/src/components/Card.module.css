@@ -1,0 +1,31 @@
+.card {
+  display: block;
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  text-decoration: none;
+}
+
+a.card:hover {
+  border-color: var(--color-muted);
+}
+
+.card h2 {
+  font-size: 1.25rem;
+}
+
+.card p {
+  margin: 0 0 var(--space-1);
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: calc(var(--radius) / 2);
+}
+
+.credit {
+  font-size: 0.8rem;
+}

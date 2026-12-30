@@ -1,0 +1,21 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: aesthetics
+  datasource:
+    # 預設值對應 docker-compose.yml；正式環境用環境變數覆寫
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/aesthetics}
+    username: ${SPRING_DATASOURCE_USERNAME:aesthetics}
+    password: ${SPRING_DATASOURCE_PASSWORD:aesthetics}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate # 資料表只由 Flyway 管理
+  mvc:
+    problemdetails:
+      enabled: true
+
+springdoc:
+  default-produces-media-type: application/json

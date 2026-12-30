@@ -1,0 +1,32 @@
+# 把 data/ 匯入正式資料庫。啟用方式見 README。
+name: Import data
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/**"]
+
+permissions:
+  contents: read
+
+concurrency: import-data
+
+jobs:
+  import:
+    if: vars.IMPORT_ENABLED == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: scripts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/package-lock.json
+      - run: npm ci
+      - run: npm run import-to-db
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}

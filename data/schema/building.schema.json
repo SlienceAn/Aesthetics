@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Building",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "civilization", "name", "nameEn", "type", "location", "period", "summary"],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 100 },
+    "civilization": { "type": "string", "description": "data/civilizations/ 裡的 slug" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "nameEn": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "type": { "enum": ["monastery", "church", "castle", "palace", "other"] },
+    "location": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "period": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "summary": { "type": "string", "minLength": 1 },
+    "wikidataId": { "type": "string", "pattern": "^Q[1-9][0-9]*$", "maxLength": 20 },
+    "wikipediaTitle": { "type": "string", "minLength": 1, "description": "中文維基百科條目名稱，sync 用" },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url", "alt", "author", "license", "sourceUrl"],
+        "properties": {
+          "url": { "type": "string", "pattern": "^https://" },
+          "alt": { "type": "string", "minLength": 1 },
+          "author": { "type": "string", "minLength": 1 },
+          "license": { "type": "string", "minLength": 1 },
+          "sourceUrl": { "type": "string", "pattern": "^https://" }
+        }
+      }
+    }
+  }
+}
