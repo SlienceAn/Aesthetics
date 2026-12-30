@@ -1,0 +1,23 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: britons
+name: 不列顛人
+nameEn: Britons
+emblem: /aoe2/civs/britons.png
+focus: 步弓兵文明
+bonuses:
+  - 牧羊人工作速度 +25%
+  - 城鎮中心從城堡時代開始木材費用 -50%
+  - 步弓兵在城堡/帝王時代時舍成 +1/+2
+teamBonus: 射箭場工作速度 +10%
+uniqueUnits:
+  - name: 長弓兵
+    nameEn: Longbowman
+    description: 英國特殊步弓兵，擁有出色的射程。擅長對抗步兵。不擅長對抗騎兵和矛兵。
+    icon: /aoe2/units/41.png
+uniqueTechs:
+  - name: 義勇騎兵
+    nameEn: Yeomen
+    description: 弓兵和矛兵系 +1 射程；瞭望台系 +2 攻擊力。
+  - name: 戰狼號
+    nameEn: Warwolf
+    description: 巨型投石機可造成爆炸傷害且更準確。

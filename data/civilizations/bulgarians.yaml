@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: bulgarians
+name: 保加利亞人
+nameEn: Bulgarians
+emblem: /aoe2/civs/bulgarians.png
+focus: 步兵和騎兵文明
+bonuses:
+  - 民兵系單位升級免費
+  - 兵工廠和攻城器製造所科技食物費用 -50%
+  - 城鎮中心石料費用 -50%
+  - 城堡時代可建造營壘
+teamBonus: 兵工廠工作速度 +80%
+uniqueUnits:
+  - name: 保加利亞騎兵
+    nameEn: Konnik
+    description: 保加利亞獨特重裝騎兵，被擊倒後會以步兵身分繼續戰鬥。擅於對付步兵和騎兵。不擅於對付長槍兵系和僧侶。
+    icon: /aoe2/units/249.png
+  - name: 保加利亞騎兵
+    nameEn: Konnik
+    description: 保加利亞獨特重裝騎兵，被擊倒後會以步兵身分繼續戰鬥。擅於對付步兵和騎兵。不擅於對付長槍兵系和僧侶。
+    icon: /aoe2/units/249.png
+uniqueTechs:
+  - name: 馬鐙
+    nameEn: Stirrups
+    description: 騎兵攻擊速度 +33%。
+  - name: 協議
+    nameEn: Bagains
+    description: 民兵系近程護甲 +5。

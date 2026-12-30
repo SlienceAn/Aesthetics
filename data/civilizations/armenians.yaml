@@ -1,0 +1,29 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: armenians
+name: 亞美尼亞人
+nameEn: Armenians
+emblem: /aoe2/civs/armenians.png
+focus: 步兵和海軍文明
+bonuses:
+  - 騾車成本 -25%
+  - 騾車科技效果 +40%
+  - 可提前一個時代使用長槍兵和民兵系單位的升級 (裝甲步兵除外)
+  - 首座強化教堂獲得免費聖物
+  - 戰船系單位和德羅蒙戰艦發射額外弩箭
+teamBonus: 步兵視野 +2
+uniqueUnits:
+  - name: 複合弓箭手
+    nameEn: Composite Bowman
+    description: 亞美尼亞特殊步弓兵單位，能無視護甲造成傷害。擅長對抗步兵與騎兵。不擅長對抗弓兵和攻城武器。
+    icon: /aoe2/units/407.png
+  - name: 戰鬥祭司
+    nameEn: Warrior Priest
+    description: 亞美尼亞特殊修道院步兵，能治療友方單位。能收集聖物並攜帶到修道院。擅長對抗步兵。不擅長對抗偵察騎兵系單位和弓兵單位。
+    icon: /aoe2/units/409.png
+uniqueTechs:
+  - name: 奇里乞亞艦隊
+    nameEn: Cilician Fleet
+    description: 爆破船爆炸半徑 +20%；戰船系和德羅蒙戰艦射程 +1 。
+  - name: 費雷特斯
+    nameEn: Fereters
+    description: 除長槍兵系外，所有步兵生命值 +30、戰鬥祭司治療速度 +100%。

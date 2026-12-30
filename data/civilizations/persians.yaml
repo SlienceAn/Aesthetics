@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: persians
+name: 波斯人
+nameEn: Persians
+emblem: /aoe2/civs/persians.png
+focus: 騎兵文明
+bonuses:
+  - 開始時木材 +50 和食物 +50
+  - 城鎮中心和碼頭生命值 +100%，在黑暗/封建/城堡/帝王時代工作速度提升 +5/10/15/20%
+  - 城堡時代可使用安息人戰術
+  - 可以在帝王時代建造商隊旅館
+teamBonus: 騎士系單位對遠程士兵攻擊 +2
+uniqueUnits:
+  - name: 薩瓦爾
+    nameEn: Savar
+    description: 波斯的特殊全能重裝騎兵單位。非常擅長對抗遠程士兵。不擅長對抗長槍兵系單位、駱駝騎兵和僧侶。
+    icon: /aoe2/units/410.png
+  - name: 戰象
+    nameEn: War Elephant
+    description: 能造成踐踏傷害的波斯獨特騎兵。擅長對抗建築物和近距離的單位。不擅長對抗矛兵陣線和僧侶。
+    icon: /aoe2/units/43.png
+uniqueTechs:
+  - name: 波斯弓兵
+    nameEn: Kamandaran
+    description: 生產弓兵系消耗額外木材，而不消耗黃金。
+  - name: 城堡
+    nameEn: Citadels
+    description: 城堡 +4 攻擊力、對衝撞車 +3 攻擊力、對步兵 +3 攻擊力，並受到 -25% 額外傷害。

@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: poles
+name: 波蘭人
+nameEn: Poles
+emblem: /aoe2/civs/poles.png
+focus: 騎兵文明
+bonuses:
+  - 大莊園取代磨坊
+  - 村民在封建/城堡/帝王時代時能恢復 10/15/20 生命值
+  - 石礦工除了產生石料外還產生黃金
+  - 品種和偵查騎兵系單位升級食物花費 -50%
+teamBonus: 偵察騎兵對抗遠程士兵時攻擊 +1
+uniqueUnits:
+  - name: 波蘭翼騎兵
+    nameEn: Winged Hussar
+    description: 波蘭和立陶宛的獨特快速騎兵，用於偵察和突襲。抵抗招降。對修道院單位具有強勢的攻擊力。對長槍兵系和駱駝騎兵較為弱勢。
+    icon: /aoe2/units/371.png
+  - name: 奧布奇戰錘兵
+    nameEn: Obuch
+    description: 波蘭的獨特步兵單位，會撕裂與其戰鬥之單位的護甲。擅長對付建築、騎兵和步兵。不擅長對付弓兵單位和火槍手。
+    icon: /aoe2/units/369.png
+uniqueTechs:
+  - name: 貴族特權
+    nameEn: Szlachta Privileges
+    description: 騎士系黃金成本 -60%。
+  - name: 列克提克遺產
+    nameEn: Lechitic Legacy
+    description: 偵察騎兵系可造成踐踏傷害。

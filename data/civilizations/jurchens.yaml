@@ -1,0 +1,29 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: jurchens
+name: 女真人
+nameEn: Jurchens
+emblem: /aoe2/civs/jurchens.png
+focus: 騎兵與火藥文明
+bonuses:
+  - 狩獵動物與家畜的食物不會腐敗
+  - 封建時代開始，騎乘單位與火矛兵的攻擊速度+25%
+  - 城堡時代就能研發攻城工程師
+  - 攻城與防禦工事的升級木材成本-75%，研究速度+100%
+  - 單位受到的友軍誤傷傷害-50%
+teamBonus: 火藥單位視野+2
+uniqueUnits:
+  - name: 擲彈兵
+    nameEn: Grenadier
+    description: 女真特殊火藥單位，可進行範圍性的遠程攻擊，但無法近距離作戰。克制步兵和密集的一大群單位。不擅長對付遠程單位和近距離作戰的單位。
+    icon: /aoe2/units/462.png
+  - name: 鐵浮屠
+    nameEn: Iron Pagoda
+    description: 女真特殊重騎兵，配有堅固的護甲，能完全抵擋近戰攻擊。克制步兵和遠程單位。不擅長對付長槍兵系和駱駝騎兵。
+    icon: /aoe2/units/461.png
+uniqueTechs:
+  - name: 强化棱堡
+    nameEn: Fortified Bastions
+    description: 堡壘和城鎮中心每分鐘恢復 500 生命值。
+  - name: 霹靂彈
+    nameEn: Thunderclap Bombs
+    description: 火箭車、擲彈兵與樓船在被擊敗時會引爆；投射物會產生額外爆炸。

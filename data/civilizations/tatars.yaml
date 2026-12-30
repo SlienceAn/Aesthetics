@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: tatars
+name: 韃靼人
+nameEn: Tatars
+emblem: /aoe2/civs/tatars.png
+focus: 馬騎弓兵文明
+bonuses:
+  - 牲畜可持續收集食物 +50%
+  - 居高臨下戰鬥時，單位造成的傷害 +25%
+  - 從城堡時代開始新建造的城鎮中心會產生 2 隻綿羊
+  - 拇指環、安息人戰術免費
+teamBonus: 馬騎弓兵視野 +2
+uniqueUnits:
+  - name: 火焰駱駝
+    nameEn: Flaming Camel
+    description: 韃靼人的獨特爆破攻城騎兵。擅長對付騎乘單位，尤其是戰象。不擅長對付步弓兵和步兵。使用時會自爆。
+    icon: /aoe2/units/270.png
+  - name: 怯薛
+    nameEn: Keshik
+    description: 韃靼獨特重裝騎兵，與其他單位戰鬥時會產生黃金。擅長對抗弓兵單位。不擅於對付長槍兵系、駱駝騎兵和僧侶。
+    icon: /aoe2/units/251.png
+uniqueTechs:
+  - name: 絲護甲
+    nameEn: Silk Armor
+    description: 偵察騎兵系、草原長矛騎兵與馬騎弓兵 +1 近戰/+1 遠程護甲 。
+  - name: 帖木兒攻城術
+    nameEn: Timurid Siegecraft
+    description: 巨型投石機射程 +2。

@@ -1,0 +1,29 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: dravidians
+name: 達羅毗荼人
+nameEn: Dravidians
+emblem: /aoe2/civs/dravidians.png
+focus: 步兵和海軍文明
+bonuses:
+  - 漁民和漁船攜帶量 +15
+  - 進入下一個時代時獲得 +200 木材
+  - 矛兵和象弓箭手攻擊速度 +25%
+  - 軍營科技費用 -50%
+  - 攻城武器木材費用 -33%
+teamBonus: 碼頭提供的人口空間 +5
+uniqueUnits:
+  - name: 樓船
+    nameEn: Thirisadai
+    description: 達羅毗荼獨特戰艦，擁有高耐久性。擅長對抗大多數戰艦。不利於對抗火戰船。
+    icon: /aoe2/units/387.png
+  - name: 鞭劍兵
+    nameEn: Urumi Swordsman
+    description: 達羅毗荼特殊步兵，具有蓄力爆發攻擊。擅於對付建築和近距離單位。不擅於對付遠程士兵的遠程攻擊。
+    icon: /aoe2/units/386.png
+uniqueTechs:
+  - name: 醫療隊
+    nameEn: Medical Corps
+    description: 大象單位每分鐘恢復 30 生命值。
+  - name: 烏茲鋼
+    nameEn: Wootz Steel
+    description: 步兵與騎兵的攻擊無視護甲。

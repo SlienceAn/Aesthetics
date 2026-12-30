@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: romans
+name: 羅馬人
+nameEn: Romans
+emblem: /aoe2/civs/romans.png
+focus: 步兵和騎兵文明
+bonuses:
+  - 村民收集、建造和修復速度 +5%
+  - 步兵護甲升級效果加倍
+  - 弩砲金幣花費 -50%
+  - 戰船系單位和德羅蒙戰艦 +1 近戰/+1 遠程護甲
+teamBonus: 縮短弩砲的最小射程
+uniqueUnits:
+  - name: 軍團兵
+    nameEn: Legionary
+    description: 羅馬特殊全能步兵單位。非常擅長對抗步兵。擅長對抗建築物、偵查騎兵和矛兵系單位。不擅長遠距離對抗遠程士兵。
+    icon: /aoe2/units/139.png
+  - name: 百夫長
+    nameEn: Centurion
+    description: 羅馬特殊重裝騎兵，能提高附近民兵系單位的移動和攻擊速度。擅長對抗步兵和步弓兵。不擅長對抗長槍兵系單位和駱駝騎兵
+    icon: /aoe2/units/405.png
+uniqueTechs:
+  - name: 多重弩
+    nameEn: Ballistas
+    description: 弩砲攻擊速度 +33%；戰船系單位攻擊 +2。
+  - name: 野戰軍
+    nameEn: Comitatenses
+    description: 民兵系單位、騎士系單位和百夫長訓練速度 +50%，並獲得衝鋒攻擊能力。

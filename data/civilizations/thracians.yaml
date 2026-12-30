@@ -1,0 +1,32 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: thracians
+name: 色雷斯人
+nameEn: Thracians
+emblem: /aoe2/civs/thracians.png
+focus: 步兵文明
+bonuses:
+  - 精銳矛兵升級免費
+  - 矛兵在文明/古典時代每分鐘回復 5/10 點生命值
+  - 古典時代可研究戰鬥演習
+  - 除了城鎮中心，所有建築皆可建造在任何海拔高度
+  - 堡壘與箭塔可提升附近礦工與伐木工的工作效率，並可作為資源存放點
+  - 牧羊人與獵人在從動物身上採集資源時，會緩慢產生黃金
+teamBonus: 建築視野 +3
+uniqueUnits:
+  - name: 長柄逆刃刀戰士
+    nameEn: Rhomphaia Warrior
+    description: 色雷斯的特殊反騎兵步兵。對騎兵與建築有優勢。對遠程士兵處於劣勢。
+    icon: /aoe2/units/703.png
+uniqueTechs:
+  - name: 奧多曼提掠奪者
+    nameEn: Odomantian Raiders
+    description: 步兵與騎兵可從擊殺敵方單位中獲得黃金。研究後將停用狄伊掠奪者。
+  - name: 貝西人的金屬工藝
+    nameEn: Bessian Metalworking
+    description: 徵召兵系、長矛騎兵系與長柄逆刃刀戰士在攻擊時可剝除目標的護甲。研究後將停用希臘盾兵。
+  - name: 狄伊劫掠者
+    nameEn: Dii Plunderers
+    description: 長槍兵系、徵召兵/希臘步兵系與長柄逆刃刀戰士在傷害敵方建築時，分別獲得木材/食物/黃金。研究後將停用奧多曼提劫掠者。
+  - name: 希臘盾兵
+    nameEn: Peltasts
+    description: 矛兵的投射物會傷害其穿透的所有單位。研究後將停用貝西人的金屬工藝。

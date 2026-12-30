@@ -1,0 +1,29 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: spanish
+name: 西班牙人
+nameEn: Spanish
+emblem: /aoe2/civs/spanish.png
+focus: 火藥與僧侶文明
+bonuses:
+  - 建築工工作速度 +30%
+  - 每項科技研究獲得 +20 黃金
+  - 兵工廠升級不需要黃金
+  - 火藥單位攻擊速度 +18%
+  - 火砲戰船對移動目標的命中率更高
+teamBonus: 貿易單位產生黃金速度 +25%
+uniqueUnits:
+  - name: 西班牙征服者
+    nameEn: Conquistador
+    description: 西班牙的獨特騎乘火槍兵，攻擊力強大且機動性高。擅長遠程攻擊單位。不擅長對付長槍兵系、矛兵和僧侶。
+    icon: /aoe2/units/106.png
+  - name: 傳教士
+    nameEn: Missionary
+    description: 西班牙特殊騎乘僧侶。可招降敵方單位並治療友軍。移動速度比一般僧侶快，但視野與射程較短。擅長對抗移動緩慢的非遠程單位。不擅對抗偵察騎兵系、鷹勇士與遠程部隊。可收集聖物並安置於修道院。
+    icon: /aoe2/units/107.png
+uniqueTechs:
+  - name: 異端審判
+    nameEn: Inquisition
+    description: 僧侶和傳教士招降速度加快；傳教士 +1 射程。
+  - name: 霸權
+    nameEn: Supremacy
+    description: 村民 +40 生命值、+6 攻擊力、+2 近戰護甲/+2 遠程護甲。

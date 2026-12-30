@@ -1,0 +1,23 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: magyars
+name: 馬札爾人
+nameEn: Magyars
+emblem: /aoe2/civs/magyars.png
+focus: 騎兵文明
+bonuses:
+  - 村民一擊即可擊敗狼
+  - 偵察騎兵系單位費用 -15%
+  - 近戰攻擊升級免費
+teamBonus: 騎馬弓兵訓練速度 +25%
+uniqueUnits:
+  - name: 馬札爾驃騎
+    nameEn: Magyar Huszar
+    description: 馬札爾獨特騎兵。擅長對抗攻城武器。不擅長對抗長槍兵系和駱駝騎兵。
+    icon: /aoe2/units/99.png
+uniqueTechs:
+  - name: 科維尼安軍隊
+    nameEn: Corvinian Army
+    description: 訓練馬札爾驃騎改為消耗食物，而非黃金。
+  - name: 反曲弓
+    nameEn: Recurve Bow
+    description: 馬騎弓兵攻擊力 +1、射程 +1。

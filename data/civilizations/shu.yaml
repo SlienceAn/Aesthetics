@@ -1,0 +1,31 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: shu
+name: 蜀國
+nameEn: Shu
+emblem: /aoe2/civs/shu.png
+focus: 弓兵與攻城文明
+bonuses:
+  - 伐木工除了能生產木材外還能生產食物
+  - 射箭場和兵工廠的射箭單位科技成本 -25%
+  - 攻城武器與攻城戰艦在城堡/帝王時代的移動速度 +10 /15%
+teamBonus: 步弓兵視野 +2
+uniqueUnits:
+  - name: 戰爭戰車
+    nameEn: War Chariot
+    description: 蜀國獨特的攻城騎兵，擁有速射攻擊，但在近距離無法攻擊。裝填時間長。可以切換到火力覆蓋更大區域的齊射模式，但準確度較低。對遠程士兵有很強的攻擊力。不擅於對付騎兵和攻城武器。
+    icon: /aoe2/units/435.png
+  - name: 白羽衛
+    nameEn: White Feather Guard
+    description: 蜀國獨特的步兵，可以暫時減緩其攻擊單位的速度。對抗騎兵時較強。不擅於對付遠程士兵。
+    icon: /aoe2/units/434.png
+  - name: 劉備
+    nameEn: Liu Bei
+    description: 蜀國獨特的步兵英雄，能治療周圍的所有單位。非常強大。有一項限制，無法招降。
+    icon: /aoe2/units/466.png
+uniqueTechs:
+  - name: 盤蛇陣
+    nameEn: Coiled Serpent Array
+    description: 長槍兵系和白羽衛在彼此靠近時獲得額外的生命值。
+  - name: 箭矢匣
+    nameEn: Bolt Magazine
+    description: 弓兵系、戰車和樓船發射額外箭矢。

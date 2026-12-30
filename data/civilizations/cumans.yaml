@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: cumans
+name: 庫曼人
+nameEn: Cumans
+emblem: /aoe2/civs/cumans.png
+focus: 騎兵文明
+bonuses:
+  - 封建時代可以建造一個額外的城鎮中心
+  - 騎馬單位在封建/城堡/帝王時代時移動速度 +5/10/15%
+  - 射箭場和馬廄的木材花費 -75
+  - 封建時代即可建造攻城器製造所並生產輕型衝撞車；城堡時代即可生產裝甲衝撞車
+teamBonus: 木柵圍牆生命值 +33%
+uniqueUnits:
+  - name: 欽察
+    nameEn: Kipchak
+    description: 一次可射出多隻箭的庫曼獨特馬騎弓兵。擅於攻擊步兵和攻城武器。不擅於對付步弓兵。
+    icon: /aoe2/units/252.png
+  - name: 精銳欽察
+    nameEn: Elite Kipchak
+    description: 一次可射出多隻箭的庫曼獨特馬騎弓兵。擅於攻擊步兵和攻城武器。不擅於對付步弓兵。
+    icon: /aoe2/units/508.png
+uniqueTechs:
+  - name: 大草原畜牧
+    nameEn: Steppe Husbandry
+    description: 偵察騎兵系、草原長矛騎兵與馬騎弓兵訓練速度 +100%。
+  - name: 庫曼傭兵
+    nameEn: Cuman Mercenaries
+    description: 所有隊伍成員能在每座城堡免費訓練 5 名精銳欽察。

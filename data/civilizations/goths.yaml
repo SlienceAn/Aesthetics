@@ -1,0 +1,29 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: goths
+name: 哥德人
+nameEn: Goths
+emblem: /aoe2/civs/goths.png
+focus: 步兵文明
+bonuses:
+  - 可立即研究織布技術
+  - 獵人攜帶量 +15；被獵殺的動物持續時間延長 +20%
+  - 黑暗/封建/城堡/帝王時代步兵費用 -15/20/25/30%
+  - 封建/城堡/帝王時代步兵對建築物攻擊 +1/+2/+3
+  - 帝王時代的人口空間 +10
+teamBonus: 軍營工作速度 +20%
+uniqueUnits:
+  - name: 哥德衛隊
+    nameEn: Huskarl
+    description: 哥德特殊步兵，具有出色的遠程護甲。擅長對抗遠程士兵和建築。不擅長對抗騎兵和民兵系。
+    icon: /aoe2/units/50.png
+  - name: 哥德衛隊
+    nameEn: Huskarl
+    description: 哥德特殊步兵，具有出色的遠程護甲。擅長對抗遠程士兵和建築。不擅長對抗騎兵和民兵系。
+    icon: /aoe2/units/50.png
+uniqueTechs:
+  - name: 無政府狀態
+    nameEn: Anarchy
+    description: 哥德衛隊可以在兵營中訓練。
+  - name: 井噴
+    nameEn: Perfusion
+    description: 軍營生產速度 +100%。

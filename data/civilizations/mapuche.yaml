@@ -1,0 +1,29 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: mapuche
+name: 曼帕契人
+nameEn: Mapuche
+emblem: /aoe2/civs/mapuche.png
+focus: 騎兵與反制單位文明
+bonuses:
+  - 漿果採集者存放食物量+25%
+  - 聚落可訓練長槍兵系與矛兵
+  - 封建/城堡/帝王時代的步兵、投石手與矛兵生命值+5/10/15
+  - 騎乘單位擊敗軍事單位時產生+3黃金
+  - 揭露地圖上的敵方城堡
+teamBonus: 長槍兵系與矛兵視野+2
+uniqueUnits:
+  - name: 擲石繩騎兵
+    nameEn: Bolas Rider
+    description: 曼帕契獨特騎乘弓兵，具有蓄力攻擊，可減慢敵方單位的速度。擅長對抗騎乘單位。不擅長對抗步弓兵、矛兵和近戰單位。
+    icon: /aoe2/units/547.png
+  - name: 科納
+    nameEn: Kona
+    description: 曼帕契獨特騎兵，對已受傷的單位造成更高傷害。擅長對抗步兵和步弓兵。不擅長對抗長槍兵系、駱駝騎兵與僧侶。
+    icon: /aoe2/units/545.png
+uniqueTechs:
+  - name: 突襲
+    nameEn: Malon
+    description: 擲石繩騎兵、投石手與矛兵造成穿透傷害。
+  - name: 布塔爾馬普
+    nameEn: Butalmapu
+    description: 團隊城堡特殊單位與擲石繩騎兵成本 -15%。

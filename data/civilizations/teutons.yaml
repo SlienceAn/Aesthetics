@@ -1,0 +1,25 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: teutons
+name: 條頓人
+nameEn: Teutons
+emblem: /aoe2/civs/teutons.png
+focus: 步兵與防禦文明
+bonuses:
+  - 農田費用 -40%
+  - 城鎮中心駐守量 +10；塔駐守量 +5
+  - 步兵和騎乘單位在城堡/帝王時代近戰護甲 +1/+2
+  - 僧侶治療射程 +100%
+  - 近射孔、草藥治療免費
+teamBonus: 單位更能抵抗招降
+uniqueUnits:
+  - name: 條頓騎士
+    nameEn: Teutonic Knight
+    description: 有卓越近戰護甲的條頓特殊步兵。移動緩慢但難以被招降。擅長對抗近戰單位。不擅長對抗弓兵單位與火槍兵。
+    icon: /aoe2/units/45.png
+uniqueTechs:
+  - name: 鋼鐵甲
+    nameEn: Ironclad
+    description: 攻城武器 +4 近戰護甲。
+  - name: 砲門垛口
+    nameEn: Crenellations
+    description: 城堡射程 +3，駐紮步兵可發射箭矢。

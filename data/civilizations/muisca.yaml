@@ -1,0 +1,33 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: muisca
+name: 穆伊斯卡人
+nameEn: Muisca
+emblem: /aoe2/civs/muisca.png
+focus: 弓兵與僧侶文明
+bonuses:
+  - 進階下一時代的金幣成本 -50%
+  - 聚落成本 -33% 且能治療附近單位
+  - 贊皮戰士與射箭場單位在封建/城堡/帝王時代近戰護甲 +1/2/3
+  - 僧侶回復信仰速度 +50%
+  - 免費研究商隊、公會制度
+teamBonus: 天然黃金來源採集時間延長 15%
+uniqueUnits:
+  - name: 神廟衛兵
+    nameEn: Temple Guard
+    description: 穆伊斯卡獨特突擊步兵，在戰鬥中停留的時間越長，攻擊速度就越快。擅長對抗建築和騎乘單位。不擅長對抗民兵系。
+    icon: /aoe2/units/553.png
+  - name: 格查戰士
+    nameEn: Guecha Warrior
+    description: 穆伊斯卡特殊矛兵，附近格查戰士陣亡時會恢復生命值。剋制遠程士兵。不敵近戰單位。
+    icon: /aoe2/units/543.png
+  - name: 神廟衛兵
+    nameEn: Temple Guard
+    description: 穆伊斯卡獨特突擊步兵，在戰鬥中停留的時間越長，攻擊速度就越快。擅長對抗建築和騎乘單位。不擅長對抗民兵系。
+    icon: /aoe2/units/553.png
+uniqueTechs:
+  - name: 草藥學
+    nameEn: Herbalism
+    description: 弓兵系與贊皮戰士移動速度 +15%。
+  - name: 烏拉卡斯
+    nameEn: Huaracas
+    description: 投石手射程 +1；訓練速度加快 50%。

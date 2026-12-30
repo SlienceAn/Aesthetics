@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: khitans
+name: 契丹人
+nameEn: Khitans
+emblem: /aoe2/civs/khitans.png
+focus: 步兵與騎兵文明
+bonuses:
+  - 牧場取代農田
+  - 近戰攻擊力升級效果加倍
+  - 矛兵、長槍兵與斥候騎兵兵系的訓練和升級速度+15%
+  - 城堡時代就能研發重裝馬騎弓兵，且成本-50%
+teamBonus: 步兵對遠程士兵的攻擊力+2
+uniqueUnits:
+  - name: 機動投石機
+    nameEn: Mounted Trebuchet
+    description: 契丹特殊攻城騎兵，射程遠，但無法近距離攻擊。發射物會在地面留下餘火。克制攻城武器和密集的一大群單位。不擅長對付近距離作戰的單位。
+    icon: /aoe2/units/464.png
+  - name: 遼刀兵
+    nameEn: Liao Dao
+    description: 契丹特殊步兵，擁有強大的攻擊力，能使敵人負傷，造成持續傷害。克制騎兵和步兵。不擅長對付長距離作戰的遠程單位。
+    icon: /aoe2/units/463.png
+uniqueTechs:
+  - name: 層狀護甲
+    nameEn: Lamellar Armor
+    description: 步兵和矛兵將 25% 的近戰傷害反彈給攻擊者。
+  - name: 軍團騎兵
+    nameEn: Ordo Cavalry
+    description: 騎兵在戰鬥中會恢復生命值。

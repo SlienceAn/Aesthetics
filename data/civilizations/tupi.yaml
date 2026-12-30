@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: tupi
+name: 圖皮人
+nameEn: Tupi
+emblem: /aoe2/civs/tupi.png
+focus: 弓兵與步兵文明
+bonuses:
+  - 初始資源各 +25
+  - 村民可駐軍於聚落
+  - 陣亡單位退還 15% 成本
+  - 射箭場與軍營升級食物成本 -50%
+teamBonus: 箭塔與城堡提供 +10 人口空間
+uniqueUnits:
+  - name: 伊比拉佩馬戰士
+    nameEn: Ibirapema Warrior
+    description: 圖皮獨特步兵，具有強大的正面區域攻擊力。擅長對抗步兵。不擅長對抗遠程的步行弓兵。
+    icon: /aoe2/units/551.png
+  - name: 黑檀木弓兵
+    nameEn: Blackwood Archer
+    description: 圖皮獨特步弓兵，以成對的方式接受訓練，僅佔用一半的人口空間。擅長以量取勝。不擅長對抗近戰單位。
+    icon: /aoe2/units/549.png
+uniqueTechs:
+  - name: 卡西克斯
+    nameEn: Caciques
+    description: 贊皮戰士與投石手攻擊速度 +25%。
+  - name: 箭毒
+    nameEn: Curare
+    description: 弓兵與防禦工事會造成中毒傷害。

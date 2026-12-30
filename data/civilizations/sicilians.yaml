@@ -1,0 +1,29 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: sicilians
+name: 西西里人
+nameEn: Sicilians
+emblem: /aoe2/civs/sicilians.png
+focus: 步兵和騎兵文明
+bonuses:
+  - 開始遊戲時 +100 石料
+  - 農場升級提供 +125% 額外食物
+  - 士兵遭受額外傷害 -40%
+  - 可以在黑暗時代建造城樓，取代瞭望塔系建築
+  - 防禦工事建造速度 +50%；城鎮中心建造速度 +100%
+teamBonus: 運輸船視野 +5 ，花費 -50%
+uniqueUnits:
+  - name: 薩金特衛兵
+    nameEn: Serjeant
+    description: 西西里的獨特步兵單位，可以建造城堡。擅長對抗步兵和駱駝騎兵。不擅長對抗馬弓騎兵和火槍手。
+    icon: /aoe2/units/356.png
+  - name: 薩金特衛兵
+    nameEn: Serjeant
+    description: 西西里的獨特步兵單位，可以建造城堡。擅長對抗步兵和駱駝騎兵。不擅長對抗馬弓騎兵和火槍手。
+    icon: /aoe2/units/356.png
+uniqueTechs:
+  - name: 第一次十字軍東征
+    nameEn: First Crusade
+    description: 最多 5 座城鎮中心各產生 5 名薩金特衛兵；單位更能抵抗招降。
+  - name: 鎖子甲
+    nameEn: Hauberk
+    description: 騎士系 +1 近戰/+2 遠程護甲。

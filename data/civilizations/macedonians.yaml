@@ -1,0 +1,34 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: macedonians
+name: 馬其頓人
+nameEn: Macedonians
+emblem: /aoe2/civs/macedonians.png
+focus: 步兵與騎兵文明
+bonuses:
+  - 受到來自較高海拔敵人的傷害降低 10%
+  - 軍營、射箭場與馬廄提供招募準則
+  - 步兵護甲升級適用於騎兵
+  - 攻城武器的穿刺護甲 +1，且對建築的傷害 +30%
+teamBonus: 哨站可個別升級為強化哨站
+uniqueUnits:
+  - name: 方陣兵
+    nameEn: Phalangite
+    description: 射程極遠的步兵，但無法攻擊近身目標。對步兵與騎兵有優勢。對遠程士兵處於劣勢。
+    icon: /aoe2/units/704.png
+  - name: 夥伴騎兵
+    nameEn: Companion Cavalry
+    description: 馬其頓特殊騎兵，可對特殊單位造成額外傷害。對獨特單位與步弓兵有優勢。對女祭司、長槍兵系和駱駝騎兵處於劣勢。
+    icon: /aoe2/units/709.png
+uniqueTechs:
+  - name: 老練千夫長
+    nameEn: Veteran Chiliarchs
+    description: 招募準則的效果提升 33%。研究後將停用世界盡頭。
+  - name: 夥伴步兵
+    nameEn: Pezhetairoi
+    description: 方陣兵的最小攻擊射程減半。研究後將停用薩里沙長槍騎兵。
+  - name: 世界盡頭
+    nameEn: Ends of the World
+    description: 強化哨站可治療附近單位。研究後將停用老練千夫長。
+  - name: 薩里沙長槍騎兵
+    nameEn: Sarissophoroi
+    description: 夥伴騎兵獲得高速衝鋒攻擊。研究後將停用夥伴步兵。

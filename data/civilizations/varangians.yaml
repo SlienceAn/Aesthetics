@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: varangians
+name: 瓦蘭吉人
+nameEn: Varangians
+emblem: /aoe2/civs/varangians.png
+focus: 騎兵與海軍文明
+bonuses:
+  - 牧羊、捕魚與狩獵也會產生黃金
+  - 品種與商隊科技效果 +50%
+  - 瓦蘭吉衛隊攻擊速度 +25%且產生黃金 +50%
+  - 維京長船與重型投石弩砲戰船攻擊速度 +15%
+teamBonus: 騎士系對步兵攻擊力 +1
+uniqueUnits:
+  - name: 王侯騎兵
+    nameEn: Jarl
+    description: 瓦蘭吉特殊騎兵，可發動遠距近戰攻擊。極為擅長對抗步兵。不擅對抗駱駝騎兵與僧侶。
+    icon: /aoe2/units/906.png
+uniqueTechs:
+  - name: 文德爾傳奇
+    nameEn: Vendel Legacy
+    description: 騎士系造成踐踏傷害。
+  - name: 哥德儀式
+    nameEn: Gothikon
+    description: 瓦蘭吉衛隊定期投擲斧頭。

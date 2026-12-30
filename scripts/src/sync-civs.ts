@@ -1,13 +1,14 @@
 // 從 aoe2techtree 產生 data/civilizations/<slug>.yaml 與圖示。
-// 用法：pnpm sync-civs ethiopians
-import { mkdirSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+// 用法：pnpm sync-civs ethiopians；不指定文明時，更新 data/civilizations/ 已有的全部文明。
+import { mkdirSync, readdirSync, writeFileSync } from "node:fs";
+import { basename, dirname, join } from "node:path";
 import { stringify } from "yaml";
 import { type Civilization, DATA_DIR, PUBLIC_DIR } from "./data.js";
 
 // 固定版本（遊戲更新 188329）。要更新資料時改這裡，再重跑並檢查差異。
 const COMMIT = "e56728e76b7d08301fba7b18d5f16bc8554c109a";
 const BASE_URL = `https://raw.githubusercontent.com/SiegeEngineers/aoe2techtree/${COMMIT}`;
+const CASTLE_ID = 82;
 const HELP_ID_OFFSET = 79000; // 與 aoe2techtree 的 js/main.js 相同
 
 interface TechTreeData {
@@ -15,6 +16,7 @@ interface TechTreeData {
 }
 interface TreeNode {
   node_id: number;
+  building_id: number;
   link_id: number | null;
   node_type: string | null;
   name: string;
@@ -59,23 +61,33 @@ function parseDescription(text: string): string {
   return clean(text.slice(newline).split("<i>")[0]);
 }
 
-const slugs = process.argv.slice(2);
-if (slugs.length === 0) {
-  console.error("請指定文明，例如：pnpm sync-civs ethiopians");
-  process.exit(1);
-}
+const args = process.argv.slice(2);
+const slugs =
+  args.length > 0
+    ? args
+    : readdirSync(join(DATA_DIR, "civilizations")).map((file) => basename(file, ".yaml"));
 
-const [data, strings] = await Promise.all([
-  downloadJson<TechTreeData>("data/data.json"),
-  downloadJson<Record<string, string>>("data/locales/tw/strings.json"),
-]);
+// 主遊戲與 Chronicles 資料片分開存放，圖示共用
+const SOURCES = [
+  { dir: "data", techCount: 2 },
+  { dir: "chronicles/data", techCount: 4 },
+];
+const sources = await Promise.all(
+  SOURCES.map(async (source) => ({
+    ...source,
+    data: await downloadJson<TechTreeData>(`${source.dir}/data.json`),
+    strings: await downloadJson<Record<string, string>>(`${source.dir}/locales/tw/strings.json`),
+  })),
+);
 
 async function buildCivilization(slug: string) {
-  const entry = Object.entries(data.civs).find(([name]) => name.toLowerCase() === slug);
-  if (!entry) throw new Error("aoe2techtree 沒有這個文明");
-  const [nameEn, civ] = entry;
+  const isMatch = (name: string) => name.toLowerCase() === slug;
+  const source = sources.find(({ data }) => Object.keys(data.civs).some(isMatch));
+  if (!source) throw new Error("aoe2techtree 沒有這個文明");
+  const { dir, techCount, data, strings } = source;
+  const [nameEn, civ] = Object.entries(data.civs).find(([name]) => isMatch(name))!;
   const tree = await downloadJson<{ units_techs: TreeNode[] }>(
-    `data/trees/${nameEn.toUpperCase()}.json`,
+    `${dir}/trees/${nameEn.toUpperCase()}.json`,
   );
 
   const icons = new Map<string, Buffer>();
@@ -93,8 +105,11 @@ async function buildCivilization(slug: string) {
   const unitIds = new Set(units.map((n) => n.node_id));
   // 精銳版會連到原版，只保留原版
   const baseUnits = units.filter((n) => n.link_id === null || !unitIds.has(n.link_id));
-  const techs = tree.units_techs.filter((n) => n.node_type === "UniqueTech");
-  if (baseUnits.length === 0 || techs.length !== 2) {
+  // Chronicles 的政策也標成 UniqueTech，但不在城堡研發，遊戲說明也沒列為特殊科技
+  const techs = tree.units_techs.filter(
+    (n) => n.node_type === "UniqueTech" && n.building_id === CASTLE_ID,
+  );
+  if (baseUnits.length === 0 || techs.length !== techCount) {
     throw new Error(`特殊單位 ${baseUnits.length} 個、特殊科技 ${techs.length} 個，不符預期`);
   }
 
@@ -116,14 +131,23 @@ async function buildCivilization(slug: string) {
 }
 
 // 全部解析成功才寫檔，避免留下不完整的資料
-const results = [];
-for (const slug of slugs) {
-  try {
-    results.push(await buildCivilization(slug));
-  } catch (e) {
-    console.error(`${slug}: ${(e as Error).message}`);
-    process.exit(1);
-  }
+const results: Awaited<ReturnType<typeof buildCivilization>>[] = [];
+const errors: string[] = [];
+const BATCH_SIZE = 8;
+for (let i = 0; i < slugs.length; i += BATCH_SIZE) {
+  await Promise.all(
+    slugs.slice(i, i + BATCH_SIZE).map(async (slug) => {
+      try {
+        results.push(await buildCivilization(slug));
+      } catch (e) {
+        errors.push(`${slug}: ${(e as Error).message}`);
+      }
+    }),
+  );
+}
+if (errors.length > 0) {
+  console.error(errors.join("\n"));
+  process.exit(1);
 }
 for (const { civilization, icons } of results) {
   for (const [target, content] of icons) {

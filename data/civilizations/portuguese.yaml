@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: portuguese
+name: 葡萄牙人
+nameEn: Portuguese
+emblem: /aoe2/civs/portuguese.png
+focus: 海軍與火藥文明
+bonuses:
+  - 漿果採集者除了食物外，也能產生木材
+  - 所有單位 -20% 黃金成本
+  - 可於帝王時代建造港灣大商站
+  - 船隻在封建/城堡/帝王時代生命值 +10/15/20%
+teamBonus: 科技研發速度 +25%
+uniqueUnits:
+  - name: 卡拉維爾帆船
+    nameEn: Caravel
+    description: 可進行遠程穿透攻擊的葡萄牙獨特戰艦。擅長對抗大群船隻。不擅長對抗火戰船。
+    icon: /aoe2/units/198.png
+  - name: 風琴砲
+    nameEn: Organ Gun
+    description: 葡萄牙獨特攻城火藥單位。發射一排子彈。擅長對抗大群單位。不擅長對抗騎兵和輕型投石車系。
+    icon: /aoe2/units/190.png
+uniqueTechs:
+  - name: 環球航行
+    nameEn: Circumnavigation
+    description: 探索全地圖；船隻訓練速度加快 33%。
+  - name: 火繩槍
+    nameEn: Arquebus
+    description: 火藥單位對移動目標射擊更準確。

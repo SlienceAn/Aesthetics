@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: burmese
+name: 緬甸人
+nameEn: Burmese
+emblem: /aoe2/civs/burmese.png
+focus: 步兵和騎兵文明
+bonuses:
+  - 伐木場科技免費
+  - 封建/城堡/帝王時代時步兵攻擊 +1/+2/+3
+  - 矛象伕 +1 近戰護甲/+1 遠程護甲
+  - 修道院科技花費 -50%
+teamBonus: 遊戲開始時可在地圖上看見聖物
+uniqueUnits:
+  - name: 飛鏢騎兵
+    nameEn: Arambai
+    description: 攻擊力強大但準確度低的緬甸獨特遠程騎兵單位。此單位在中距離和近距離戰鬥中能有效克敵。弓兵單位和攻城武器能有效反制此單位。
+    icon: /aoe2/units/230.png
+uniqueTechs:
+  - name: 曼尼普爾騎兵
+    nameEn: Manipur Cavalry
+    description: 騎兵對遠程士兵攻擊力 +4。
+  - name: 象轎
+    nameEn: Howdah
+    description: 矛象伕近戰護甲 +1、遠程護甲 +1。

@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: burgundians
+name: 勃根地人
+nameEn: Burgundians
+emblem: /aoe2/civs/burgundians.png
+focus: 騎兵文明
+bonuses:
+  - 經濟升級可提早一個時代研發，且食物成本 -40%
+  - 馬廄科技成本 -50%
+  - 城堡時代即可升級重裝騎士
+  - 火藥單位攻擊力 +25%
+teamBonus: 聖物除了產生黃金，還會產生食物
+uniqueUnits:
+  - name: 佛萊明民兵
+    nameEn: Flemish Militia
+    description: 勃艮第的獨特反騎兵步兵。擅長對抗騎兵。不擅長對抗遠程士兵。
+    icon: /aoe2/units/354.png
+  - name: 馬上輕裝兵
+    nameEn: Coustillier
+    description: 勃艮第的獨特重裝騎兵，具有強大的衝鋒攻擊。擅長對抗步兵和弓兵單位。不擅長對抗駱駝騎兵和僧侶。
+    icon: /aoe2/units/355.png
+uniqueTechs:
+  - name: 勃根地葡萄園
+    nameEn: Burgundian Vineyards
+    description: 農夫不僅能產生食物，還能緩慢地產生黃金。
+  - name: 佛萊明革命
+    nameEn: Flemish Revolution
+    description: 所有現有村民轉變成佛萊明民兵。

@@ -1,0 +1,33 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: spartans
+name: 斯巴達人
+nameEn: Spartans
+emblem: /aoe2/civs/spartans.png
+focus: 步兵文明
+bonuses:
+  - 在公民時代與古典時代各免費創造一名戰爭統帥
+  - 村民與漁船放置食物時，數量多 10%
+  - 可在古典時代使用精銳希臘步兵
+teamBonus: 軍營科技研發速度快 50%
+uniqueUnits:
+  - name: 三百壯士
+    nameEn: Hippeus
+    description: 斯巴達獨特的重裝步兵，具有高穿刺護甲和踐踏傷害。從附近的戰爭統帥獲得 50% 更強的加成。對弓箭單位有優勢。對騎兵處於劣勢。
+    icon: /aoe2/units/623.png
+  - name: 戰爭統帥
+    nameEn: Polemarch
+    description: 斯巴達特殊的重裝步兵單位，能讓附近軍事單位的攻擊速度提高 15%。免疫招降且會緩慢恢復生命值。每個時代都會變得更強，且一次只能擁有一個 (從古典時代開始一次可以擁有兩個)。
+    icon: /aoe2/units/622.png
+uniqueTechs:
+  - name: 斯巴達奴隸徵兵
+    nameEn: Helot Levies
+    description: 長槍兵、矛兵和村民的訓練速度提升 50%。研究後停用西佛斯短劍。
+  - name: 斯巴達教育
+    nameEn: Krypteia
+    description: 希臘步兵在其他希臘步兵附近時，可獲得額外 +1/+1 護甲。研究後將停用伯羅奔尼撒聯盟。
+  - name: 西佛斯短劍
+    nameEn: Xyphos
+    description: 希臘步兵與槳帆船系附近每有 5 個敵方軍事單位，攻擊力 +1 (最高 +3)。研究後將停用斯巴達奴隸徵兵。
+  - name: 伯羅奔尼撒聯盟
+    nameEn: Peloponnesian League
+    description: 槳帆船系對戰船攻擊 +5，且堡壘會產生黃金。研究後停用斯巴達教育。

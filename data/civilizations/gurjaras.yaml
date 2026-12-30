@@ -1,0 +1,31 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: gurjaras
+name: 瞿折羅人
+nameEn: Gurjaras
+emblem: /aoe2/civs/gurjaras.png
+focus: 騎兵與駱駝文明
+bonuses:
+  - 開局擁有2叢漿果灌木叢
+  - 可將牲畜駐紮於磨坊中被動產生食物
+  - 封建/城堡/帝王時代的騎乘單位造成+20/30/40%額外傷害
+teamBonus: 駱駝與大象單位訓練速度+25%
+uniqueUnits:
+  - name: 駱駝斥候
+    nameEn: Camel Scout
+    description: 瞿折羅的特殊斥侯。可快速移動的反騎兵騎乘單位。擅長對抗騎乘單位。不利於對抗步兵、僧侶和步弓兵。
+    icon: /aoe2/units/392.png
+  - name: 施里瓦姆沙騎兵
+    nameEn: Shrivamsha Rider
+    description: 能躲避砲彈的瞿折羅特殊快速騎兵單位。擅於對付遠程士兵。不擅於對付長槍兵系和駱駝騎兵。
+    icon: /aoe2/units/391.png
+  - name: 環刃投擲手
+    nameEn: Chakram Thrower
+    description: 古爾賈拉特殊步兵，具有能造成穿透傷害的遠程近戰攻擊。擅於對付步兵和大量單位。不擅於對付騎兵和攻城武器。
+    icon: /aoe2/units/390.png
+uniqueTechs:
+  - name: 剎帝利
+    nameEn: Kshatriyas
+    description: 軍事單位食物消耗減少 -25%。
+  - name: 前線衛隊
+    nameEn: Frontier Guards
+    description: 駱駝騎兵與象弓騎兵的近程護甲 +4。

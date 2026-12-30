@@ -1,0 +1,29 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: bohemians
+name: 波希米亞人
+nameEn: Bohemians
+emblem: /aoe2/civs/bohemians.png
+focus: 火藥和僧侶文明
+bonuses:
+  - 採礦營地科技免費
+  - 兵工廠和大學木材花費 -100
+  - 矛兵系單位能造成 +25% 的加成傷害
+  - 宗教狂熱和神聖思想會影響村民
+  - 城堡時代就能擁有化學並訓練火槍兵
+teamBonus: 市集工作速度 +80%
+uniqueUnits:
+  - name: 榴彈砲
+    nameEn: Houfnice
+    description: 波希米亞特殊攻城火藥單位，射程遠，但無法攻擊近距離目標。不擅長對抗近身單位。
+    icon: /aoe2/units/372.png
+  - name: 胡斯派戰車
+    nameEn: Hussite Wagon
+    description: 波希米亞的獨特火藥攻城單位。在其後方的單位受到的投射物傷害降低 50%。擅長對抗遠程士兵。不擅長對抗輕型投石車系。
+    icon: /aoe2/units/370.png
+uniqueTechs:
+  - name: 大車陣戰術
+    nameEn: Wagenburg Tactics
+    description: 火藥單位移動速度 +10%。
+  - name: 胡斯派改革
+    nameEn: Hussite Reforms
+    description: 僧侶和修道院科技的黃金成本改為食物成本。

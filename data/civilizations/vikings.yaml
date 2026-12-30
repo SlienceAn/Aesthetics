@@ -1,0 +1,23 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: vikings
+name: 維京人
+nameEn: Vikings
+emblem: /aoe2/civs/vikings.png
+focus: 步兵與海軍文明
+bonuses:
+  - 獨輪推車、手推車免費
+  - 從封建時代開始，步兵生命值+20%
+  - 封建/城堡/帝王時代的戰艦花費-10/15/20%
+teamBonus: 碼頭花費-15%
+uniqueUnits:
+  - name: 狂戰士
+    nameEn: Berserk
+    description: 維京獨特步兵，可恢復生命值。擅長對付步兵和攻城武器。不擅長對付弓兵單位和火槍兵。
+    icon: /aoe2/units/38.png
+uniqueTechs:
+  - name: 酋長
+    nameEn: Chieftains
+    description: 步兵對騎兵攻擊力+5，對駱駝單位+4。
+  - name: 狂暴戰士幫
+    nameEn: Bogsveigar
+    description: 弓兵系與維京長船攻擊力+1。

@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: japanese
+name: 日本人
+nameEn: Japanese
+emblem: /aoe2/civs/japanese.png
+focus: 步兵文明
+bonuses:
+  - 磨坊、伐木營地與採礦營地成本 -50%
+  - 封建時代開始步兵攻擊速度 +33%
+  - 馬騎弓兵對遠程士兵 (矛兵除外) 攻擊力 +2
+  - 漁船在黑暗/封建/城堡/帝王時代工作速度 +5/10/15/20%；生命值 +100%
+teamBonus: 戰船系視野 +4
+uniqueUnits:
+  - name: 日本武士
+    nameEn: Samurai
+    description: 能快速衝鋒投入戰鬥，並擁有快速攻擊速度的日本特殊步兵。擅於對抗特殊單位。不擅長對抗弓兵單位和火槍手。
+    icon: /aoe2/units/44.png
+uniqueTechs:
+  - name: 射箭孔
+    nameEn: Yasama
+    description: 瞭望台系發射額外的箭矢。
+  - name: 彈射器
+    nameEn: Kataparuto
+    description: 巨型投石機發射和組裝、拆裝速度加快。

@@ -47,7 +47,7 @@ cd frontend && pnpm install && pnpm dev
 
 ### 文明資料
 
-在 `scripts/` 執行，可一次指定多個文明：
+在 `scripts/` 執行，可一次指定多個文明；不指定時更新已有的全部文明：
 
 ```bash
 pnpm sync-civs ethiopians

@@ -1,0 +1,27 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: lithuanians
+name: 立陶宛人
+nameEn: Lithuanians
+emblem: /aoe2/civs/lithuanians.png
+focus: 騎兵和僧侶文明
+bonuses:
+  - 每座城鎮中心提供 +100 食物
+  - 長槍兵系單位和矛兵移動速度 +10%
+  - 每駐守一件聖物，騎士和烈堤司攻擊 +1 (最高 +4)
+teamBonus: 修道院工作速度 +20%
+uniqueUnits:
+  - name: 波蘭翼騎兵
+    nameEn: Winged Hussar
+    description: 波蘭和立陶宛的獨特快速騎兵，用於偵察和突襲。抵抗招降。對修道院單位具有強勢的攻擊力。對長槍兵系和駱駝騎兵較為弱勢。
+    icon: /aoe2/units/371.png
+  - name: 烈堤司
+    nameEn: Leitis
+    description: 能無視護甲的立陶宛獨特重裝騎兵。擅於對付步兵和騎兵，尤其是高護甲單位。不擅於對付弓兵單位。
+    icon: /aoe2/units/253.png
+uniqueTechs:
+  - name: 山城堡
+    nameEn: Hill Forts
+    description: 城鎮中心射程 +3。
+  - name: 塔盾
+    nameEn: Tower Shields
+    description: 長槍兵系和矛兵遠程護甲 +2。

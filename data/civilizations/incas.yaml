@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: incas
+name: 印加
+nameEn: Incas
+emblem: /aoe2/civs/incas.png
+focus: 步兵文明
+bonuses:
+  - 居住房舍與市鎮中心 +5 人口空間
+  - 建築 -15% 石材成本
+  - 軍事單位在黑暗/封建/城堡/帝王時代食物成本 -15/20/25/30%
+  - 從城堡時代開始，村民受兵工廠步兵升級影響
+teamBonus: 開場獲得一隻免費的羊駝
+uniqueUnits:
+  - name: 槍隊長
+    nameEn: Kamayuk
+    description: 印加的獨特步兵，攻擊距離增加。擅長對付騎兵和步兵。不擅長對付弓箭手單位和火槍兵。
+    icon: /aoe2/units/97.png
+uniqueTechs:
+  - name: 安地斯彈弓
+    nameEn: Andean Sling
+    description: 矛兵和投石手沒有最小射程；投石手 +1 攻擊力。
+  - name: 織物盾
+    nameEn: Fabric Shields
+    description: 槍隊長、投石手與贊皮戰士 +1 近戰護甲/+1 遠程護甲。

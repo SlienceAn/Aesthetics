@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: saracens
+name: 薩拉森人
+nameEn: Saracens
+emblem: /aoe2/civs/saracens.png
+focus: 駱駝與海軍文明
+bonuses:
+  - 市集交易費用僅需 5%；市集木材費用 -100
+  - 駱駝單位生命值 +25%
+  - 戰船系單位攻擊速度 +25%
+  - 運輸船生命值 +100%，攜帶量 +20
+teamBonus: 步弓兵和矛兵單位對建築物的攻擊 +2
+uniqueUnits:
+  - name: 阿拉伯奴隸兵
+    nameEn: Mameluke
+    description: 薩拉森獨特騎兵，可進行遠程近戰攻擊。擅長對抗騎兵單位。不擅長對抗弓兵單位和長槍兵系。
+    icon: /aoe2/units/37.png
+uniqueTechs:
+  - name: 伊斯蘭醫院
+    nameEn: Bimaristan
+    description: 僧侶會被動治療附近多個單位。
+  - name: 配重
+    nameEn: Counterweights
+    description: 巨型投石機和輕型投石車系攻擊力 +15%。

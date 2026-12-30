@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: khmer
+name: 高棉人
+nameEn: Khmer
+emblem: /aoe2/civs/khmer.png
+focus: 攻城武器和大象文明
+bonuses:
+  - 不需要建築即可升級到下一時代或解鎖其他建築
+  - 農夫不需要磨坊/城鎮中心即可存放食物
+  - 村民可以駐守在居住房舍裡
+  - 矛象伕移動速度 +10%
+teamBonus: 弩砲射程 +1
+uniqueUnits:
+  - name: 弩砲象
+    nameEn: Ballista Elephant
+    description: 高棉獨特攻城騎兵，可進行遠程穿透攻擊。可以摧毀樹木。擅長對抗步兵和遠程士兵。不擅長對抗騎兵和攻城武器。
+    icon: /aoe2/units/231.png
+uniqueTechs:
+  - name: 象牙劍
+    nameEn: Tusk Swords
+    description: 矛象伕攻擊力 +3。
+  - name: 雙弩箭
+    nameEn: Double Crossbow
+    description: 弩砲象和弩砲能一發雙箭。

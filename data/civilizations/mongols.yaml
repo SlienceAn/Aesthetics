@@ -1,0 +1,23 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: mongols
+name: 蒙古人
+nameEn: Mongols
+emblem: /aoe2/civs/mongols.png
+focus: 馬騎弓兵文明
+bonuses:
+  - 獵人工作速度 +40%
+  - 騎馬弓兵攻擊速度 +25%
+  - 偵察騎兵系與草原長矛騎兵在城堡/帝王時代生命值 +20/30%。
+teamBonus: 偵察騎兵系單位視野 +2
+uniqueUnits:
+  - name: 蒙古突騎
+    nameEn: Mangudai
+    description: 能快速攻擊的蒙古特殊馬騎弓兵。擅長對抗攻城武器和步兵。不擅長對抗矛兵、長槍兵陣線和駱駝騎兵。
+    icon: /aoe2/units/42.png
+uniqueTechs:
+  - name: 游牧
+    nameEn: Nomads
+    description: 失去的居住房舍不會減少人口空間
+  - name: 鑿岩機
+    nameEn: Drill
+    description: 攻城器製造所單位移動速度 +50%。

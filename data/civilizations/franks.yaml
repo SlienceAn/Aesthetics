@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: franks
+name: 法蘭克人
+nameEn: Franks
+emblem: /aoe2/civs/franks.png
+focus: 騎兵文明
+bonuses:
+  - 漿果採集者工作速度+15%
+  - 磨坊科技免費
+  - 從封建時代開始，騎乘單位生命值+20%
+  - 城堡時代/帝王時代的城堡花費-15/25%
+teamBonus: 騎士系視野+2
+uniqueUnits:
+  - name: 擲斧兵
+    nameEn: Throwing Axeman
+    description: 有遠程近戰攻擊能力的法蘭克特殊步兵。擅長對抗步兵。不擅長對抗弓兵單位和攻城武器。
+    icon: /aoe2/units/46.png
+uniqueTechs:
+  - name: 法蘭克敕令兵團
+    nameEn: Ordonnance Companies
+    description: 騎射弩兵黃金花費-40%。
+  - name: 騎士精神
+    nameEn: Chivalry
+    description: 廄訓練速度加快 +40%。

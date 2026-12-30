@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: celts
+name: 塞爾特人
+nameEn: Celts
+emblem: /aoe2/civs/celts.png
+focus: 步兵與攻城文明
+bonuses:
+  - 伐木工工作速度 +15%
+  - 塞爾特單位視線範圍內的牲畜不會被盜
+  - 黑暗/封建/城堡/帝王時代步兵移動速度 +5/10/15/20%
+  - 攻城武器攻擊速度 +25%
+teamBonus: 攻城器製造所工作速度 +20%
+uniqueUnits:
+  - name: 菘藍武士
+    nameEn: Woad Raider
+    description: 移動速度快的塞爾特特殊步兵。擅長對抗步兵與攻城武器。不擅長對抗弓兵單位與騎兵。
+    icon: /aoe2/units/47.png
+uniqueTechs:
+  - name: 堡壘
+    nameEn: Stronghold
+    description: 城堡和瞭望台系攻擊速度 +33%；城堡治療 7 格範圍內的友方步兵。
+  - name: 塞爾特狂熱
+    nameEn: Furor Celtica
+    description: 攻城武器 +40% 生命值。

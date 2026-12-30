@@ -1,0 +1,25 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: bengalis
+name: 孟加拉人
+nameEn: Bengalis
+emblem: /aoe2/civs/bengalis.png
+focus: 大象與海軍文明
+bonuses:
+  - 升級到下一個時代時，城鎮中心會產生 2 位村民
+  - 騎兵對抗矛兵攻擊 +2
+  - 大象單位受到的額外傷害 -25%，並提升該單位抵抗招降的能力
+  - 僧侶近戰護甲 +3/遠程護甲 +3
+  - 船艦每分鐘恢復 15 點生命值
+teamBonus: 貿易單位除了生產黃金外，還可生產 +10% 食物
+uniqueUnits:
+  - name: 戰車
+    nameEn: Ratha
+    description: 孟加拉特殊馬騎弓兵，可在近戰和遠程攻擊之間切換。擅於對付步兵。不擅於對付矛兵和駱駝騎兵。
+    icon: /aoe2/units/389.png
+uniqueTechs:
+  - name: 派
+    nameEn: Paiks
+    description: 戰車與大象單位攻擊速度提升 +20%。
+  - name: 大乘佛教
+    nameEn: Mahayana
+    description: 村民與僧侶佔用的人口空間減少 -10%。

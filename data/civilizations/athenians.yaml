@@ -1,0 +1,30 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: athenians
+name: 雅典人
+nameEn: Athenians
+emblem: /aoe2/civs/athenians.png
+focus: 步兵與海軍文明
+bonuses:
+  - 可在城鎮中心變更經濟、海軍與軍事等政策風格
+  - 變更政策會逐漸變得更昂貴，最高可達 50 黃金
+  - 伐木工會緩慢產生食物
+  - 希臘步兵移動速度快 15%
+teamBonus: 船塢科技研發速度快 50%
+uniqueUnits:
+  - name: 將軍
+    nameEn: Strategos
+    description: 有高攻擊力的雅典特殊步兵，能使附近單位的攻擊力 +1。擅長對抗步兵。不擅長對抗弓兵單位。
+    icon: /aoe2/units/624.png
+uniqueTechs:
+  - name: 步兵旅指揮官
+    nameEn: Taxiarchs
+    description: 將軍會為附近的近戰單位提供額外 +1 攻擊，而其光環範圍增加 33%。研究後停用三列槳戰船指揮官。
+  - name: 艾斯弗拉
+    nameEn: Eisphora
+    description: 希臘步兵的 50% 黃金花費以額外食物花費取代。研究後停用提洛同盟。
+  - name: 三列槳戰船指揮官
+    nameEn: Iphicratean Tactics
+    description: 槳帆船系的衝鋒攻擊造成額外範圍傷害且充能更快。研究後停用步兵旅指揮官。
+  - name: 提洛同盟
+    nameEn: Delian League
+    description: 港口與造船廠使附近的戰艦攻擊速度加快 15%。研究後停用艾斯弗拉。

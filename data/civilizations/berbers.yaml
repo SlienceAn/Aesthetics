@@ -1,0 +1,27 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: berbers
+name: 柏柏人
+nameEn: Berbers
+emblem: /aoe2/civs/berbers.png
+focus: 騎兵與海軍文明
+bonuses:
+  - 黑暗時代村民移動速度 +5%，封建時代開始速度 +10%
+  - 城堡/帝王時代馬廄單位費用 -15/20%
+  - 船艦移動速度 +10%
+teamBonus: 城堡時代開始可在射箭場生產標槍騎兵
+uniqueUnits:
+  - name: 標槍騎兵
+    nameEn: Genitour
+    description: 反弓兵騎乘矛兵，無法在近距離攻擊。擅長對抗遠程士兵。不擅長近身對抗其他單位。柏柏人及其盟友可訓練。
+    icon: /aoe2/units/201.png
+  - name: 駱駝弓騎兵
+    nameEn: Camel Archer
+    description: 柏柏人獨特騎乘弓兵。極擅長對抗騎乘弓兵。不擅長對抗長槍兵系、矛兵和駱駝騎兵。
+    icon: /aoe2/units/191.png
+uniqueTechs:
+  - name: 聚居堡壘
+    nameEn: Kasbah
+    description: 團隊的城堡工作速度提升 +25%。
+  - name: 馬格里布駱駝
+    nameEn: Maghrebi Camels
+    description: 駱駝單位每分鐘恢復 15 生命值。

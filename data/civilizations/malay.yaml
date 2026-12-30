@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: malay
+name: 馬來人
+nameEn: Malay
+emblem: /aoe2/civs/malay.png
+focus: 海軍文明
+bonuses:
+  - 升級至下一個時代的速度 +66%
+  - 免費升級步兵護甲
+  - 矛象伕在城堡/帝王時代時的花費 -25/35%
+  - 漁網花費 -33% 並提供食物 +200%
+teamBonus: 碼頭視線 +6
+uniqueUnits:
+  - name: 爪刀勇士
+    nameEn: Karambit Warrior
+    description: 馬來獨特步兵單位，僅佔 0.5 人口空間。數量越多越強。不擅長對抗害怕騎兵和遠程士兵。
+    icon: /aoe2/units/233.png
+uniqueTechs:
+  - name: 海上霸主
+    nameEn: Thalassocracy
+    description: 碼頭升級為海港。
+  - name: 強制徵兵
+    nameEn: Forced Levy
+    description: 生產民兵系消耗額外食物，而不消耗黃金。

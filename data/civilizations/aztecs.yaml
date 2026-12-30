@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: aztecs
+name: 阿茲特克人
+nameEn: Aztecs
+emblem: /aoe2/civs/aztecs.png
+focus: 步兵與僧侶文明
+bonuses:
+  - 開始時黃金 +50
+  - 村民攜帶量 +3
+  - 軍事單位訓練速度 +15%
+  - 每研究一項​​修道院科技即可讓僧侶生命值 +5
+teamBonus: 聖物產生黃金 +33%
+uniqueUnits:
+  - name: 豹勇士
+    nameEn: Jaguar Warrior
+    description: 阿茲特克獨特步兵。擊敗軍事單位後會獲得額外傷害。對步兵特別強。不擅長對付騎兵和弓兵單位。
+    icon: /aoe2/units/110.png
+uniqueTechs:
+  - name: 擲矛器
+    nameEn: Atlatl
+    description: 矛兵攻擊力 +1、射程 +1。
+  - name: 榮冠戰爭
+    nameEn: Garland Wars
+    description: 步兵攻擊力 +4。

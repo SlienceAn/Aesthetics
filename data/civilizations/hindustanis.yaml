@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: hindustanis
+name: 印度斯坦人
+nameEn: Hindustanis
+emblem: /aoe2/civs/hindustanis.png
+focus: 駱駝與火藥文明
+bonuses:
+  - 黑暗/封建/城堡/帝王時代村民費用 -8/13/18/23%
+  - 駱駝騎兵攻擊速度 +20%
+  - 火藥部隊 +1 近戰護甲/+1 遠程護甲
+  - 可在帝王時代建造商隊旅館
+teamBonus: 偵察騎兵系和駱駝單位對建築的攻擊 +2
+uniqueUnits:
+  - name: 帝王駱駝騎兵
+    nameEn: Imperial Camel Rider
+    description: 移動速度快的反騎兵騎兵。擅長對付騎乘單位。不擅長對付步兵、僧侶和步弓兵。
+    icon: /aoe2/units/185.png
+  - name: 古拉姆
+    nameEn: Ghulam
+    description: 印度斯坦特殊步兵，其長矛可穿透多個目標。擅於對付弓兵單位和長槍兵系。不擅於對付騎兵。
+    icon: /aoe2/units/385.png
+uniqueTechs:
+  - name: 大幹道
+    nameEn: Grand Trunk Road
+    description: 所有黃金收入速度 +10%；市集交易費用降低至 10%。
+  - name: 印度火銃
+    nameEn: Shatagni
+    description: 火槍兵射程 +2。

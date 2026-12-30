@@ -1,0 +1,23 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: mayans
+name: 馬雅
+nameEn: Mayans
+emblem: /aoe2/civs/mayans.png
+focus: 弓兵文明
+bonuses:
+  - 開始時村民 +1，但食物 -50
+  - 資源持續時間 +15%
+  - 封建/城堡/帝王時代步弓兵的成本 -10/20/30%
+teamBonus: 城牆成本 -50%
+uniqueUnits:
+  - name: 羽毛箭射手
+    nameEn: Plumed Archer
+    description: 馬雅的獨特步弓兵，移動速度快。擅長對付弓兵單位和步兵。不擅長對付騎兵。
+    icon: /aoe2/units/108.png
+uniqueTechs:
+  - name: 胡爾切擲矛兵
+    nameEn: Hul'che Javelineers
+    description: 矛兵能發射額外箭矢。
+  - name: 霍爾坎戰士
+    nameEn: Holcans
+    description: 鷹勇士生命值 +40。

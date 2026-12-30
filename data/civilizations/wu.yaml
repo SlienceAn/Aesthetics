@@ -1,0 +1,32 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: wu
+name: 吳國
+nameEn: Wu
+emblem: /aoe2/civs/wu.png
+focus: 步兵與海軍文明
+bonuses:
+  - 軍事生產建築與碼頭建造完成時提供+55食物
+  - 封建/城堡/帝王時代的步兵每分鐘恢復10/15/30生命值
+  - 帝王時代的劍士與黑光騎攻擊力+2
+  - 航海技術、船塢免費
+teamBonus: 居住房舍建造速度+100%
+uniqueUnits:
+  - name: 劍兵
+    nameEn: Jian Swordsman
+    description: 吳國獨特的衝擊步兵，達到傷害閾值時會獲得移動速度和攻擊力，但會損失護甲。對抗弓兵單位時異常強大。不擅於對付民兵系單位。
+    icon: /aoe2/units/437.png
+  - name: 火弓兵
+    nameEn: Fire Archer
+    description: 吳國的獨特步弓兵，會對單位發射多隻箭，並且對建築使用遠程攻擊。對步兵、攻城武器和建築有很強的攻擊力。不擅於對付騎兵和矛兵。
+    icon: /aoe2/units/436.png
+  - name: 孫堅
+    nameEn: Sun Jian
+    description: 吳國獨特的騎兵英雄，能提高周圍單位的移動速度。非常強大。有一項限制，無法招降。
+    icon: /aoe2/units/467.png
+uniqueTechs:
+  - name: 赤壁戰術
+    nameEn: Red Cliff Tactics
+    description: 爆破船和火弓兵對船隻和建築造成火焰傷害。
+  - name: 虎踞砲
+    nameEn: Sitting Tiger
+    description: 牽引投石機和樓船巨型投石機會發射額外投射物。

@@ -1,0 +1,31 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: wei
+name: 魏國
+nameEn: Wei
+emblem: /aoe2/civs/wei.png
+focus: 騎兵文明
+bonuses:
+  - 每研發一項經濟升級，便獲得一名免費村民
+  - 在城堡/帝王時代，黑光騎與鮮卑劫掠者 +20/30% 生命值
+  - 牽引投石機和樓船花費 -25%
+teamBonus: 騎兵對抗攻城武器攻擊 +2
+uniqueUnits:
+  - name: 鮮卑劫掠者
+    nameEn: Xianbei Raider
+    description: 魏國特有馬騎弓兵，具有蓄力遠程攻擊。對步兵強大。不擅於對付矛兵和駱駝騎兵。
+    icon: /aoe2/units/433.png
+  - name: 虎賁騎
+    nameEn: Tiger Cavalry
+    description: 魏國獨特的騎兵，擊敗敵方軍事單位後可獲得生命值和攻擊力。對抗遠程士兵時異常強大。不擅於對抗長槍兵系單位。
+    icon: /aoe2/units/432.png
+  - name: 曹操
+    nameEn: Cao Cao
+    description: 魏國獨特的騎兵英雄，能提高周圍單位的攻擊速度。非常強大。有一項限制，無法招降。
+    icon: /aoe2/units/465.png
+uniqueTechs:
+  - name: 屯田
+    nameEn: Tuntian
+    description: 士兵被動生產食物。
+  - name: 明光護甲
+    nameEn: Ming-Kuang Armor
+    description: 騎乘單位 +4 近戰護甲。

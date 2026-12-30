@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: koreans
+name: 朝鮮人
+nameEn: Koreans
+emblem: /aoe2/civs/koreans.png
+focus: 防禦與海軍文明
+bonuses:
+  - 石礦工工作速度 +20%
+  - 遠程士兵與步兵減少 50% 木材成本
+  - 弓兵護甲與箭塔免費升級 (火炮塔需要化學)
+  - 戰船減少 20% 木材成本
+teamBonus: 村民 +3 視野
+uniqueUnits:
+  - name: 龜甲船
+    nameEn: Turtle Ship
+    description: 朝鮮獨特的攻城戰艦，擁有高護甲和高攻擊力。擅長對抗大多數戰艦和建築。不擅長對抗戰船。
+    icon: /aoe2/units/116.png
+  - name: 馬戰車
+    nameEn: War Wagon
+    description: 朝鮮特殊馬騎弓兵。速度緩慢但耐力強。擅長對抗步兵和弓箭單位。不擅長對抗長槍兵系、矛兵和駱駝騎兵。
+    icon: /aoe2/units/117.png
+uniqueTechs:
+  - name: 邑城
+    nameEn: Eupseong
+    description: 瞭望台系 +2 射程。
+  - name: 投擲器
+    nameEn: Shinkichon
+    description: 火箭車和龜甲船 +1 射程，發射額外的砲彈。

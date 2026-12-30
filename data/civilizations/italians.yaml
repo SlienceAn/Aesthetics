@@ -1,0 +1,29 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: italians
+name: 義大利人
+nameEn: Italians
+emblem: /aoe2/civs/italians.png
+focus: 弓箭手與海軍文明
+bonuses:
+  - 進入下一個時代費用 -15%
+  - 步弓兵和傭兵 +1 近戰護甲/+1 遠程護甲
+  - 碼頭和大學科技費用 -25%
+  - 火藥單位費用 -20%
+  - 漁船費用 -15%
+teamBonus: 帝王時代軍營可生產傭兵
+uniqueUnits:
+  - name: 傭兵
+    nameEn: Condottiero
+    description: 移動快速的反火藥步兵。擅長對抗火藥單位。不擅長對抗騎兵和弓兵單位。可由義大利人和其盟友訓練。
+    icon: /aoe2/units/134.png
+  - name: 熱那亞弩手
+    nameEn: Genoese Crossbowman
+    description: 義大利獨特的步弓兵，特別擅長對抗騎兵。不擅長對抗弓兵單位和攻城武器。
+    icon: /aoe2/units/133.png
+uniqueTechs:
+  - name: 絲綢之路
+    nameEn: Silk Road
+    description: 貿易單位便宜 50%。
+  - name: 火器學
+    nameEn: Pirotechnia
+    description: 火槍兵造成 +15% 穿透傷害且更準確。

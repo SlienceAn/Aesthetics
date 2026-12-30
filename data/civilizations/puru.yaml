@@ -1,0 +1,35 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: puru
+name: 波魯
+nameEn: Puru
+emblem: /aoe2/civs/puru.png
+focus: 弓兵與大象文明
+bonuses:
+  - 村民在採集石料時會緩慢獲得食物
+  - 石礦的蘊含量增加 30%
+  - 村民與漁船從牡蠣採集資源的速度加快 15%
+  - 附近沒有敵人時，馬廄單位每分鐘回復 25 點生命值 (從古典時代開始)
+  - 輕型小船的成本 -10%，且從文明時代開始，每升級一個時代攻擊力 +1
+teamBonus: 貿易馬車的移動速度加快 15%
+uniqueUnits:
+  - name: 薩納哈
+    nameEn: Sannahya
+    description: 波魯的特殊重裝戰象，可抵抗額外傷害與招降，但需要兩個人口空間。對近距離單位有優勢。對女祭司與長槍兵系處於劣勢。
+    icon: /aoe2/units/710.png
+  - name: 帕提尤達長弓兵
+    nameEn: Pattiyodha Longbowman
+    description: 波魯獨特重裝弓兵，對近距離單位造成額外傷害。對遠程士兵與攻城武器則較弱。
+    icon: /aoe2/units/702.png
+uniqueTechs:
+  - name: 踐踏與殺戮
+    nameEn: Vadhavadha
+    description: 薩納哈的踐踏傷害獲得改善。研究後將停用葉形箭頭。
+  - name: 吠陀教義
+    nameEn: Vedic Teachings
+    description: 在學院研究的每項科技都會使村民的工作效率提升2%(最高20%)。研究後將停用軍隊行營。
+  - name: 葉形箭頭
+    nameEn: Leaf-Headed Shafts
+    description: 帕提尤達長弓兵的近距離射擊傷害提升。研究後將停用踐踏與殺戮。
+  - name: 軍隊行營
+    nameEn: Skandhavaras
+    description: 堡壘可個別使用陣地升級。研究後將停用吠陀教義。

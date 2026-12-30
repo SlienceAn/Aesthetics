@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: vietnamese
+name: 越南人
+nameEn: Vietnamese
+emblem: /aoe2/civs/vietnamese.png
+focus: 弓兵文明
+bonuses:
+  - 遊戲開始時即揭露敵方城鎮中心位置
+  - 經濟升級免耗木材且研究速度+100%
+  - 徒步弓兵與矛兵生命值+20%
+  - 徵兵技術免費
+teamBonus: 帝王時代可升級為帝王戰矛兵
+uniqueUnits:
+  - name: 帝王戰矛兵
+    nameEn: Imperial Skirmisher
+    description: 反弓兵的矛兵，無法近戰攻擊。擅長對抗遠程士兵和長槍兵系。不擅長對抗近戰單位。越南和其盟友皆可訓練。
+    icon: /aoe2/units/229.png
+  - name: 藤甲弓兵
+    nameEn: Rattan Archer
+    description: 越南的獨特步弓兵，擁有優異的遠程護甲。擅長對抗弓兵單位和步兵。不擅長對抗騎兵、矛兵和攻城武器。
+    icon: /aoe2/units/232.png
+uniqueTechs:
+  - name: 恰特拉傘
+    nameEn: Chatras
+    description: 矛象伕生命值 +100。
+  - name: 紙幣
+    nameEn: Paper Money
+    description: 伐木工不僅能產生木材，還能緩慢地產生黃金。

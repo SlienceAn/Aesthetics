@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: turks
+name: 土耳其人
+nameEn: Turks
+emblem: /aoe2/civs/turks.png
+focus: 火藥文明
+bonuses:
+  - 金礦工工作速度 +25%
+  - 偵察騎兵系單位遠距護甲 +1 及升級免費
+  - 化學免費；火藥科技成本 -50%
+  - 火藥單位 +25% 生命值
+teamBonus: 火藥單位訓練速度 +25%
+uniqueUnits:
+  - name: 土耳其火槍兵
+    nameEn: Janissary
+    description: 擁有強大攻擊力的土耳其獨特火槍兵。擅長對抗步兵。不擅長對抗弓兵單位和矛長。
+    icon: /aoe2/units/39.png
+uniqueTechs:
+  - name: 采邑騎兵
+    nameEn: Sipahi
+    description: 馬騎弓兵生命值 +20。
+  - name: 砲兵
+    nameEn: Artillery
+    description: 火炮塔、火炮和火砲戰船射程 +2。

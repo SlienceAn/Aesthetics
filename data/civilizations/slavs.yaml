@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: slavs
+name: 斯拉夫人
+nameEn: Slavs
+emblem: /aoe2/civs/slavs.png
+focus: 步兵與攻城文明
+bonuses:
+  - 農夫工作速度 +15%
+  - 縱火、軟甲免費
+  - 攻城器製造所單位費用 -15%
+  - 僧侶移動速度 +20%
+teamBonus: 軍事建築 (城堡除外) 提供人口空間 +5
+uniqueUnits:
+  - name: 貴族鐵騎
+    nameEn: Boyar
+    description: 擁有高級近戰護甲的斯拉夫特殊騎兵。擅長在近距離對抗敵方單位。不擅長對抗長槍兵陣線和僧侶。
+    icon: /aoe2/units/114.png
+uniqueTechs:
+  - name: 羅斯堡壘
+    nameEn: Detinets
+    description: 將 40% 城堡和瞭望台系的石料成本替換為額外的木材成本。
+  - name: 王家侍從
+    nameEn: Druzhina
+    description: 步兵造成踐踏傷害。

@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: saxons
+name: 撒克遜人
+nameEn: Saxons
+emblem: /aoe2/civs/saxons.png
+focus: 步兵與防禦文明
+bonuses:
+  - 建造磨坊、伐木場與採礦營地時，+50 食物與 +10 石料
+  - 每控制一座城鎮中心或城堡，步兵花費 -5% (最多 -20%)
+  - 從城堡時代開始，塔與城堡發射的基礎箭矢數量 +100%
+  - 維京長船與重型投石弩砲戰船耐用度 +20%
+teamBonus: 修復者工作速度 +25%
+uniqueUnits:
+  - name: 扈從親衛隊
+    nameEn: Hearth Troop
+    description: 撒克遜特殊步兵，進入近戰前會投擲標槍。擅長對抗遠程部隊。不擅對抗騎兵。
+    icon: /aoe2/units/904.png
+uniqueTechs:
+  - name: 徵募教士
+    nameEn: Clerical Recruitment
+    description: 僧侶招降範圍+1；訓練速度+33%。
+  - name: 盾牆
+    nameEn: Shield Wall
+    description: 步兵結陣時獲得額外護甲。

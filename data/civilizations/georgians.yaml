@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: georgians
+name: 喬治亞人
+nameEn: Georgians
+emblem: /aoe2/civs/georgians.png
+focus: 防禦和騎兵文明
+bonuses:
+  - 從一輛騾車開始
+  - 單位和建築居高臨下戰鬥時傷害 -15%
+  - 騎馬單位在封建/城堡/帝王時代時每分鐘恢復生命值 2/8/14 點
+  - 強化教堂讓半徑 9 格內的村民工作效率 +10%
+teamBonus: 建築修復成本 -25%
+uniqueUnits:
+  - name: 莫納斯帕
+    nameEn: Monaspa
+    description: 喬治亞特殊重裝騎兵單位，周圍有其他莫納斯帕騎兵或騎士系單位時會變得更強。擅長對抗步兵與騎兵。不擅長對抗長槍兵系單位和駱駝騎兵。
+    icon: /aoe2/units/408.png
+uniqueTechs:
+  - name: 斯萬塔
+    nameEn: Svan Towers
+    description: 防禦工事攻擊 +2；瞭望台系能造成穿透傷害。
+  - name: 阿茲諾騎兵
+    nameEn: Aznauri Cavalry
+    description: 騎兵單位佔用人口空間 -20%。

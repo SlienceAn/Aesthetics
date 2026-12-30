@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: chinese
+name: 中國人
+nameEn: Chinese
+emblem: /aoe2/civs/chinese.png
+focus: 弓兵及火藥文明
+bonuses:
+  - 開始時村民 +3，但木材 -50 及食物 -200
+  - 封建/城堡/帝王時代的科技費用 -5/10/15%
+  - 城鎮中心視野 +7 並提供人口空間 +15
+  - 火矛兵和火戰船在城堡/帝王時代移動速度 +5/10%
+teamBonus: 農場食物 +10%
+uniqueUnits:
+  - name: 龍舟
+    nameEn: Dragon Ship
+    description: 中國獨特戰艦，可在近距離噴火。對戰船系強勢。對爆破船弱勢。
+    icon: /aoe2/units/178.png
+  - name: 連弩兵
+    nameEn: Chu Ko Nu
+    description: 能快速射擊的中國獨特弓兵。擅長對抗步兵。不擅長對抗弓兵和攻城武器。
+    icon: /aoe2/units/36.png
+uniqueTechs:
+  - name: 長城
+    nameEn: Great Wall
+    description: 城牆、瞭望台系和火炮塔 +30% 生命值。
+  - name: 火箭技術
+    nameEn: Rocketry
+    description: 弩砲、火箭車和樓船 +25% 攻擊力；樓船可發射火箭。

@@ -1,0 +1,23 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: malians
+name: 馬利人
+nameEn: Malians
+emblem: /aoe2/civs/malians.png
+focus: 步兵文明
+bonuses:
+  - 建築木材費用 -15%
+  - 村民存放黃金 +10%
+  - 軍營單位在封建/城堡/帝王時代的遠程護甲 +1/+2/+3
+teamBonus: 大學工作速度 +80%
+uniqueUnits:
+  - name: 飛刀女獵手
+    nameEn: Gbeto
+    description: 馬利人特殊步兵，具有遠程近戰攻擊。移動速度快。擅長對抗步兵和攻城武器。不擅長對抗遠程士兵。
+    icon: /aoe2/units/197.png
+uniqueTechs:
+  - name: 部落領袖
+    nameEn: Tigui
+    description: 沒有駐軍時，城鎮中心也能夠發射箭矢。
+  - name: 驃悍精神
+    nameEn: Farimba
+    description: 騎兵的攻擊力 +5。

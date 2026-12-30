@@ -1,0 +1,28 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: huns
+name: 匈人
+nameEn: Huns
+emblem: /aoe2/civs/huns.png
+focus: 騎兵文明
+bonuses:
+  - 不需要居住房舍，但開始時木材 -100
+  - 城堡/帝王時代馬弓騎兵的成本 -10/20%
+  - 巨型投石機對單位和小型目標的命中率更高
+  - 在游牧地圖上，第一座城鎮中心會產生偵察騎兵
+teamBonus: 馬廄工作速度 +20%
+uniqueUnits:
+  - name: 答剌罕騎兵
+    nameEn: Tarkan
+    description: 匈奴獨特重裝騎兵，對建築有攻擊加成。擅長對付建築和遠程士兵。不擅長對付長槍兵系和駱駝騎兵。
+    icon: /aoe2/units/105.png
+  - name: 答剌罕騎兵
+    nameEn: Tarkan
+    description: 匈奴獨特重裝騎兵，對建築有攻擊加成。擅長對付建築和遠程士兵。不擅長對付長槍兵系和駱駝騎兵。
+    icon: /aoe2/units/105.png
+uniqueTechs:
+  - name: 掠奪者
+    nameEn: Marauders
+    description: 答剌罕騎兵可在馬廄中訓練。
+  - name: 無神論
+    nameEn: Atheism
+    description: 敵方聖物產生的資源 -50%；世界奇觀和聖物勝利所需時間 +100 年。

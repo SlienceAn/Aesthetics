@@ -1,0 +1,24 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: danes
+name: 丹麥人
+nameEn: Danes
+emblem: /aoe2/civs/danes.png
+focus: 步兵與攻城文明
+bonuses:
+  - 漁船與村民存放的食物量 +5%
+  - 摧毀建築可掠奪相當於其建造花費 25% 的資源
+  - 軍營與攻城器製造所升級的黃金花費 -66%
+  - 瓦蘭吉衛隊與維京長船移動速度 +10%
+teamBonus: 攻城武器視野 +2
+uniqueUnits:
+  - name: 尤姆斯維京
+    nameEn: Jomsviking
+    description: 丹麥特殊步兵，攻擊建築與船隻時會投擲火把。極為擅長對抗騎兵與建築。不擅對抗遠程部隊。
+    icon: /aoe2/units/908.png
+uniqueTechs:
+  - name: 狂化
+    nameEn: Hamask
+    description: 步兵生命值越低，造成的傷害越高。
+  - name: 北人之怒
+    nameEn: Northmen's Fury
+    description: 輕型投石車系與重型投石弩砲戰船射程 +1；攻城武器與攻城戰艦對建築攻擊力 +40%。
