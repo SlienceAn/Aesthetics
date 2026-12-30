@@ -1,5 +1,5 @@
 // 從 aoe2techtree 產生 data/civilizations/<slug>.yaml 與圖示。
-// 用法：npm run sync-civs -- ethiopians
+// 用法：pnpm sync-civs ethiopians
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { stringify } from "yaml";
@@ -61,7 +61,7 @@ function parseDescription(text: string): string {
 
 const slugs = process.argv.slice(2);
 if (slugs.length === 0) {
-  console.error("請指定文明，例如：npm run sync-civs -- ethiopians");
+  console.error("請指定文明，例如：pnpm sync-civs ethiopians");
   process.exit(1);
 }
 

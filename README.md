@@ -15,10 +15,10 @@
 
 ## 本機啟動
 
-只需要 Node.js 22：
+只需要 Node.js 22 和 pnpm 10 以上：
 
 ```bash
-cd frontend && npm ci && npm run dev
+cd frontend && pnpm install && pnpm dev
 ```
 
 開啟 <http://localhost:3000>。修改 YAML 後重新整理頁面就會更新。
@@ -32,7 +32,7 @@ cd frontend && npm ci && npm run dev
 3. 另開終端機匯入資料：
 
    ```bash
-   cd scripts && npm ci && DATABASE_URL=postgres://aesthetics:aesthetics@localhost:5432/aesthetics npm run import-to-db
+   cd scripts && pnpm install && DATABASE_URL=postgres://aesthetics:aesthetics@localhost:5432/aesthetics pnpm import-to-db
    ```
 
 後端測試（`cd backend && ./mvnw verify`）也需要資料庫。
@@ -40,8 +40,8 @@ cd frontend && npm ci && npm run dev
 ## 新增資料
 
 1. 在 `data/buildings/` 新增 `<slug>.yaml`，檔名要和 `slug` 相同，欄位見 `data/schema/`。文明用下面的 `sync-civs` 產生。
-2. 在 `scripts/` 執行 `npm run check-data`。
-3. 可選：執行 `npm run sync`，抓取維基百科摘要到 `data/cache/`，並核對 Wikidata ID。
+2. 在 `scripts/` 執行 `pnpm check-data`。
+3. 可選：執行 `pnpm sync`，抓取維基百科摘要到 `data/cache/`，並核對 Wikidata ID。
 
 新增建築類型時，修改 `data/schema/building.schema.json` 的 `type`。
 
@@ -50,7 +50,7 @@ cd frontend && npm ci && npm run dev
 在 `scripts/` 執行，可一次指定多個文明：
 
 ```bash
-npm run sync-civs -- ethiopians
+pnpm sync-civs ethiopians
 ```
 
 腳本從 [aoe2techtree](https://github.com/SiegeEngineers/aoe2techtree) 的固定版本抓取加成、特殊單位、特殊科技和圖示，產生 `data/civilizations/<slug>.yaml` 與 `frontend/public/aoe2/`，**不要手改這些檔案**。遊戲更新時，修改 `scripts/src/sync-civs.ts` 的 `COMMIT` 再重跑。
@@ -67,7 +67,7 @@ npm run sync-civs -- ethiopians
 - `GET /v3/api-docs`：OpenAPI
 - `GET /actuator/health`：健康檢查
 
-API 格式改變後，啟動後端並在 `frontend/` 執行 `npm run types:gen` 更新型別。
+API 格式改變後，啟動後端並在 `frontend/` 執行 `pnpm types:gen` 更新型別。
 
 ## 部署
 
