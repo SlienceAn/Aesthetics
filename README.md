@@ -46,7 +46,7 @@ npm run sync-civs -- ethiopians
 
 腳本從 [aoe2techtree](https://github.com/SiegeEngineers/aoe2techtree) 的固定版本抓取加成、特殊單位、特殊科技和圖示，產生 `data/civilizations/<slug>.yaml` 與 `frontend/public/aoe2/`，**不要手改這些檔案**。遊戲更新時，修改 `scripts/src/sync-civs.ts` 的 `COMMIT` 再重跑。
 
-自己寫的文明介紹放在 `data/intros/<slug>.md`，不會被覆蓋。
+每個文明還要有自己寫的 `data/profiles/<slug>.yaml`（洲別、奇觀、介紹），重跑腳本不會被覆蓋。
 
 遊戲內容屬於 Microsoft，授權說明見 `frontend/public/aoe2/NOTICE.txt`。
 

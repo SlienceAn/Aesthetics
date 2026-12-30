@@ -1,3 +1,25 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
 slug: byzantines
-name: 拜占庭
+name: 拜占庭人
 nameEn: Byzantines
+emblem: /aoe2/civs/byzantines.png
+focus: 防禦文明
+bonuses:
+  - 黑暗/封建/城堡/帝王時代的建築耐用度+10/20/30/40%
+  - 駱駝騎兵、矛兵與長槍兵系花費-25%
+  - 城鎮瞭望、城鎮巡邏免費
+  - 演進至帝王時代的花費-33%
+  - 火戰船與德羅蒙戰艦攻擊速度+25%
+teamBonus: 僧侶治療速度+100%
+uniqueUnits:
+  - name: 拜占庭聖騎兵
+    nameEn: Cataphract
+    description: 拜占庭獨特重裝騎兵。對抗步兵極為強大。不擅長對抗弓兵單位。
+    icon: /aoe2/units/35.png
+uniqueTechs:
+  - name: 希臘之火
+    nameEn: Greek Fire
+    description: 火戰船射程 +1；德羅蒙戰艦與火炮塔提升爆炸範圍。
+  - name: 後勤
+    nameEn: Logistica
+    description: 拜占庭聖騎兵與瓦蘭吉衛隊會造成踐踏傷害。

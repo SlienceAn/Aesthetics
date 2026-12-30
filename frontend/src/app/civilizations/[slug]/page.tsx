@@ -3,6 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { BuildingCard } from "@/components/BuildingCard";
 import { GameData } from "@/components/GameData";
+import { VisitedToggle } from "@/components/VisitedToggle";
 import { getCivilization } from "@/lib/api";
 
 type Props = PageProps<"/civilizations/[slug]">;
@@ -25,6 +26,9 @@ export default async function CivilizationPage({ params }: Props) {
       <p className="lead">
         {civilization.nameEn}
         {civilization.focus && `・${civilization.focus}`}
+      </p>
+      <p>
+        <VisitedToggle slug={civilization.slug} />
       </p>
       {civilization.summary && <p>{civilization.summary}</p>}
       <GameData civilization={civilization} />

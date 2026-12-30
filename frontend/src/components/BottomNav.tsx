@@ -1,20 +1,36 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 import styles from "./BottomNav.module.css";
+import { Icon } from "./Icon";
 
-const ITEMS = [
-  { href: "/", label: "首頁" },
-  { href: "/monasteries", label: "修道院" },
-];
-
+/** 手機版導覽；電腦版使用 Header。 */
 export function BottomNav() {
   const pathname = usePathname();
+  const params = useSearchParams();
+  const showingVisited = pathname === "/" && params.get("visited") === "yes";
+  const items = [
+    { href: "/", label: "總覽", icon: "overview", active: pathname === "/" && !showingVisited },
+    {
+      href: "/monasteries",
+      label: "修道院",
+      icon: "monasteries",
+      active: pathname === "/monasteries",
+    },
+    { href: "/random", label: "隨機", icon: "random", active: false },
+    { href: "/?visited=yes", label: "已到訪", icon: "visited", active: showingVisited },
+  ];
   return (
     <nav className={styles.nav} aria-label="主要導覽">
-      {ITEMS.map(({ href, label }) => (
-        <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined}>
+      {items.map(({ href, label, icon, active }) => (
+        <Link
+          key={href}
+          href={href}
+          prefetch={href === "/random" ? false : undefined}
+          aria-current={active ? "page" : undefined}
+        >
+          <Icon name={`nav-${icon}`} width={20} />
           {label}
         </Link>
       ))}

@@ -60,9 +60,12 @@ export interface components {
             slug: string;
             name: string;
             nameEn: string;
-            summary?: string;
             emblem?: string;
             focus?: string;
+            region?: string;
+            wonder?: string;
+            /** @description 特殊單位的中英文名稱，供搜尋用 */
+            uniqueUnitNames: string[];
         };
         BuildingResponse: {
             slug: string;
@@ -83,6 +86,8 @@ export interface components {
             summary?: string;
             emblem?: string;
             focus?: string;
+            region?: string;
+            wonder?: string;
             bonuses: string[];
             teamBonus?: string;
             uniqueUnits: components["schemas"]["UniqueUnitResponse"][];

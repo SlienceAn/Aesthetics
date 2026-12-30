@@ -1,5 +1,6 @@
 package com.sliencean.aesthetics;
 
+import static org.hamcrest.Matchers.contains;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
@@ -41,7 +42,8 @@ class ApiIntegrationTest {
     void listsCivilizations() throws Exception {
         mvc.perform(get("/api/civilizations"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$[?(@.slug == 'test-civ')].name").value("測試"));
+                .andExpect(jsonPath("$[?(@.slug == 'test-civ')].name").value("測試"))
+                .andExpect(jsonPath("$[?(@.slug == 'test-civ')].uniqueUnitNames[*]").value(contains("單位", "Unit")));
     }
 
     @Test

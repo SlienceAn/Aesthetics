@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { basename, join } from "node:path";
-import { Ajv2020 } from "ajv/dist/2020.js";
+import { Ajv2020, type ValidateFunction } from "ajv/dist/2020.js";
 import { parse } from "yaml";
 
 export const DATA_DIR = join(import.meta.dirname, "../../data");
@@ -16,6 +16,12 @@ export interface Civilization {
   teamBonus?: string;
   uniqueUnits?: UniqueUnit[];
   uniqueTechs?: UniqueTech[];
+}
+
+export interface Profile {
+  region: string;
+  wonder?: string;
+  summary?: string;
 }
 
 export interface UniqueTech {
@@ -52,33 +58,39 @@ export interface Building {
 
 const ajv = new Ajv2020({ allErrors: true });
 
+function compile<T>(schema: string) {
+  return ajv.compile<T>(JSON.parse(readFileSync(join(DATA_DIR, "schema", schema), "utf8")));
+}
+
+/** 讀取並驗證一個 YAML；有問題時記錄錯誤並回傳 undefined。 */
+function readYaml<T>(path: string, validate: ValidateFunction<T>, errors: string[]): T | undefined {
+  if (!path.endsWith(".yaml")) {
+    errors.push(`${path}: 只接受 .yaml 檔`);
+    return undefined;
+  }
+  let item: unknown;
+  try {
+    item = parse(readFileSync(join(DATA_DIR, path), "utf8"));
+  } catch (e) {
+    errors.push(`${path}: YAML 語法錯誤：${(e as Error).message}`);
+    return undefined;
+  }
+  if (validate(item)) return item;
+  for (const e of validate.errors ?? []) {
+    errors.push(`${path}: ${e.instancePath || "/"} ${e.message} ${JSON.stringify(e.params)}`);
+  }
+  return undefined;
+}
+
 function loadDir<T extends { slug: string }>(dir: string, schema: string, errors: string[]): T[] {
-  const validate = ajv.compile<T>(
-    JSON.parse(readFileSync(join(DATA_DIR, "schema", schema), "utf8")),
-  );
+  const validate = compile<T>(schema);
   const items: T[] = [];
   for (const file of readdirSync(join(DATA_DIR, dir)).sort()) {
-    const label = `${dir}/${file}`;
-    if (!file.endsWith(".yaml")) {
-      errors.push(`${label}: 只接受 .yaml 檔`);
-      continue;
-    }
-    let item: unknown;
-    try {
-      item = parse(readFileSync(join(DATA_DIR, dir, file), "utf8"));
-    } catch (e) {
-      errors.push(`${label}: YAML 語法錯誤：${(e as Error).message}`);
-      continue;
-    }
-    if (!validate(item)) {
-      for (const e of validate.errors ?? []) {
-        errors.push(`${label}: ${e.instancePath || "/"} ${e.message} ${JSON.stringify(e.params)}`);
-      }
-      continue;
-    }
+    const item = readYaml(`${dir}/${file}`, validate, errors);
+    if (!item) continue;
     // 檔名等於 slug，因此 slug 也不會重複
     if (item.slug !== basename(file, ".yaml")) {
-      errors.push(`${label}: slug「${item.slug}」和檔名不一致`);
+      errors.push(`${dir}/${file}: slug「${item.slug}」和檔名不一致`);
     }
     items.push(item);
   }
@@ -106,14 +118,17 @@ export function loadData() {
     }
   }
 
-  const intros = new Map<string, string>();
-  for (const file of readdirSync(join(DATA_DIR, "intros"))) {
-    if (file === "README.md") continue;
-    const slug = basename(file, ".md");
-    const text = readFileSync(join(DATA_DIR, "intros", file), "utf8").trim();
-    if (!civSlugs.has(slug)) errors.push(`intros/${file}: 找不到對應的文明`);
-    if (!text) errors.push(`intros/${file}: 內容是空的`);
-    intros.set(slug, text);
+  const profiles = new Map<string, Profile>();
+  const validateProfile = compile<Profile>("profile.schema.json");
+  for (const file of readdirSync(join(DATA_DIR, "profiles")).sort()) {
+    const profile = readYaml(`profiles/${file}`, validateProfile, errors);
+    if (!profile) continue;
+    const slug = basename(file, ".yaml");
+    if (!civSlugs.has(slug)) errors.push(`profiles/${file}: 找不到對應的文明`);
+    profiles.set(slug, profile);
+  }
+  for (const slug of civSlugs) {
+    if (!profiles.has(slug)) errors.push(`civilizations/${slug}.yaml: 缺少 profiles/${slug}.yaml`);
   }
 
   const buildingSlugs = new Set(buildings.map((b) => b.slug));
@@ -126,5 +141,5 @@ export function loadData() {
   if (errors.length > 0) {
     throw new Error(`資料有 ${errors.length} 個錯誤：\n- ${errors.join("\n- ")}`);
   }
-  return { civilizations, buildings, intros };
+  return { civilizations, buildings, profiles };
 }

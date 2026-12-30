@@ -8,7 +8,7 @@ if (!connectionString) {
   process.exit(1);
 }
 
-const { civilizations, buildings, intros } = loadData();
+const { civilizations, buildings, profiles } = loadData();
 if (civilizations.length === 0) {
   console.error("沒有任何文明資料，為避免清空資料庫已停止");
   process.exit(1);
@@ -26,10 +26,14 @@ try {
   await client.query("DELETE FROM unique_tech");
   await client.query("DELETE FROM civilization");
   for (const c of civilizations) {
+    const profile = profiles.get(c.slug);
     await client.query(
-      `INSERT INTO civilization (slug, name, name_en, summary, emblem, focus, team_bonus)
-       VALUES ($1, $2, $3, $4, $5, $6, $7)`,
-      [c.slug, c.name, c.nameEn, intros.get(c.slug), c.emblem, c.focus, c.teamBonus],
+      `INSERT INTO civilization (slug, name, name_en, summary, emblem, focus, team_bonus, region, wonder)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9)`,
+      [
+        c.slug, c.name, c.nameEn, profile?.summary, c.emblem, c.focus, c.teamBonus,
+        profile?.region, profile?.wonder,
+      ],
     );
     for (const [position, text] of (c.bonuses ?? []).entries()) {
       await client.query(

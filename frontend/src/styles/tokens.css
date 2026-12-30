@@ -1,9 +1,25 @@
+/* 數值取自 Figma「Wonders-UIUX」 */
 :root {
-  --color-bg: #faf5eb;
-  --color-surface: #fffdf8;
-  --color-border: #e0d3b4;
-  --color-text: #3d2e20;
-  --color-muted: #7d5c3c;
+  --color-bg: #f4ecdc;
+  --color-bg-glow: #fbf3df;
+  --color-surface: #fbf7ec;
+  --color-field: #ffffff;
+  --color-header: rgb(233 217 184 / 92%);
+  --color-tag: #efe3c8;
+  --color-border: #d8c39c;
+  --color-border-soft: #e0cda3;
+  --color-text: #33302b;
+  --color-heading: #4a3520;
+  --color-muted: #6b4e2e;
+  --color-placeholder: #757575;
+  --color-accent: #8b6635;
+  --color-stamp: #a33b2e;
+  --color-nav-active: #8a6a48;
+
+  --shadow-card: 0 2px 12px rgb(74 53 32 / 12%);
+
+  --font-body: "Noto Sans TC Variable", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-heading: "Inter Variable", var(--font-body);
 
   --space-1: 0.5rem;
   --space-2: 1rem;
@@ -11,6 +27,6 @@
   --space-4: 2.5rem;
 
   --radius: 0.75rem;
-  --content-width: 64rem;
-  --nav-height: 3.5rem;
+  --content-width: 75rem;
+  --bottom-nav-height: 4rem;
 }

@@ -9,6 +9,7 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.OrderColumn;
 import java.util.ArrayList;
 import java.util.List;
+import org.hibernate.annotations.BatchSize;
 
 /** 唯讀：資料由 scripts 的 import-to-db 寫入。 */
 @Entity
@@ -22,6 +23,8 @@ public class Civilization {
     private String emblem;
     private String focus;
     private String teamBonus;
+    private String region;
+    private String wonder;
 
     @ElementCollection
     @CollectionTable(name = "civilization_bonus", joinColumns = @JoinColumn(name = "civilization_slug"))
@@ -32,6 +35,7 @@ public class Civilization {
     @ElementCollection
     @CollectionTable(name = "unique_unit", joinColumns = @JoinColumn(name = "civilization_slug"))
     @OrderColumn(name = "position")
+    @BatchSize(size = 100)
     private List<UniqueUnit> uniqueUnits = new ArrayList<>();
 
     @ElementCollection
@@ -68,6 +72,14 @@ public class Civilization {
 
     public String getTeamBonus() {
         return teamBonus;
+    }
+
+    public String getRegion() {
+        return region;
+    }
+
+    public String getWonder() {
+        return wonder;
     }
 
     public List<String> getBonuses() {

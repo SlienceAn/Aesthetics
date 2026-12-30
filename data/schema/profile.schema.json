@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Profile",
+  "description": "自己撰寫的文明資料，檔名是文明 slug。和 sync-civs 產生的檔案分開，不會被覆蓋。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["region"],
+  "properties": {
+    "region": { "enum": ["europe", "asia", "africa", "americas", "middle-east"] },
+    "wonder": { "type": "string", "minLength": 1, "description": "奇觀名稱" },
+    "summary": { "type": "string", "minLength": 1, "description": "文明介紹" }
+  }
+}

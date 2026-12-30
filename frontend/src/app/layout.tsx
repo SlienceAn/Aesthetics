@@ -1,26 +1,27 @@
+import "@fontsource-variable/inter";
+import "@fontsource-variable/noto-sans-tc";
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { BottomNav } from "@/components/BottomNav";
+import { Footer } from "@/components/Footer";
+import { Header } from "@/components/Header";
 import "@/styles/globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "Aesthetics", template: "%s｜Aesthetics" },
-  description: "從建築認識各個文明",
+  title: { default: "世界奇觀 Wonders", template: "%s｜世界奇觀 Wonders" },
+  description: "世紀帝國 II 文明圖鑑：查加成，也讀建築史。",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="zh-Hant-TW">
       <body>
-        <main>
-          {children}
-          <footer className="footer muted">
-            Age of Empires II © Microsoft Corporation. Aesthetics was created under Microsoft&apos;s{" "}
-            <a href="https://www.xbox.com/en-us/developers/rules">Game Content Usage Rules</a> using
-            assets from Age of Empires II, and it is not endorsed by or affiliated with Microsoft.
-            遊戲資料來源：<a href="https://github.com/SiegeEngineers/aoe2techtree">aoe2techtree</a>
-          </footer>
-        </main>
-        <BottomNav />
+        <Header />
+        <main>{children}</main>
+        <Footer />
+        <Suspense>
+          <BottomNav />
+        </Suspense>
       </body>
     </html>
   );
