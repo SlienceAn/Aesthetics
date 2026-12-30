@@ -60,7 +60,9 @@ export interface components {
             slug: string;
             name: string;
             nameEn: string;
-            summary: string;
+            summary?: string;
+            emblem?: string;
+            focus?: string;
         };
         BuildingResponse: {
             slug: string;
@@ -78,7 +80,13 @@ export interface components {
             slug: string;
             name: string;
             nameEn: string;
-            summary: string;
+            summary?: string;
+            emblem?: string;
+            focus?: string;
+            bonuses: string[];
+            teamBonus?: string;
+            uniqueUnits: components["schemas"]["UniqueUnitResponse"][];
+            uniqueTechs: components["schemas"]["UniqueTechResponse"][];
             buildings: components["schemas"]["BuildingResponse"][];
         };
         ImageResponse: {
@@ -87,6 +95,17 @@ export interface components {
             author: string;
             license: string;
             sourceUrl: string;
+        };
+        UniqueTechResponse: {
+            name: string;
+            nameEn: string;
+            description: string;
+        };
+        UniqueUnitResponse: {
+            name: string;
+            nameEn: string;
+            description: string;
+            icon: string;
         };
     };
     responses: never;

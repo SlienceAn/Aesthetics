@@ -28,6 +28,9 @@ class ApiIntegrationTest {
     @BeforeEach
     void insertData() {
         jdbc.update("INSERT INTO civilization VALUES ('test-civ', '測試', 'Test', '摘要')");
+        jdbc.update("INSERT INTO civilization_bonus VALUES ('test-civ', 0, '加成一'), ('test-civ', 1, '加成二')");
+        jdbc.update("INSERT INTO unique_unit VALUES ('test-civ', 0, '單位', 'Unit', '說明', '/aoe2/units/1.png')");
+        jdbc.update("INSERT INTO unique_tech VALUES ('test-civ', 0, '科技', 'Tech', '說明')");
         insertBuilding("test-abbey", "test-type");
         insertBuilding("test-castle", "test-other");
         insertImage(0, "https://example.com/first.jpg");
@@ -49,6 +52,17 @@ class ApiIntegrationTest {
                 .andExpect(jsonPath("$.buildings[0].slug").value("test-abbey"))
                 .andExpect(jsonPath("$.buildings[0].images[0].url").value("https://example.com/first.jpg"))
                 .andExpect(jsonPath("$.buildings[0].images[1].url").value("https://example.com/second.jpg"));
+    }
+
+    @Test
+    void returnsCivilizationGameData() throws Exception {
+        mvc.perform(get("/api/civilizations/test-civ"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.bonuses[0]").value("加成一"))
+                .andExpect(jsonPath("$.bonuses[1]").value("加成二"))
+                .andExpect(jsonPath("$.uniqueUnits[0].icon").value("/aoe2/units/1.png"))
+                .andExpect(jsonPath("$.uniqueTechs[0].name").value("科技"))
+                .andExpect(jsonPath("$.focus").doesNotExist());
     }
 
     @Test

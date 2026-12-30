@@ -1,7 +1,14 @@
 package com.sliencean.aesthetics.entity;
 
+import jakarta.persistence.CollectionTable;
+import jakarta.persistence.Column;
+import jakarta.persistence.ElementCollection;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.OrderColumn;
+import java.util.ArrayList;
+import java.util.List;
 
 /** 唯讀：資料由 scripts 的 import-to-db 寫入。 */
 @Entity
@@ -12,6 +19,25 @@ public class Civilization {
     private String name;
     private String nameEn;
     private String summary;
+    private String emblem;
+    private String focus;
+    private String teamBonus;
+
+    @ElementCollection
+    @CollectionTable(name = "civilization_bonus", joinColumns = @JoinColumn(name = "civilization_slug"))
+    @OrderColumn(name = "position")
+    @Column(name = "text")
+    private List<String> bonuses = new ArrayList<>();
+
+    @ElementCollection
+    @CollectionTable(name = "unique_unit", joinColumns = @JoinColumn(name = "civilization_slug"))
+    @OrderColumn(name = "position")
+    private List<UniqueUnit> uniqueUnits = new ArrayList<>();
+
+    @ElementCollection
+    @CollectionTable(name = "unique_tech", joinColumns = @JoinColumn(name = "civilization_slug"))
+    @OrderColumn(name = "position")
+    private List<UniqueTech> uniqueTechs = new ArrayList<>();
 
     protected Civilization() {
     }
@@ -30,5 +56,29 @@ public class Civilization {
 
     public String getSummary() {
         return summary;
+    }
+
+    public String getEmblem() {
+        return emblem;
+    }
+
+    public String getFocus() {
+        return focus;
+    }
+
+    public String getTeamBonus() {
+        return teamBonus;
+    }
+
+    public List<String> getBonuses() {
+        return bonuses;
+    }
+
+    public List<UniqueUnit> getUniqueUnits() {
+        return uniqueUnits;
+    }
+
+    public List<UniqueTech> getUniqueTechs() {
+        return uniqueTechs;
     }
 }

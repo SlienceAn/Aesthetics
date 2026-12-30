@@ -9,6 +9,7 @@
     "check-data": "tsx src/check-data.ts",
     "import-to-db": "tsx src/import-to-db.ts",
     "sync": "tsx src/sync.ts",
+    "sync-civs": "tsx src/sync-civs.ts",
     "typecheck": "tsc"
   },
   "dependencies": {

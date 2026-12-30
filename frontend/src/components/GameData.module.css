@@ -1,0 +1,34 @@
+.section {
+  margin-bottom: var(--space-4);
+}
+
+.section h2 {
+  font-size: 1.25rem;
+}
+
+.section ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.section .items {
+  display: grid;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.items li {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+}
+
+.items img {
+  flex: none;
+  border-radius: 0.25rem;
+}
+
+.section p {
+  margin: 0;
+}

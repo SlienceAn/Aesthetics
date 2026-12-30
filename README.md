@@ -10,7 +10,7 @@
 | `frontend/` | Next.js、TypeScript | Vercel |
 | `backend/` | Spring Boot、JPA、Flyway | Railway / Render |
 | `data/` | YAML 真相來源 | 由 GitHub Actions 匯入 |
-| `scripts/` | `check-data`、`import-to-db`、`sync` | 不部署 |
+| `scripts/` | `check-data`、`import-to-db`、`sync`、`sync-civs` | 不部署 |
 
 ## 本機啟動
 
@@ -30,11 +30,25 @@
 
 ## 新增資料
 
-1. 在 `data/civilizations/` 或 `data/buildings/` 新增 `<slug>.yaml`，檔名要和 `slug` 相同，欄位見 `data/schema/`。
+1. 在 `data/buildings/` 新增 `<slug>.yaml`，檔名要和 `slug` 相同，欄位見 `data/schema/`。文明用下面的 `sync-civs` 產生。
 2. 在 `scripts/` 執行 `npm run check-data`。
 3. 可選：執行 `npm run sync`，抓取維基百科摘要到 `data/cache/`，並核對 Wikidata ID。
 
 新增建築類型時，修改 `data/schema/building.schema.json` 的 `type`。
+
+### 文明資料
+
+在 `scripts/` 執行，可一次指定多個文明：
+
+```bash
+npm run sync-civs -- ethiopians
+```
+
+腳本從 [aoe2techtree](https://github.com/SiegeEngineers/aoe2techtree) 的固定版本抓取加成、特殊單位、特殊科技和圖示，產生 `data/civilizations/<slug>.yaml` 與 `frontend/public/aoe2/`，**不要手改這些檔案**。遊戲更新時，修改 `scripts/src/sync-civs.ts` 的 `COMMIT` 再重跑。
+
+自己寫的文明介紹放在 `data/intros/<slug>.md`，不會被覆蓋。
+
+遊戲內容屬於 Microsoft，授權說明見 `frontend/public/aoe2/NOTICE.txt`。
 
 ## API
 

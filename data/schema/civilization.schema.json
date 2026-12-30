@@ -3,11 +3,102 @@
   "title": "Civilization",
   "type": "object",
   "additionalProperties": false,
-  "required": ["slug", "name", "nameEn", "summary"],
+  "required": [
+    "slug",
+    "name",
+    "nameEn"
+  ],
   "properties": {
-    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 100 },
-    "name": { "type": "string", "minLength": 1, "maxLength": 200 },
-    "nameEn": { "type": "string", "minLength": 1, "maxLength": 200 },
-    "summary": { "type": "string", "minLength": 1 }
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 100
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "nameEn": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "emblem": {
+      "type": "string",
+      "pattern": "^/aoe2/.+\\.png$"
+    },
+    "focus": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bonuses": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "teamBonus": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uniqueUnits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "nameEn",
+          "description",
+          "icon"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nameEn": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "icon": {
+            "type": "string",
+            "pattern": "^/aoe2/.+\\.png$"
+          }
+        }
+      }
+    },
+    "uniqueTechs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "nameEn",
+          "description"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nameEn": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
   }
 }

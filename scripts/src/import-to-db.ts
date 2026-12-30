@@ -8,7 +8,7 @@ if (!connectionString) {
   process.exit(1);
 }
 
-const { civilizations, buildings } = loadData();
+const { civilizations, buildings, intros } = loadData();
 if (civilizations.length === 0) {
   console.error("沒有任何文明資料，為避免清空資料庫已停止");
   process.exit(1);
@@ -21,12 +21,36 @@ try {
   await client.query("BEGIN");
   await client.query("DELETE FROM building_image");
   await client.query("DELETE FROM building");
+  await client.query("DELETE FROM civilization_bonus");
+  await client.query("DELETE FROM unique_unit");
+  await client.query("DELETE FROM unique_tech");
   await client.query("DELETE FROM civilization");
   for (const c of civilizations) {
     await client.query(
-      "INSERT INTO civilization (slug, name, name_en, summary) VALUES ($1, $2, $3, $4)",
-      [c.slug, c.name, c.nameEn, c.summary],
+      `INSERT INTO civilization (slug, name, name_en, summary, emblem, focus, team_bonus)
+       VALUES ($1, $2, $3, $4, $5, $6, $7)`,
+      [c.slug, c.name, c.nameEn, intros.get(c.slug), c.emblem, c.focus, c.teamBonus],
     );
+    for (const [position, text] of (c.bonuses ?? []).entries()) {
+      await client.query(
+        "INSERT INTO civilization_bonus (civilization_slug, position, text) VALUES ($1, $2, $3)",
+        [c.slug, position, text],
+      );
+    }
+    for (const [position, u] of (c.uniqueUnits ?? []).entries()) {
+      await client.query(
+        `INSERT INTO unique_unit (civilization_slug, position, name, name_en, description, icon)
+         VALUES ($1, $2, $3, $4, $5, $6)`,
+        [c.slug, position, u.name, u.nameEn, u.description, u.icon],
+      );
+    }
+    for (const [position, t] of (c.uniqueTechs ?? []).entries()) {
+      await client.query(
+        `INSERT INTO unique_tech (civilization_slug, position, name, name_en, description)
+         VALUES ($1, $2, $3, $4, $5)`,
+        [c.slug, position, t.name, t.nameEn, t.description],
+      );
+    }
   }
   for (const b of buildings) {
     await client.query(

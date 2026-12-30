@@ -1,0 +1,23 @@
+# 由 sync-civs 產生，請勿手改。來源：aoe2techtree e56728e
+slug: ethiopians
+name: 衣索比亞人
+nameEn: Ethiopians
+emblem: /aoe2/civs/ethiopians.png
+focus: 弓兵文明
+bonuses:
+  - 升級至下一個時代時獲得 +100 黃金和 +100食物
+  - 步弓兵攻擊速度 +18%
+  - 重裝長槍兵升級免費
+teamBonus: 哨站視野 +3 且不需要石料
+uniqueUnits:
+  - name: 彎刀勇士
+    nameEn: Shotel Warrior
+    description: 衣索比亞特殊步兵單位，攻擊力高、訓練速度快。移動速度奇快。擅於攻擊步兵。不擅於攻擊弓兵。
+    icon: /aoe2/units/195.png
+uniqueTechs:
+  - name: 皇族血脈
+    nameEn: Royal Heirs
+    description: 彎刀勇士和駱駝騎兵受到騎乘單位的傷害 -3。
+  - name: 扭力彈射器
+    nameEn: Torsion Engines
+    description: 攻城器製造所單位轟炸範圍變大。
