@@ -1,6 +1,5 @@
 import Form from "next/form";
 import Link from "next/link";
-import { Suspense } from "react";
 import { HeaderNav } from "./HeaderNav";
 import styles from "./Header.module.css";
 import { Icon } from "./Icon";
@@ -29,9 +28,7 @@ export function Header() {
               autoComplete="off"
             />
           </Form>
-          <Suspense>
-            <VisitedSummary />
-          </Suspense>
+          <VisitedSummary />
         </div>
       </div>
     </header>

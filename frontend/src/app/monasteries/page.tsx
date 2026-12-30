@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
-import { connection } from "next/server";
 import { BuildingCard } from "@/components/BuildingCard";
-import { getMonasteries } from "@/lib/api";
+import { getMonasteries } from "@/lib/data";
 
 export const metadata: Metadata = { title: "修道院" };
 
 export default async function MonasteriesPage() {
-  await connection(); // build 時不呼叫後端；API 回應仍會快取
   const monasteries = await getMonasteries();
   return (
     <>

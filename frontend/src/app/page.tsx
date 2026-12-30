@@ -1,8 +1,13 @@
-import { connection } from "next/server";
-import { CivilizationExplorer } from "@/components/CivilizationExplorer";
-import { getCivilizations } from "@/lib/api";
+import { Suspense } from "react";
+import { CivilizationExplorer, CivilizationExplorerView } from "@/components/CivilizationExplorer";
+import { getCivilizations } from "@/lib/data";
 
 export default async function HomePage() {
-  await connection(); // build 時不呼叫後端；API 回應仍會快取
-  return <CivilizationExplorer civilizations={await getCivilizations()} />;
+  const civilizations = await getCivilizations();
+  // 網址的篩選條件要到瀏覽器才知道，靜態 HTML 先顯示全部文明
+  return (
+    <Suspense fallback={<CivilizationExplorerView civilizations={civilizations} params={null} />}>
+      <CivilizationExplorer civilizations={civilizations} />
+    </Suspense>
+  );
 }

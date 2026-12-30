@@ -26,17 +26,25 @@ function matchesQuery(c: CivilizationSummary, query: string) {
     .includes(query.toLowerCase());
 }
 
-export function CivilizationExplorer({ civilizations }: { civilizations: CivilizationSummary[] }) {
-  const params = useSearchParams();
+type Props = { civilizations: CivilizationSummary[] };
+
+export function CivilizationExplorer({ civilizations }: Props) {
+  return <CivilizationExplorerView civilizations={civilizations} params={useSearchParams()} />;
+}
+
+export function CivilizationExplorerView({
+  civilizations,
+  params,
+}: Props & { params: URLSearchParams | null }) {
   const visited = useVisited();
   const input = useRef<HTMLInputElement>(null);
 
   // 篩選狀態都放在網址，可以直接分享
-  const query = (params.get("q") ?? "").trim();
-  const region = params.get("region") ?? "";
-  const type = params.get("type") ?? "";
-  const sort = params.get("sort") ?? "";
-  const visitedFilter = params.get("visited") ?? "";
+  const query = (params?.get("q") ?? "").trim();
+  const region = params?.get("region") ?? "";
+  const type = params?.get("type") ?? "";
+  const sort = params?.get("sort") ?? "";
+  const visitedFilter = params?.get("visited") ?? "";
 
   // 從頁首搜尋或上一頁改變關鍵字時同步輸入框；使用者正在輸入時不干擾
   useEffect(() => {

@@ -4,9 +4,16 @@ import { notFound } from "next/navigation";
 import { BuildingCard } from "@/components/BuildingCard";
 import { GameData } from "@/components/GameData";
 import { VisitedToggle } from "@/components/VisitedToggle";
-import { getCivilization } from "@/lib/api";
+import { getCivilization, getCivilizations } from "@/lib/data";
 
 type Props = PageProps<"/civilizations/[slug]">;
+
+// 所有文明頁都在 build 時產生，其他網址回傳 404
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  return (await getCivilizations()).map(({ slug }) => ({ slug }));
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const civilization = await getCivilization((await params).slug);
