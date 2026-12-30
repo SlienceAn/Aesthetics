@@ -9,3 +9,6 @@ target/
 .vscode/
 .DS_Store
 next-env.d.ts
+
+# next dev 自動產生
+frontend/AGENTS.md
