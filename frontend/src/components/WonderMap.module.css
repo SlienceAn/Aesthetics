@@ -25,7 +25,7 @@
   position: relative;
   height: 253px;
   overflow: hidden;
-  background: #e7e3d3;
+  background: #a3c4d1;
   border: 1px solid var(--color-border);
   border-radius: 0.625rem;
   cursor: grab;
@@ -58,10 +58,11 @@
 .place,
 .wonder {
   position: absolute;
-  color: var(--color-muted);
+  color: var(--color-heading);
   font-size: 0.75rem;
   line-height: 1.25rem;
   white-space: nowrap;
+  text-shadow: 0 0 2px #fff, 0 0 3px #fff, 0 0 4px #fff;
   transform: translate(-50%, -6.5px);
 }
 
@@ -79,12 +80,11 @@
 }
 
 .place a {
-  color: var(--color-accent);
+  color: var(--color-heading);
   font-weight: 700;
 }
 
 .wonder {
-  color: var(--color-heading);
   font-size: 0.78125rem;
   transform: translate(-50%, -13px);
 }
@@ -97,7 +97,6 @@
 }
 
 .label,
-.reset,
 .zoom button {
   background: rgb(251 247 236 / 95%);
   border: 1px solid var(--color-border);
@@ -120,18 +119,6 @@
   display: block;
   color: var(--color-heading);
   font-size: 0.9375rem;
-}
-
-.reset {
-  position: absolute;
-  bottom: 13px;
-  left: 13px;
-  height: 37px;
-  padding: 0 0.875rem;
-  border-radius: 999px;
-  color: var(--color-accent);
-  font-size: 0.8125rem;
-  font-weight: 700;
 }
 
 .zoom {

@@ -86,16 +86,6 @@ export function WonderMap({ title, location, lat, lon, note, places }: Props) {
           <strong>{title}</strong>
           {location}
         </p>
-        <button
-          type="button"
-          className={styles.reset}
-          onClick={() => {
-            setZoom(INITIAL_ZOOM);
-            setCenter({ lat, lon });
-          }}
-        >
-          ⌂ 回到奇觀
-        </button>
         <div className={styles.zoom}>
           <button
             type="button"
