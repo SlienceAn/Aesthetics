@@ -43,8 +43,7 @@ export function LadderExplorer({ ladder, civilizations }: Props) {
 
   return (
     <>
-      <h1>天梯數據</h1>
-      <p className="muted">看哪些文明強、哪些文明熱門。點任何文明看詳細。</p>
+      <h1 className="visually-hidden">天梯數據</h1>
 
       <div className={`${styles.panel} ${styles.filters}`}>
         <div role="group" aria-label="分數段">
