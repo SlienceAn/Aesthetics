@@ -35,9 +35,14 @@ export function CivilizationCard({ civilization: c, visited }: Props) {
           />
         )}
         {c.emblem && (
-          <span className={styles.emblem}>
-            <Image src={c.emblem} alt="" width={42} height={42} unoptimized />
-          </span>
+          <Image
+            src={c.emblem}
+            alt=""
+            width={46}
+            height={46}
+            unoptimized
+            className={styles.emblem}
+          />
         )}
         {visited && <span className={styles.stamp}>已到訪</span>}
       </div>
