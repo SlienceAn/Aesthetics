@@ -20,6 +20,11 @@
   --color-stamp: #a33b2e;
   --color-nav-active: #8a6a48;
 
+  --color-win: #1f6fa8;
+  --color-loss: #b4532a;
+  --color-chart-grid: #e6dac0;
+  --color-chart-middle: #8d857a;
+
   --shadow-card: 0 2px 12px rgb(74 53 32 / 12%);
 
   --font-body: "Noto Sans TC Variable", "PingFang TC", "Microsoft JhengHei", sans-serif;

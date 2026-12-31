@@ -48,6 +48,15 @@ interface Monastery {
   civilizations: string[];
 }
 
+/** data/ladder.json；[場數, 勝場]，cuts 把分數切成 cuts.length + 1 段。 */
+export interface Ladder {
+  from: string;
+  to: string;
+  cuts: number[];
+  maps: { slug: string; name: string; civs: Record<string, [number, number][]> }[];
+  weeks: { from: string; civs: Record<string, [number, number]> }[];
+}
+
 export interface BuildingImage {
   url: string;
   alt: string;
@@ -188,6 +197,27 @@ export function loadData() {
       errors.push(`${path}: order ${monastery.order} 重複`);
     }
     monasteries.push(monastery);
+  }
+
+  const validateLadder = compile<Ladder>("ladder.schema.json");
+  const ladder: unknown = JSON.parse(readFileSync(join(DATA_DIR, "ladder.json"), "utf8"));
+  if (validateLadder(ladder)) {
+    if (ladder.maps[0].slug !== "all") errors.push("ladder.json: 第一張地圖必須是 all");
+    for (const { slug: map, civs } of ladder.maps) {
+      for (const [slug, buckets] of Object.entries(civs)) {
+        if (buckets.length !== ladder.cuts.length + 1) {
+          errors.push(`ladder.json: ${map} 的「${slug}」分數段數量不對`);
+        }
+      }
+    }
+    const slugs = new Set([...ladder.maps, ...ladder.weeks].flatMap((m) => Object.keys(m.civs)));
+    for (const slug of slugs) {
+      if (!civSlugs.has(slug)) errors.push(`ladder.json: 找不到文明「${slug}」`);
+    }
+  } else {
+    for (const e of validateLadder.errors ?? []) {
+      errors.push(`ladder.json: ${e.instancePath || "/"} ${e.message}`);
+    }
   }
 
   if (errors.length > 0) {

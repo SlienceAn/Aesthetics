@@ -18,6 +18,7 @@ export function BottomNav() {
       icon: "monasteries",
       active: pathname.startsWith("/monasteries"),
     },
+    { href: "/ladder", label: "天梯", icon: "ladder", active: pathname.startsWith("/ladder") },
     { href: "/random", label: "隨機", icon: "random", active: false },
     { href: "/?visited=yes", label: "已到訪", icon: "visited", active: showingVisited },
   ];

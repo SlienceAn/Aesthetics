@@ -10,6 +10,7 @@
     "import-to-db": "tsx src/import-to-db.ts",
     "sync": "tsx src/sync.ts",
     "sync-civs": "tsx src/sync-civs.ts",
+    "sync-ladder": "tsx src/sync-ladder.ts",
     "typecheck": "tsc"
   },
   "dependencies": {

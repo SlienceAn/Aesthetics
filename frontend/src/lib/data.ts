@@ -8,6 +8,7 @@ import type {
   CastleArticle,
   CivilizationDetail,
   CivilizationSummary,
+  Ladder,
   Monastery,
   WonderArticle,
 } from "@/types";
@@ -142,6 +143,11 @@ export async function getOtherWonderPlaces(slug: string) {
     return [{ name: wonder, lat, lon, href: `/civilizations/${other}/history` }];
   });
 }
+
+/** 天梯數據，由 scripts 的 sync-ladder 產生。 */
+export const getLadder = cache(
+  async () => JSON.parse(readFileSync(join(DATA_DIR, "ladder.json"), "utf8")) as Ladder,
+);
 
 /** 依圖鑑順序排列。 */
 export const getMonasteries = cache(async (): Promise<Monastery[]> => {

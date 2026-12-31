@@ -9,6 +9,7 @@ export function HeaderNav() {
   const items = [
     { href: "/", label: "文明總覽", active: pathname === "/" },
     { href: "/monasteries", label: "修道院", active: pathname.startsWith("/monasteries") },
+    { href: "/ladder", label: "天梯數據", active: pathname.startsWith("/ladder") },
   ];
   return (
     <nav className={styles.nav} aria-label="主要導覽">

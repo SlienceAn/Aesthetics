@@ -22,34 +22,34 @@
   line-height: 1.7;
 }
 
-.overview dl {
+.overview > dl {
   margin: 0;
 }
 
-.overview dl > div + div {
+.overview > dl > div + div {
   margin-top: 0.6875rem;
   padding-top: 0.6875rem;
   border-top: 1px dashed var(--color-border);
 }
 
-.overview dt {
+.overview > dl dt {
   color: var(--color-accent);
   font-size: 0.75rem;
   font-weight: 700;
 }
 
-.overview dd {
+.overview > dl dd {
   margin: 0.125rem 0 0;
   font-size: 0.90625rem;
 }
 
-.overview a {
+.overview > dl a {
   color: var(--color-accent);
   font-weight: 700;
   text-decoration: none;
 }
 
-.overview a:hover {
+.overview > dl a:hover {
   text-decoration: underline;
 }
 

@@ -11,7 +11,7 @@
 | `frontend/` | Next.js、TypeScript | Vercel |
 | `backend/` | Spring Boot、JPA、Flyway | Railway / Render |
 | `data/` | YAML 真相來源 | 前端 build 時讀取 |
-| `scripts/` | `check-data`、`import-to-db`、`sync`、`sync-civs` | 不部署 |
+| `scripts/` | `check-data`、`import-to-db`、`sync`、`sync-civs`、`sync-ladder` | 不部署 |
 
 ## 本機啟動
 
@@ -56,6 +56,16 @@ pnpm sync-civs ethiopians
 腳本從 [aoe2techtree](https://github.com/SiegeEngineers/aoe2techtree) 的固定版本抓取加成、特殊單位、特殊科技和圖示，產生 `data/civilizations/<slug>.yaml` 與 `frontend/public/aoe2/`，**不要手改這些檔案**。遊戲更新時，修改 `scripts/src/sync-civs.ts` 的 `COMMIT` 再重跑。
 
 每個文明還要有自己寫的 `data/profiles/<slug>.yaml`（洲別、奇觀、一句話介紹、圖徽與紋章考據等），重跑腳本不會被覆蓋。
+
+### 天梯數據
+
+在 `scripts/` 執行，從 [aoestats.io](https://aoestats.io/) 抓取最近 90 天的勝率與使用率，產生 `data/ladder.json`：
+
+```bash
+pnpm sync-ladder
+```
+
+約需 30 秒。**不要手改這個檔案**，網站不會自動更新，要更新時重跑再推送。出現沒有中文名的地圖時，補到 `scripts/src/sync-ladder.ts` 的 `MAP_NAMES`。
 
 ### 文章與圖片
 

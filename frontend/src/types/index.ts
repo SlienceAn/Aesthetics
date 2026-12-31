@@ -59,6 +59,20 @@ export type CastleArticle = {
   sources: string[];
 };
 
+/** [場數, 勝場] */
+export type Tally = [number, number];
+
+/** data/ladder.json；cuts 把分數切成 cuts.length + 1 段，maps 的第一項是全部地圖。 */
+export type Ladder = {
+  from: string;
+  to: string;
+  cuts: number[];
+  maps: { slug: string; name: string; civs: Record<string, Tally[]> }[];
+  weeks: { from: string; civs: Record<string, Tally> }[];
+};
+
+export type Standing = { slug: string; games: number; winRate: number; pickRate: number };
+
 export type MonasteryCategory = "unique" | "asia" | "europe" | "americas";
 
 export type Monastery = ArticleContent & {

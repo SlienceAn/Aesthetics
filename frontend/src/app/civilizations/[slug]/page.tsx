@@ -3,7 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CivilizationHero } from "@/components/CivilizationHero";
-import { getCastleArticle, getCivilization, getWonderArticle } from "@/lib/data";
+import { LadderSummary } from "@/components/LadderSummary";
+import { getCivilization, getWonderArticle } from "@/lib/data";
 import styles from "./page.module.css";
 
 type Props = PageProps<"/civilizations/[slug]">;
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CivilizationPage({ params }: Props) {
   const c = await getCivilization((await params).slug);
   if (!c) notFound();
-  const [wonder, castle] = await Promise.all([getWonderArticle(c.slug), getCastleArticle(c.slug)]);
+  const wonder = await getWonderArticle(c.slug);
   const overview = [
     { term: "文明原型", detail: c.origin },
     { term: "團隊加成", detail: c.teamBonus },
@@ -31,16 +32,6 @@ export default async function CivilizationPage({ params }: Props) {
         </Link>
       ) : (
         (c.wonder ?? "整理中")
-      ),
-    },
-    {
-      term: "城堡原型",
-      detail: castle ? (
-        <Link href={`/civilizations/${c.slug}/castle`}>
-          {castle.name}　{castle.overview ?? castle.location}
-        </Link>
-      ) : (
-        "整理中"
       ),
     },
     { term: "一句話", detail: c.summary },
@@ -65,6 +56,7 @@ export default async function CivilizationPage({ params }: Props) {
               </div>
             ))}
           </dl>
+          <LadderSummary slug={c.slug} />
         </section>
       </div>
 

@@ -1,0 +1,274 @@
+.tip {
+  position: absolute;
+  bottom: calc(100% + 0.5rem);
+  z-index: 5;
+  display: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  background: var(--color-heading);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 25%);
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.55;
+  text-align: left;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.tip[data-align="start"] {
+  left: 0;
+}
+
+.tip[data-align="end"] {
+  right: 0;
+}
+
+.tip strong {
+  display: block;
+}
+
+.hasTip {
+  position: relative;
+}
+
+.hasTip:hover,
+.hasTip:focus-visible {
+  z-index: 4;
+}
+
+.hasTip:hover > .tip,
+.hasTip:focus-visible > .tip {
+  display: block;
+}
+
+.bar {
+  position: relative;
+  display: block;
+  height: 12px;
+}
+
+.bar::before {
+  content: "";
+  position: absolute;
+  inset: -6px auto -6px 50%;
+  width: 1px;
+  background: var(--color-chart-middle);
+}
+
+.bar > span {
+  position: absolute;
+  height: 100%;
+}
+
+.bar > [data-side="win"] {
+  left: calc(50% + 1px);
+  border-radius: 0 4px 4px 0;
+  background: var(--color-win);
+}
+
+.bar > [data-side="loss"] {
+  right: 50%;
+  border-radius: 4px 0 0 4px;
+  background: var(--color-loss);
+}
+
+.gridLine {
+  position: absolute;
+  right: 0;
+  left: 0;
+  height: 1px;
+  background: var(--color-chart-grid);
+}
+
+.gridLine[data-middle="true"] {
+  background: var(--color-chart-middle);
+}
+
+.gridLine > span {
+  position: absolute;
+  right: calc(100% + 0.5rem);
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.chart {
+  padding: 0.5rem 0 0 2.5rem;
+}
+
+.plot {
+  position: relative;
+  height: 15rem;
+}
+
+.plot svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.band {
+  fill: var(--color-accent);
+  opacity: 0.15;
+}
+
+.line {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.points {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.points > li {
+  flex: 1;
+}
+
+.points > li:hover {
+  background: rgb(139 102 53 / 7%);
+}
+
+.points .tip {
+  bottom: auto;
+  top: 0;
+}
+
+.points .tip[data-align="start"] {
+  left: 100%;
+}
+
+.points .tip[data-align="end"] {
+  right: 100%;
+}
+
+.error {
+  position: absolute;
+  left: calc(50% - 1px);
+  width: 2px;
+  background: var(--color-ornament);
+}
+
+.dot {
+  position: absolute;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--color-surface);
+  border-radius: 50%;
+  background: var(--color-accent);
+  transform: translate(-50%, -50%);
+}
+
+.dot[data-small="true"] {
+  width: 10px;
+  height: 10px;
+}
+
+.axis {
+  display: flex;
+  margin-top: 0.5rem;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.axis > span {
+  flex: 1 1 0;
+  min-width: 0;
+  text-align: center;
+  word-break: keep-all;
+}
+
+.mini {
+  display: flex;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.6875rem;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.mini > li {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.mini > li[data-few="true"] {
+  opacity: 0.5;
+}
+
+.miniPlot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  height: 6.5rem;
+  background: linear-gradient(var(--color-chart-middle), var(--color-chart-middle)) center / 100%
+    1px no-repeat;
+}
+
+/* 贏多時長條貼在中線上方，輸多時貼在下方 */
+.miniPlot[data-side="win"] {
+  flex-direction: column-reverse;
+  padding-bottom: calc(3.25rem + 1px);
+}
+
+.miniPlot[data-side="loss"] {
+  padding-top: calc(3.25rem + 1px);
+}
+
+.miniPlot strong {
+  color: var(--color-heading);
+}
+
+.miniBar {
+  flex: none;
+  width: 22px;
+  min-height: 2px;
+  border-radius: 3px 3px 0 0;
+  background: var(--color-win);
+}
+
+[data-side="loss"] > .miniBar {
+  border-radius: 0 0 3px 3px;
+  background: var(--color-loss);
+}
+
+.miniLabel {
+  display: block;
+  word-break: keep-all;
+  color: var(--color-muted);
+}
+
+.source {
+  margin: 1.25rem 0 0;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+@media (max-width: 47.99rem) {
+  .axis {
+    font-size: 0.625rem;
+  }
+
+  .axis[data-sparse="true"] > span {
+    white-space: nowrap;
+  }
+
+  .axis[data-sparse="true"] > span:not(:nth-child(3n + 1)) {
+    visibility: hidden;
+  }
+}

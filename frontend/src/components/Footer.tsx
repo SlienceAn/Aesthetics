@@ -18,6 +18,8 @@ export function Footer() {
           資料來源：<a href="https://github.com/SiegeEngineers/aoe2techtree">aoe2techtree</a>
           {" · "}
           <a href="https://ageofempires.fandom.com/">Age of Empires Series Wiki</a>
+          {" · "}
+          <a href="https://aoestats.io/">aoestats.io</a>
           {" · "}維基百科（CC BY-SA）
         </p>
       </div>
