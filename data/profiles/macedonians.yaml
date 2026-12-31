@@ -1,1 +1,6 @@
 region: europe
+wonder: 佩拉王宮
+wonderMap:
+  location: 佩拉，希臘
+  lat: 40.7547
+  lon: 22.5211
