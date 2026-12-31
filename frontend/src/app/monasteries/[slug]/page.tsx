@@ -158,6 +158,7 @@ export default async function MonasteryPage({ params }: Props) {
         </Article>
       </div>
       <PrevNext
+        framed
         previous={{
           href: `/monasteries/${previous.slug}`,
           label: "上一款",

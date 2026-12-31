@@ -4,12 +4,28 @@ import styles from "./PrevNext.module.css";
 
 type Item = { href: string; label: string; name: string; image?: string };
 
-export function PrevNext({ previous, next }: { previous: Item; next: Item }) {
+type Props = {
+  previous: Item;
+  next: Item;
+  /** 圖片加上圓形外框 */
+  framed?: boolean;
+};
+
+export function PrevNext({ previous, next, framed }: Props) {
   return (
     <nav className={styles.nav} aria-label="上一個與下一個">
       {[previous, next].map((item, index) => (
         <Link key={index} href={item.href}>
-          {item.image && <Image src={item.image} alt="" width={48} height={48} unoptimized />}
+          {item.image && (
+            <Image
+              src={item.image}
+              alt=""
+              width={48}
+              height={48}
+              unoptimized
+              className={framed ? styles.framed : undefined}
+            />
+          )}
           <span>
             <small>{item.label}</small>
             <strong>{item.name}</strong>

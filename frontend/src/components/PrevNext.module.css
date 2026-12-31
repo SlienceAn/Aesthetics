@@ -27,10 +27,13 @@
 
 .nav img {
   flex: none;
+  object-fit: contain;
+}
+
+.nav .framed {
   background: var(--color-tag);
   border: 2px solid #fff;
   border-radius: 50%;
-  object-fit: contain;
 }
 
 .nav small,
