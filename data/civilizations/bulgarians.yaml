@@ -15,10 +15,6 @@ uniqueUnits:
     nameEn: Konnik
     description: 保加利亞獨特重裝騎兵，被擊倒後會以步兵身分繼續戰鬥。擅於對付步兵和騎兵。不擅於對付長槍兵系和僧侶。
     icon: /aoe2/units/249.png
-  - name: 保加利亞騎兵
-    nameEn: Konnik
-    description: 保加利亞獨特重裝騎兵，被擊倒後會以步兵身分繼續戰鬥。擅於對付步兵和騎兵。不擅於對付長槍兵系和僧侶。
-    icon: /aoe2/units/249.png
 uniqueTechs:
   - name: 馬鐙
     nameEn: Stirrups

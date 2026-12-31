@@ -115,8 +115,10 @@ async function buildCivilization(slug: string) {
     throw new Error(`特殊單位 ${baseUnits.length} 個、特殊科技 ${techs.length} 個，不符預期`);
   }
 
-  const uniqueUnits = [];
+  const uniqueUnits: (ReturnType<typeof describe> & { icon: string })[] = [];
   for (const node of baseUnits) {
+    // 同一單位可在兩種建築訓練時（例如答剌罕騎兵：城堡與馬廄），科技樹會列兩次
+    if (uniqueUnits.some((u) => u.nameEn === describe(node).nameEn)) continue;
     const file = `${node.picture_index}.png`;
     uniqueUnits.push({ ...describe(node), icon: await addIcon(`img/Unit/${file}`, `/aoe2/units/${file}`) });
   }

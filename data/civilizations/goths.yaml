@@ -16,10 +16,6 @@ uniqueUnits:
     nameEn: Huskarl
     description: 哥德特殊步兵，具有出色的遠程護甲。擅長對抗遠程士兵和建築。不擅長對抗騎兵和民兵系。
     icon: /aoe2/units/50.png
-  - name: 哥德衛隊
-    nameEn: Huskarl
-    description: 哥德特殊步兵，具有出色的遠程護甲。擅長對抗遠程士兵和建築。不擅長對抗騎兵和民兵系。
-    icon: /aoe2/units/50.png
 uniqueTechs:
   - name: 無政府狀態
     nameEn: Anarchy

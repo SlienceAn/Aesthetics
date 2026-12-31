@@ -20,10 +20,6 @@ uniqueUnits:
     nameEn: Guecha Warrior
     description: 穆伊斯卡特殊矛兵，附近格查戰士陣亡時會恢復生命值。剋制遠程士兵。不敵近戰單位。
     icon: /aoe2/units/543.png
-  - name: 神廟衛兵
-    nameEn: Temple Guard
-    description: 穆伊斯卡獨特突擊步兵，在戰鬥中停留的時間越長，攻擊速度就越快。擅長對抗建築和騎乘單位。不擅長對抗民兵系。
-    icon: /aoe2/units/553.png
 uniqueTechs:
   - name: 草藥學
     nameEn: Herbalism

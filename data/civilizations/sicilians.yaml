@@ -16,10 +16,6 @@ uniqueUnits:
     nameEn: Serjeant
     description: 西西里的獨特步兵單位，可以建造城堡。擅長對抗步兵和駱駝騎兵。不擅長對抗馬弓騎兵和火槍手。
     icon: /aoe2/units/356.png
-  - name: 薩金特衛兵
-    nameEn: Serjeant
-    description: 西西里的獨特步兵單位，可以建造城堡。擅長對抗步兵和駱駝騎兵。不擅長對抗馬弓騎兵和火槍手。
-    icon: /aoe2/units/356.png
 uniqueTechs:
   - name: 第一次十字軍東征
     nameEn: First Crusade

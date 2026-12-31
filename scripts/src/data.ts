@@ -163,7 +163,9 @@ export function loadData() {
   }
 
   for (const c of civilizations) {
-    const names = new Set([...(c.uniqueUnits ?? []), ...(c.uniqueTechs ?? [])].map((i) => i.nameEn));
+    const items = [...(c.uniqueUnits ?? []), ...(c.uniqueTechs ?? [])];
+    const names = new Set(items.map((i) => i.nameEn));
+    if (names.size !== items.length) errors.push(`civilizations/${c.slug}.yaml: 單位或科技重複`);
     for (const key of Object.keys(profiles.get(c.slug)?.notes ?? {})) {
       if (!names.has(key)) errors.push(`profiles/${c.slug}.yaml: notes 找不到單位或科技「${key}」`);
     }
