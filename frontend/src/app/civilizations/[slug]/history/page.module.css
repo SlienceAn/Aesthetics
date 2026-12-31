@@ -2,15 +2,22 @@
   margin: 1.375rem 0 0;
 }
 
-.figure img {
-  display: block;
+.figure img,
+.figure p {
+  display: grid;
+  place-items: center;
   width: 100%;
   height: 21.25rem;
+  margin: 0;
   padding: 0.6875rem;
   background: linear-gradient(#f9f1de, #eedcae);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   object-fit: contain;
+}
+
+.figure p {
+  color: var(--color-muted);
 }
 
 .figure figcaption {
@@ -21,7 +28,8 @@
 }
 
 @media (max-width: 47.99rem) {
-  .figure img {
+  .figure img,
+  .figure p {
     height: 15rem;
   }
 }

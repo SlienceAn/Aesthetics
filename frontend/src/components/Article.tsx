@@ -10,7 +10,8 @@ type Props = {
   facts?: Fact[];
   /** 標題和正文之間的圖片或提示 */
   lead?: React.ReactNode;
-  sections: ArticleSection[];
+  /** 沒有 html 的章節顯示「整理中」 */
+  sections: (Omit<ArticleSection, "html"> & { html?: string })[];
   sources?: string[];
   sourcesLabel?: string;
   /** 正文之後、出處之前的內容 */
@@ -46,7 +47,11 @@ export function Article({
       {sections.map(({ id, label, title, html }) => (
         <section key={id} id={id} className={styles.section}>
           <SectionHeading label={label} title={title} />
-          <div className={styles.prose} dangerouslySetInnerHTML={{ __html: html }} />
+          {html === undefined ? (
+            <ArticlePlaceholder>整理中</ArticlePlaceholder>
+          ) : (
+            <div className={styles.prose} dangerouslySetInnerHTML={{ __html: html }} />
+          )}
         </section>
       ))}
       {children}

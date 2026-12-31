@@ -121,5 +121,17 @@ export function WonderMap({ title, location, wonder, note, places }: Props) {
   );
 }
 
+/** 還沒有座標時的內容 */
+export function WonderMapPlaceholder() {
+  return (
+    <section className={styles.card} aria-labelledby="map-title">
+      <div className={styles.head}>
+        <h2 id="map-title">奇觀位置</h2>
+      </div>
+      <p className={styles.empty}>整理中</p>
+    </section>
+  );
+}
+
 const formatDegrees = (value: number, positive: string, negative: string) =>
   `${Math.abs(value).toFixed(2)}°${value < 0 ? negative : positive}`;

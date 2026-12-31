@@ -37,6 +37,16 @@
   cursor: grabbing;
 }
 
+.empty {
+  display: grid;
+  place-items: center;
+  height: 253px;
+  margin: 0;
+  border: 1px dashed var(--color-border);
+  border-radius: 0.625rem;
+  color: var(--color-muted);
+}
+
 /* 奇觀放在偏右下的位置，避開左上角的名稱 */
 .world {
   position: absolute;
