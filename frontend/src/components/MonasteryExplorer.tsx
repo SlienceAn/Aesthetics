@@ -8,7 +8,6 @@ import { MONASTERY_CATEGORIES, monasteryCategoryLabel } from "@/lib/monasteries"
 import type { Monastery } from "@/types";
 import { Icon } from "./Icon";
 import styles from "./MonasteryExplorer.module.css";
-import { Stats } from "./Stats";
 
 type Summary = Pick<
   Monastery,
@@ -30,27 +29,7 @@ export function MonasteryExplorer({ monasteries }: { monasteries: Summary[] }) {
 
   return (
     <>
-      <div className={styles.intro}>
-        <div>
-          <h1>修道院圖鑑</h1>
-          <p className="muted">
-            {monasteries.length} 款建築風格，各自取材自一棟真實建築——對應文明與現實原型。
-          </p>
-        </div>
-        <Stats
-          items={[
-            { label: "建築風格", value: monasteries.length },
-            {
-              label: "文明專屬",
-              value: monasteries.filter((m) => m.category === "unique").length,
-            },
-            {
-              label: "對應文明",
-              value: monasteries.reduce((sum, m) => sum + m.civilizations.length, 0),
-            },
-          ]}
-        />
-      </div>
+      <h1 className="visually-hidden">修道院圖鑑</h1>
 
       <div className={styles.filters}>
         {[{ value: "", label: "全部" }, ...MONASTERY_CATEGORIES].map(({ value, label }) => (
