@@ -12,3 +12,6 @@ next-env.d.ts
 
 # next dev 自動產生
 frontend/AGENTS.md
+
+# Windows 複製檔案到 WSL 時產生的來源標記
+*:Zone.Identifier
