@@ -6,10 +6,7 @@
   "additionalProperties": false,
   "required": [
     "name",
-    "nameEn",
     "subtitle",
-    "location",
-    "built",
     "sources"
   ],
   "properties": {
@@ -19,7 +16,8 @@
     },
     "nameEn": {
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "description": "沒有單一原型時可省略"
     },
     "subtitle": {
       "type": "string",
@@ -27,12 +25,13 @@
     },
     "location": {
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "description": "沒有單一原型時可省略"
     },
     "built": {
       "type": "string",
       "minLength": 1,
-      "description": "始建年代"
+      "description": "始建年代；混合多座建築時可省略"
     },
     "builder": {
       "type": "string",

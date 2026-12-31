@@ -43,7 +43,7 @@ export default async function CastlePage({ params }: Props) {
           <>
             <p className={styles.prototype}>
               <strong>{article.name}</strong>
-              {article.nameEn} · {article.location}
+              {[article.nameEn, article.location].filter(Boolean).join(" · ")}
             </p>
             {article.intro && <p className={styles.intro}>{article.intro}</p>}
           </>
@@ -54,12 +54,12 @@ export default async function CastlePage({ params }: Props) {
       {article ? (
         <Article
           title={article.name}
-          subtitle={`${article.nameEn} · ${article.subtitle}`}
+          subtitle={[article.nameEn, article.subtitle].filter(Boolean).join(" · ")}
           facts={[
             { label: "地點", value: article.location },
             { label: "始建", value: article.built },
-            ...(article.builder ? [{ label: "建造者", value: article.builder }] : []),
-          ]}
+            { label: "建造者", value: article.builder },
+          ].flatMap(({ label, value }) => (value ? [{ label, value }] : []))}
           lead={article.note && <p className={styles.note}>{article.note}</p>}
           sections={article.sections}
           sources={article.sources}

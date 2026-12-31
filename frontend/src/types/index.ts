@@ -48,10 +48,10 @@ export type WonderArticle = {
 
 export type CastleArticle = {
   name: string;
-  nameEn: string;
+  nameEn?: string;
   subtitle: string;
-  location: string;
-  built: string;
+  location?: string;
+  built?: string;
   builder?: string;
   overview?: string;
   intro?: string;
