@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Monastery",
+  "description": "data/monasteries/<風格 slug>.md 開頭的欄位；內文可省略，會顯示「整理中」",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "order",
+    "name",
+    "nameEn",
+    "category",
+    "prototype",
+    "civilizations"
+  ],
+  "properties": {
+    "order": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "圖鑑順序，不可重複"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nameEn": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "enum": [
+        "unique",
+        "asia",
+        "europe",
+        "americas"
+      ]
+    },
+    "prototype": {
+      "type": "string",
+      "minLength": 1,
+      "description": "現實原型"
+    },
+    "place": {
+      "type": "string",
+      "minLength": 1,
+      "description": "卡片上的簡短地點"
+    },
+    "location": {
+      "type": "string",
+      "minLength": 1,
+      "description": "文章的完整地點，省略時用 place"
+    },
+    "subtitle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "wikipedia": {
+      "type": "string",
+      "minLength": 1,
+      "description": "中文維基百科條目名稱"
+    },
+    "civilizations": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "文明 slug"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 波斯弓兵
     nameEn: Kamandaran
     description: 生產弓兵系消耗額外木材，而不消耗黃金。
+    age: castle
   - name: 城堡
     nameEn: Citadels
     description: 城堡 +4 攻擊力、對衝撞車 +3 攻擊力、對步兵 +3 攻擊力，並受到 -25% 額外傷害。
+    age: imperial

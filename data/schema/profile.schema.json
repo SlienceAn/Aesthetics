@@ -4,10 +4,51 @@
   "description": "自己撰寫的文明資料，檔名是文明 slug。和 sync-civs 產生的檔案分開，不會被覆蓋。",
   "type": "object",
   "additionalProperties": false,
-  "required": ["region"],
+  "required": [
+    "region"
+  ],
   "properties": {
-    "region": { "enum": ["europe", "asia", "africa", "americas", "middle-east"] },
-    "wonder": { "type": "string", "minLength": 1, "description": "奇觀名稱" },
-    "summary": { "type": "string", "minLength": 1, "description": "文明介紹" }
+    "region": {
+      "enum": [
+        "europe",
+        "asia",
+        "africa",
+        "americas",
+        "middle-east"
+      ]
+    },
+    "wonder": {
+      "type": "string",
+      "minLength": 1,
+      "description": "奇觀名稱"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "description": "一句話介紹"
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 1,
+      "description": "文明原型"
+    },
+    "emblemNote": {
+      "type": "string",
+      "minLength": 1,
+      "description": "圖徽考據"
+    },
+    "crestNote": {
+      "type": "string",
+      "minLength": 1,
+      "description": "紋章考據"
+    },
+    "notes": {
+      "type": "object",
+      "description": "特殊單位、特殊科技的考據，key 是英文名",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
   }
 }

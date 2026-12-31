@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 勃根地葡萄園
     nameEn: Burgundian Vineyards
     description: 農夫不僅能產生食物，還能緩慢地產生黃金。
+    age: castle
   - name: 佛萊明革命
     nameEn: Flemish Revolution
     description: 所有現有村民轉變成佛萊明民兵。
+    age: imperial

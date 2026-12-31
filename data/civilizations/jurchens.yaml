@@ -24,6 +24,8 @@ uniqueTechs:
   - name: 强化棱堡
     nameEn: Fortified Bastions
     description: 堡壘和城鎮中心每分鐘恢復 500 生命值。
+    age: castle
   - name: 霹靂彈
     nameEn: Thunderclap Bombs
     description: 火箭車、擲彈兵與樓船在被擊敗時會引爆；投射物會產生額外爆炸。
+    age: imperial

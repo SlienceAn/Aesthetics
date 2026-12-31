@@ -22,6 +22,8 @@ uniqueTechs:
   - name: 山城堡
     nameEn: Hill Forts
     description: 城鎮中心射程 +3。
+    age: castle
   - name: 塔盾
     nameEn: Tower Shields
     description: 長槍兵系和矛兵遠程護甲 +2。
+    age: imperial

@@ -18,6 +18,8 @@ uniqueTechs:
   - name: 皇族血脈
     nameEn: Royal Heirs
     description: 彎刀勇士和駱駝騎兵受到騎乘單位的傷害 -3。
+    age: castle
   - name: 扭力彈射器
     nameEn: Torsion Engines
     description: 攻城器製造所單位轟炸範圍變大。
+    age: imperial

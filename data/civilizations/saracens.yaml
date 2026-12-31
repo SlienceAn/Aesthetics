@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 伊斯蘭醫院
     nameEn: Bimaristan
     description: 僧侶會被動治療附近多個單位。
+    age: castle
   - name: 配重
     nameEn: Counterweights
     description: 巨型投石機和輕型投石車系攻擊力 +15%。
+    age: imperial

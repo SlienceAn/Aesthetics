@@ -1,0 +1,9 @@
+castles/, crests/, monasteries/, wonders/
+Age of Empires II © Microsoft Corporation.
+Wonders was created under Microsoft's "Game Content Usage Rules"
+(https://www.xbox.com/en-us/developers/rules) using assets from Age of Empires II,
+and it is not endorsed by or affiliated with Microsoft.
+
+world.svg
+Made with Natural Earth (public domain, https://www.naturalearthdata.com),
+converted to an equirectangular SVG from the world-atlas 110m dataset.

@@ -1,17 +1,19 @@
 "use client";
 
 import { toggleVisited, useVisited } from "@/lib/visited";
+import styles from "./VisitedToggle.module.css";
 
 export function VisitedToggle({ slug }: { slug: string }) {
-  const visited = useVisited().includes(slug);
   return (
     <button
       type="button"
-      className="pill"
-      aria-pressed={visited}
+      role="switch"
+      aria-checked={useVisited().includes(slug)}
+      className={styles.toggle}
       onClick={() => toggleVisited(slug)}
     >
-      {visited ? "已到訪" : "標記為已到訪"}
+      已到訪
+      <span className={styles.track} />
     </button>
   );
 }

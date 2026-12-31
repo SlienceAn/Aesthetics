@@ -18,12 +18,16 @@ uniqueTechs:
   - name: 波斯持盾步兵
     nameEn: Sparabaras
     description: 不死軍團與長槍兵的護甲 +2/+1。研究後將停用蘆葦箭。
+    age: castle
   - name: 刀輪戰車
     nameEn: Scythed Chariots
     description: 鐮刀戰車的踐踏半徑增加。研究後將停用薩格理斯斧。
+    age: imperial
   - name: 蘆葦箭
     nameEn: Reed Arrows
     description: 弓兵、遠程不死軍團和戰船的射擊速度提升 25%。研究後停用波斯持盾步兵。
+    age: castle
   - name: 薩格理斯斧
     nameEn: Karda
     description: 騎兵對單位造成 +2 無法格擋的傷害。研究後將停用鐮刀戰車。
+    age: imperial

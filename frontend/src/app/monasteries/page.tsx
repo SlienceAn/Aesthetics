@@ -1,20 +1,24 @@
 import type { Metadata } from "next";
-import { BuildingCard } from "@/components/BuildingCard";
+import { MonasteryExplorer } from "@/components/MonasteryExplorer";
 import { getMonasteries } from "@/lib/data";
 
-export const metadata: Metadata = { title: "修道院" };
+export const metadata: Metadata = {
+  title: "修道院圖鑑",
+  description: "世紀帝國 II 修道院的建築風格、對應文明與現實原型。",
+};
 
 export default async function MonasteriesPage() {
-  const monasteries = await getMonasteries();
-  return (
-    <>
-      <h1>修道院</h1>
-      <p className="lead">各文明的修道院建築</p>
-      <div className="grid">
-        {monasteries.map((b) => (
-          <BuildingCard key={b.slug} building={b} />
-        ))}
-      </div>
-    </>
+  const monasteries = (await getMonasteries()).map(
+    ({ slug, name, nameEn, category, prototype, place, image, civilizations }) => ({
+      slug,
+      name,
+      nameEn,
+      category,
+      prototype,
+      place,
+      image,
+      civilizations,
+    }),
   );
+  return <MonasteryExplorer monasteries={monasteries} />;
 }

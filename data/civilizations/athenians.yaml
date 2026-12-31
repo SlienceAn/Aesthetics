@@ -19,12 +19,16 @@ uniqueTechs:
   - name: 步兵旅指揮官
     nameEn: Taxiarchs
     description: 將軍會為附近的近戰單位提供額外 +1 攻擊，而其光環範圍增加 33%。研究後停用三列槳戰船指揮官。
+    age: castle
   - name: 艾斯弗拉
     nameEn: Eisphora
     description: 希臘步兵的 50% 黃金花費以額外食物花費取代。研究後停用提洛同盟。
+    age: imperial
   - name: 三列槳戰船指揮官
     nameEn: Iphicratean Tactics
     description: 槳帆船系的衝鋒攻擊造成額外範圍傷害且充能更快。研究後停用步兵旅指揮官。
+    age: castle
   - name: 提洛同盟
     nameEn: Delian League
     description: 港口與造船廠使附近的戰艦攻擊速度加快 15%。研究後停用艾斯弗拉。
+    age: imperial

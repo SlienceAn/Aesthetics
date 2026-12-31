@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 徵募教士
     nameEn: Clerical Recruitment
     description: 僧侶招降範圍+1；訓練速度+33%。
+    age: castle
   - name: 盾牆
     nameEn: Shield Wall
     description: 步兵結陣時獲得額外護甲。
+    age: imperial

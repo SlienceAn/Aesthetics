@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 采邑騎兵
     nameEn: Sipahi
     description: 馬騎弓兵生命值 +20。
+    age: castle
   - name: 砲兵
     nameEn: Artillery
     description: 火炮塔、火炮和火砲戰船射程 +2。
+    age: imperial

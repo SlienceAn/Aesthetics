@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 海上霸主
     nameEn: Thalassocracy
     description: 碼頭升級為海港。
+    age: castle
   - name: 強制徵兵
     nameEn: Forced Levy
     description: 生產民兵系消耗額外食物，而不消耗黃金。
+    age: imperial

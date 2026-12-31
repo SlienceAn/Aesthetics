@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WonderArticle",
+  "description": "data/articles/wonders/<文明 slug>.md 開頭的欄位",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "nameEn",
+    "subtitle",
+    "location",
+    "built",
+    "sources"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nameEn": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subtitle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1,
+      "description": "現況"
+    },
+    "location": {
+      "type": "string",
+      "minLength": 1
+    },
+    "built": {
+      "type": "string",
+      "minLength": 1,
+      "description": "建造年代"
+    },
+    "caption": {
+      "type": "string",
+      "minLength": 1,
+      "description": "圖片說明"
+    },
+    "map": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "lat",
+        "lon"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "地圖上的地名"
+        },
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "lon": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "places": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "lat",
+              "lon"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "lat": {
+                "type": "number",
+                "minimum": -90,
+                "maximum": 90
+              },
+              "lon": {
+                "type": "number",
+                "minimum": -180,
+                "maximum": 180
+              }
+            }
+          },
+          "description": "參考地點；其他有座標的奇觀會自動出現，不用寫"
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

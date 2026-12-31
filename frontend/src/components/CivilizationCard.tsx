@@ -13,22 +13,31 @@ export function CivilizationCard({ civilization: c, visited }: Props) {
   const region = regionLabel(c.region);
   return (
     <Link href={`/civilizations/${c.slug}`} className={styles.card}>
-      {/* 城堡圖尚未提供，先保留空位 */}
       <div className={styles.media}>
+        {c.crest && (
+          <Image
+            src={c.crest}
+            alt=""
+            width={128}
+            height={128}
+            unoptimized
+            className={styles.watermark}
+          />
+        )}
+        {c.castleImage && (
+          <Image
+            src={c.castleImage}
+            alt=""
+            width={227}
+            height={203}
+            unoptimized
+            className={styles.castle}
+          />
+        )}
         {c.emblem && (
-          <>
-            <Image
-              src={c.emblem}
-              alt=""
-              width={128}
-              height={128}
-              unoptimized
-              className={styles.watermark}
-            />
-            <span className={styles.emblem}>
-              <Image src={c.emblem} alt="" width={42} height={42} unoptimized />
-            </span>
-          </>
+          <span className={styles.emblem}>
+            <Image src={c.emblem} alt="" width={42} height={42} unoptimized />
+          </span>
         )}
         {visited && <span className={styles.stamp}>已到訪</span>}
       </div>

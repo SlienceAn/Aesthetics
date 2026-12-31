@@ -24,12 +24,16 @@ uniqueTechs:
   - name: 踐踏與殺戮
     nameEn: Vadhavadha
     description: 薩納哈的踐踏傷害獲得改善。研究後將停用葉形箭頭。
+    age: castle
   - name: 吠陀教義
     nameEn: Vedic Teachings
     description: 在學院研究的每項科技都會使村民的工作效率提升2%(最高20%)。研究後將停用軍隊行營。
+    age: imperial
   - name: 葉形箭頭
     nameEn: Leaf-Headed Shafts
     description: 帕提尤達長弓兵的近距離射擊傷害提升。研究後將停用踐踏與殺戮。
+    age: castle
   - name: 軍隊行營
     nameEn: Skandhavaras
     description: 堡壘可個別使用陣地升級。研究後將停用吠陀教義。
+    age: imperial

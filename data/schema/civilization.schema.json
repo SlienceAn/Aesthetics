@@ -82,7 +82,8 @@
         "required": [
           "name",
           "nameEn",
-          "description"
+          "description",
+          "age"
         ],
         "properties": {
           "name": {
@@ -96,6 +97,12 @@
           "description": {
             "type": "string",
             "minLength": 1
+          },
+          "age": {
+            "enum": [
+              "castle",
+              "imperial"
+            ]
           }
         }
       }

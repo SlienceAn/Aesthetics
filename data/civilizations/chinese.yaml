@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 長城
     nameEn: Great Wall
     description: 城牆、瞭望台系和火炮塔 +30% 生命值。
+    age: castle
   - name: 火箭技術
     nameEn: Rocketry
     description: 弩砲、火箭車和樓船 +25% 攻擊力；樓船可發射火箭。
+    age: imperial

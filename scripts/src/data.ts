@@ -22,16 +22,29 @@ export interface Profile {
   region: string;
   wonder?: string;
   summary?: string;
+  origin?: string;
+  emblemNote?: string;
+  crestNote?: string;
+  notes?: Record<string, string>;
 }
 
-export interface UniqueTech {
+interface GameItem {
   name: string;
   nameEn: string;
   description: string;
 }
 
-export interface UniqueUnit extends UniqueTech {
+export interface UniqueTech extends GameItem {
+  age: "castle" | "imperial";
+}
+
+export interface UniqueUnit extends GameItem {
   icon: string;
+}
+
+interface Monastery {
+  order: number;
+  civilizations: string[];
 }
 
 export interface BuildingImage {
@@ -62,15 +75,23 @@ function compile<T>(schema: string) {
   return ajv.compile<T>(JSON.parse(readFileSync(join(DATA_DIR, "schema", schema), "utf8")));
 }
 
-/** 讀取並驗證一個 YAML；有問題時記錄錯誤並回傳 undefined。 */
-function readYaml<T>(path: string, validate: ValidateFunction<T>, errors: string[]): T | undefined {
-  if (!path.endsWith(".yaml")) {
-    errors.push(`${path}: 只接受 .yaml 檔`);
+/** 讀取並驗證一個 YAML，或 Markdown 開頭的 YAML；有問題時記錄錯誤並回傳 undefined。 */
+function readYaml<T>(
+  path: string,
+  validate: ValidateFunction<T>,
+  errors: string[],
+  ext: ".yaml" | ".md" = ".yaml",
+): T | undefined {
+  if (!path.endsWith(ext)) {
+    errors.push(`${path}: 只接受 ${ext} 檔`);
     return undefined;
   }
   let item: unknown;
   try {
-    item = parse(readFileSync(join(DATA_DIR, path), "utf8"));
+    const text = readFileSync(join(DATA_DIR, path), "utf8");
+    const yaml = ext === ".md" ? text.match(/^---\r?\n(.*?)\r?\n---(\r?\n|$)/s)?.[1] : text;
+    if (yaml === undefined) throw new Error("開頭缺少 --- 欄位區塊");
+    item = parse(yaml);
   } catch (e) {
     errors.push(`${path}: YAML 語法錯誤：${(e as Error).message}`);
     return undefined;
@@ -131,15 +152,45 @@ export function loadData() {
     if (!profiles.has(slug)) errors.push(`civilizations/${slug}.yaml: 缺少 profiles/${slug}.yaml`);
   }
 
-  const buildingSlugs = new Set(buildings.map((b) => b.slug));
-  for (const file of readdirSync(join(DATA_DIR, "articles"))) {
-    if (file !== "README.md" && !buildingSlugs.has(basename(file, ".md"))) {
-      errors.push(`articles/${file}: 找不到對應的建築`);
+  for (const c of civilizations) {
+    const names = new Set([...(c.uniqueUnits ?? []), ...(c.uniqueTechs ?? [])].map((i) => i.nameEn));
+    for (const key of Object.keys(profiles.get(c.slug)?.notes ?? {})) {
+      if (!names.has(key)) errors.push(`profiles/${c.slug}.yaml: notes 找不到單位或科技「${key}」`);
     }
+  }
+
+  for (const [dir, schema] of [
+    ["wonders", "wonder-article.schema.json"],
+    ["castles", "castle-article.schema.json"],
+  ]) {
+    const validate = compile<object>(schema);
+    for (const file of readdirSync(join(DATA_DIR, "articles", dir)).sort()) {
+      const path = `articles/${dir}/${file}`;
+      readYaml(path, validate, errors, ".md");
+      if (!civSlugs.has(basename(file, ".md"))) errors.push(`${path}: 找不到對應的文明`);
+    }
+  }
+
+  const monasteries: Monastery[] = [];
+  const validateMonastery = compile<Monastery>("monastery.schema.json");
+  for (const file of readdirSync(join(DATA_DIR, "monasteries")).sort()) {
+    const path = `monasteries/${file}`;
+    const monastery = readYaml(path, validateMonastery, errors, ".md");
+    if (!monastery) continue;
+    for (const slug of monastery.civilizations) {
+      if (!civSlugs.has(slug)) errors.push(`${path}: 找不到文明「${slug}」`);
+      if (monasteries.some((m) => m.civilizations.includes(slug))) {
+        errors.push(`${path}: 文明「${slug}」已屬於其他風格`);
+      }
+    }
+    if (monasteries.some((m) => m.order === monastery.order)) {
+      errors.push(`${path}: order ${monastery.order} 重複`);
+    }
+    monasteries.push(monastery);
   }
 
   if (errors.length > 0) {
     throw new Error(`資料有 ${errors.length} 個錯誤：\n- ${errors.join("\n- ")}`);
   }
-  return { civilizations, buildings, profiles };
+  return { civilizations, buildings, profiles, monasteries };
 }

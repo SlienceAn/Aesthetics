@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 大草原畜牧
     nameEn: Steppe Husbandry
     description: 偵察騎兵系、草原長矛騎兵與馬騎弓兵訓練速度 +100%。
+    age: castle
   - name: 庫曼傭兵
     nameEn: Cuman Mercenaries
     description: 所有隊伍成員能在每座城堡免費訓練 5 名精銳欽察。
+    age: imperial

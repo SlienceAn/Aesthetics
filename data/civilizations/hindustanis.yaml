@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 大幹道
     nameEn: Grand Trunk Road
     description: 所有黃金收入速度 +10%；市集交易費用降低至 10%。
+    age: castle
   - name: 印度火銃
     nameEn: Shatagni
     description: 火槍兵射程 +2。
+    age: imperial

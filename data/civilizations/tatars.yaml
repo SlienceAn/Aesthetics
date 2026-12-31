@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 絲護甲
     nameEn: Silk Armor
     description: 偵察騎兵系、草原長矛騎兵與馬騎弓兵 +1 近戰/+1 遠程護甲 。
+    age: castle
   - name: 帖木兒攻城術
     nameEn: Timurid Siegecraft
     description: 巨型投石機射程 +2。
+    age: imperial

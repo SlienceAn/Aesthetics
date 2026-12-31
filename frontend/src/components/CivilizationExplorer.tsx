@@ -9,6 +9,7 @@ import type { CivilizationSummary } from "@/types";
 import { CivilizationCard } from "./CivilizationCard";
 import styles from "./CivilizationExplorer.module.css";
 import { Icon } from "./Icon";
+import { Stats } from "./Stats";
 
 // 遊戲把定位寫成「弓兵與步兵文明」這類文字，用關鍵字分類
 const TYPES = ["步兵", "弓兵", "騎兵", "駱駝", "大象", "攻城", "火藥", "僧侶", "防禦", "海軍"];
@@ -109,20 +110,13 @@ export function CivilizationExplorerView({
             {civilizations.length} 個文明的奇觀、城堡與遊戲資訊——查加成，也讀建築史。
           </p>
         </div>
-        <dl className={styles.stats}>
-          <div>
-            <dt>文明</dt>
-            <dd>{civilizations.length}</dd>
-          </div>
-          <div>
-            <dt>奇觀</dt>
-            <dd>{wonderCount}</dd>
-          </div>
-          <div>
-            <dt>已到訪</dt>
-            <dd>{visitedCount}</dd>
-          </div>
-        </dl>
+        <Stats
+          items={[
+            { label: "文明", value: civilizations.length },
+            { label: "奇觀", value: wonderCount },
+            { label: "已到訪", value: visitedCount },
+          ]}
+        />
       </div>
 
       <section className={styles.panel} aria-label="搜尋與篩選">

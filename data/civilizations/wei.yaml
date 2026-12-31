@@ -26,6 +26,8 @@ uniqueTechs:
   - name: 屯田
     nameEn: Tuntian
     description: 士兵被動生產食物。
+    age: castle
   - name: 明光護甲
     nameEn: Ming-Kuang Armor
     description: 騎乘單位 +4 近戰護甲。
+    age: imperial

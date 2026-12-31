@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 馬鐙
     nameEn: Stirrups
     description: 騎兵攻擊速度 +33%。
+    age: castle
   - name: 協議
     nameEn: Bagains
     description: 民兵系近程護甲 +5。
+    age: imperial

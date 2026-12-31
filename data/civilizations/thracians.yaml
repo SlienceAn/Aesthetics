@@ -21,12 +21,16 @@ uniqueTechs:
   - name: 奧多曼提掠奪者
     nameEn: Odomantian Raiders
     description: 步兵與騎兵可從擊殺敵方單位中獲得黃金。研究後將停用狄伊掠奪者。
+    age: castle
   - name: 貝西人的金屬工藝
     nameEn: Bessian Metalworking
     description: 徵召兵系、長矛騎兵系與長柄逆刃刀戰士在攻擊時可剝除目標的護甲。研究後將停用希臘盾兵。
+    age: imperial
   - name: 狄伊劫掠者
     nameEn: Dii Plunderers
     description: 長槍兵系、徵召兵/希臘步兵系與長柄逆刃刀戰士在傷害敵方建築時，分別獲得木材/食物/黃金。研究後將停用奧多曼提劫掠者。
+    age: castle
   - name: 希臘盾兵
     nameEn: Peltasts
     description: 矛兵的投射物會傷害其穿透的所有單位。研究後將停用貝西人的金屬工藝。
+    age: imperial

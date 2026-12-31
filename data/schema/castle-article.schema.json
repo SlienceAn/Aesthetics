@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CastleArticle",
+  "description": "data/articles/castles/<文明 slug>.md 開頭的欄位",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "nameEn",
+    "subtitle",
+    "location",
+    "built",
+    "sources"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nameEn": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subtitle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "location": {
+      "type": "string",
+      "minLength": 1
+    },
+    "built": {
+      "type": "string",
+      "minLength": 1,
+      "description": "始建年代"
+    },
+    "builder": {
+      "type": "string",
+      "minLength": 1,
+      "description": "建造者"
+    },
+    "overview": {
+      "type": "string",
+      "minLength": 1,
+      "description": "遊戲資訊頁「城堡原型」的補充文字"
+    },
+    "intro": {
+      "type": "string",
+      "minLength": 1,
+      "description": "左側卡片說明"
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1,
+      "description": "文章開頭的提示"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

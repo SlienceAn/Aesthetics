@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 擲矛器
     nameEn: Atlatl
     description: 矛兵攻擊力 +1、射程 +1。
+    age: castle
   - name: 榮冠戰爭
     nameEn: Garland Wars
     description: 步兵攻擊力 +4。
+    age: imperial

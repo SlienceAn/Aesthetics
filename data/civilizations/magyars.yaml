@@ -18,6 +18,8 @@ uniqueTechs:
   - name: 科維尼安軍隊
     nameEn: Corvinian Army
     description: 訓練馬札爾驃騎改為消耗食物，而非黃金。
+    age: castle
   - name: 反曲弓
     nameEn: Recurve Bow
     description: 馬騎弓兵攻擊力 +1、射程 +1。
+    age: imperial

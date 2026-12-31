@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 射箭孔
     nameEn: Yasama
     description: 瞭望台系發射額外的箭矢。
+    age: castle
   - name: 彈射器
     nameEn: Kataparuto
     description: 巨型投石機發射和組裝、拆裝速度加快。
+    age: imperial

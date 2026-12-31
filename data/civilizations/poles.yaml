@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 貴族特權
     nameEn: Szlachta Privileges
     description: 騎士系黃金成本 -60%。
+    age: castle
   - name: 列克提克遺產
     nameEn: Lechitic Legacy
     description: 偵察騎兵系可造成踐踏傷害。
+    age: imperial

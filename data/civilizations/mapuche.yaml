@@ -24,6 +24,8 @@ uniqueTechs:
   - name: 突襲
     nameEn: Malon
     description: 擲石繩騎兵、投石手與矛兵造成穿透傷害。
+    age: castle
   - name: 布塔爾馬普
     nameEn: Butalmapu
     description: 團隊城堡特殊單位與擲石繩騎兵成本 -15%。
+    age: imperial

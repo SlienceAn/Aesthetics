@@ -39,7 +39,7 @@ cd frontend && pnpm install && pnpm dev
 
 ## 新增資料
 
-1. 在 `data/buildings/` 新增 `<slug>.yaml`，檔名要和 `slug` 相同，欄位見 `data/schema/`。文明用下面的 `sync-civs` 產生。
+1. 在 `data/buildings/` 新增 `<slug>.yaml`（目前只供後端使用，網站不顯示），檔名要和 `slug` 相同，欄位見 `data/schema/`。文明用下面的 `sync-civs` 產生。
 2. 在 `scripts/` 執行 `pnpm check-data`。
 3. 可選：執行 `pnpm sync`，抓取維基百科摘要到 `data/cache/`，並核對 Wikidata ID。
 
@@ -55,9 +55,21 @@ pnpm sync-civs ethiopians
 
 腳本從 [aoe2techtree](https://github.com/SiegeEngineers/aoe2techtree) 的固定版本抓取加成、特殊單位、特殊科技和圖示，產生 `data/civilizations/<slug>.yaml` 與 `frontend/public/aoe2/`，**不要手改這些檔案**。遊戲更新時，修改 `scripts/src/sync-civs.ts` 的 `COMMIT` 再重跑。
 
-每個文明還要有自己寫的 `data/profiles/<slug>.yaml`（洲別、奇觀、介紹），重跑腳本不會被覆蓋。
+每個文明還要有自己寫的 `data/profiles/<slug>.yaml`（洲別、奇觀、一句話介紹、圖徽與紋章考據等），重跑腳本不會被覆蓋。
 
-遊戲內容屬於 Microsoft，授權說明見 `frontend/public/aoe2/NOTICE.txt`。
+### 文章與圖片
+
+| 內容 | 檔案 |
+| --- | --- |
+| 奇觀歷史 | `data/articles/wonders/<文明>.md` |
+| 城堡考究 | `data/articles/castles/<文明>.md` |
+| 修道院圖鑑 | `data/monasteries/<風格>.md` |
+| 奇觀圖、城堡圖、紋章 | `frontend/public/images/{wonders,castles,crests}/<文明>.webp` |
+| 修道院圖 | `frontend/public/images/monasteries/<風格>.webp` |
+
+放進檔案就會顯示，不用改程式；沒有的會顯示「整理中」或留空。文章寫法見 `data/articles/README.md`。
+
+遊戲內容屬於 Microsoft，授權說明見 `frontend/public/aoe2/NOTICE.txt` 和 `frontend/public/images/NOTICE.txt`。
 
 ## API
 

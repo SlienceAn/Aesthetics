@@ -20,6 +20,8 @@ uniqueTechs:
   - name: 派
     nameEn: Paiks
     description: 戰車與大象單位攻擊速度提升 +20%。
+    age: castle
   - name: 大乘佛教
     nameEn: Mahayana
     description: 村民與僧侶佔用的人口空間減少 -10%。
+    age: imperial

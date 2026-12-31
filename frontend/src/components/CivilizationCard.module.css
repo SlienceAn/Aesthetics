@@ -24,6 +24,17 @@
   right: -26px;
   bottom: -30px;
   opacity: 0.13;
+  object-fit: contain;
+}
+
+/* 寬度固定，超出的部分從底部裁切，和設計稿相同 */
+.castle {
+  position: absolute;
+  top: 6px;
+  left: 8.7%;
+  width: 82.8%;
+  height: auto;
+  filter: drop-shadow(0 10px 14px rgb(74 53 32 / 28%));
 }
 
 .emblem {

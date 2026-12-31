@@ -1,0 +1,31 @@
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.5rem;
+  margin: -0.6875rem 0 0.625rem;
+  color: var(--color-muted);
+  font-size: 0.84375rem;
+}
+
+.breadcrumb a {
+  color: var(--color-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb [aria-current] {
+  color: var(--color-heading);
+  font-weight: 700;
+}
+
+.separator {
+  color: var(--color-ornament);
+}
+
+.aside {
+  margin-left: auto;
+}

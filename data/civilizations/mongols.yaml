@@ -18,6 +18,8 @@ uniqueTechs:
   - name: 游牧
     nameEn: Nomads
     description: 失去的居住房舍不會減少人口空間
+    age: castle
   - name: 鑿岩機
     nameEn: Drill
     description: 攻城器製造所單位移動速度 +50%。
+    age: imperial

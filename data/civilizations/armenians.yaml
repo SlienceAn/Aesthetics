@@ -24,6 +24,8 @@ uniqueTechs:
   - name: 奇里乞亞艦隊
     nameEn: Cilician Fleet
     description: 爆破船爆炸半徑 +20%；戰船系和德羅蒙戰艦射程 +1 。
+    age: castle
   - name: 費雷特斯
     nameEn: Fereters
     description: 除長槍兵系外，所有步兵生命值 +30、戰鬥祭司治療速度 +100%。
+    age: imperial

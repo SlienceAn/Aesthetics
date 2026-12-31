@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 環球航行
     nameEn: Circumnavigation
     description: 探索全地圖；船隻訓練速度加快 33%。
+    age: castle
   - name: 火繩槍
     nameEn: Arquebus
     description: 火藥單位對移動目標射擊更準確。
+    age: imperial

@@ -22,6 +22,8 @@ uniqueTechs:
   - name: 聚居堡壘
     nameEn: Kasbah
     description: 團隊的城堡工作速度提升 +25%。
+    age: castle
   - name: 馬格里布駱駝
     nameEn: Maghrebi Camels
     description: 駱駝單位每分鐘恢復 15 生命值。
+    age: imperial

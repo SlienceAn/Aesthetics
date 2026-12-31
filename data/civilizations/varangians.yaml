@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 文德爾傳奇
     nameEn: Vendel Legacy
     description: 騎士系造成踐踏傷害。
+    age: castle
   - name: 哥德儀式
     nameEn: Gothikon
     description: 瓦蘭吉衛隊定期投擲斧頭。
+    age: imperial

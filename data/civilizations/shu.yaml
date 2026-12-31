@@ -26,6 +26,8 @@ uniqueTechs:
   - name: 盤蛇陣
     nameEn: Coiled Serpent Array
     description: 長槍兵系和白羽衛在彼此靠近時獲得額外的生命值。
+    age: castle
   - name: 箭矢匣
     nameEn: Bolt Magazine
     description: 弓兵系、戰車和樓船發射額外箭矢。
+    age: imperial

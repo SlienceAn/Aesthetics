@@ -22,12 +22,16 @@ uniqueTechs:
   - name: 斯巴達奴隸徵兵
     nameEn: Helot Levies
     description: 長槍兵、矛兵和村民的訓練速度提升 50%。研究後停用西佛斯短劍。
+    age: castle
   - name: 斯巴達教育
     nameEn: Krypteia
     description: 希臘步兵在其他希臘步兵附近時，可獲得額外 +1/+1 護甲。研究後將停用伯羅奔尼撒聯盟。
+    age: imperial
   - name: 西佛斯短劍
     nameEn: Xyphos
     description: 希臘步兵與槳帆船系附近每有 5 個敵方軍事單位，攻擊力 +1 (最高 +3)。研究後將停用斯巴達奴隸徵兵。
+    age: castle
   - name: 伯羅奔尼撒聯盟
     nameEn: Peloponnesian League
     description: 槳帆船系對戰船攻擊 +5，且堡壘會產生黃金。研究後停用斯巴達教育。
+    age: imperial

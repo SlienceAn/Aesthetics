@@ -1,0 +1,28 @@
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.25rem;
+  padding: 5px;
+  background: var(--color-tag);
+  border: 1px solid var(--color-border);
+  border-radius: 0.875rem;
+}
+
+.tabs a {
+  display: grid;
+  place-items: center;
+  height: 3rem;
+  border-radius: 9px;
+  color: var(--color-muted);
+  text-decoration: none;
+}
+
+.tabs a:hover {
+  background: var(--color-surface);
+}
+
+.tabs [aria-current] {
+  background: var(--color-accent);
+  color: #fff;
+  font-weight: 700;
+}

@@ -26,6 +26,8 @@ uniqueTechs:
   - name: 剎帝利
     nameEn: Kshatriyas
     description: 軍事單位食物消耗減少 -25%。
+    age: castle
   - name: 前線衛隊
     nameEn: Frontier Guards
     description: 駱駝騎兵與象弓騎兵的近程護甲 +4。
+    age: imperial

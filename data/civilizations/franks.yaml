@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 法蘭克敕令兵團
     nameEn: Ordonnance Companies
     description: 騎射弩兵黃金花費-40%。
+    age: castle
   - name: 騎士精神
     nameEn: Chivalry
     description: 廄訓練速度加快 +40%。
+    age: imperial

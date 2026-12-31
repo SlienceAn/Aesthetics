@@ -24,6 +24,8 @@ uniqueTechs:
   - name: 大車陣戰術
     nameEn: Wagenburg Tactics
     description: 火藥單位移動速度 +10%。
+    age: castle
   - name: 胡斯派改革
     nameEn: Hussite Reforms
     description: 僧侶和修道院科技的黃金成本改為食物成本。
+    age: imperial

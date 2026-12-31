@@ -18,6 +18,8 @@ uniqueTechs:
   - name: 酋長
     nameEn: Chieftains
     description: 步兵對騎兵攻擊力+5，對駱駝單位+4。
+    age: castle
   - name: 狂暴戰士幫
     nameEn: Bogsveigar
     description: 弓兵系與維京長船攻擊力+1。
+    age: imperial

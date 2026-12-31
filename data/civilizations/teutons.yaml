@@ -20,6 +20,8 @@ uniqueTechs:
   - name: 鋼鐵甲
     nameEn: Ironclad
     description: 攻城武器 +4 近戰護甲。
+    age: castle
   - name: 砲門垛口
     nameEn: Crenellations
     description: 城堡射程 +3，駐紮步兵可發射箭矢。
+    age: imperial

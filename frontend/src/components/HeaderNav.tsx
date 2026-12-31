@@ -7,12 +7,8 @@ import styles from "./Header.module.css";
 export function HeaderNav() {
   const pathname = usePathname();
   const items = [
-    {
-      href: "/",
-      label: "文明總覽",
-      active: pathname === "/" || pathname.startsWith("/civilizations/"),
-    },
-    { href: "/monasteries", label: "修道院", active: pathname === "/monasteries" },
+    { href: "/", label: "文明總覽", active: pathname === "/" },
+    { href: "/monasteries", label: "修道院", active: pathname.startsWith("/monasteries") },
   ];
   return (
     <nav className={styles.nav} aria-label="主要導覽">

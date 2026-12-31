@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 多重弩
     nameEn: Ballistas
     description: 弩砲攻擊速度 +33%；戰船系單位攻擊 +2。
+    age: castle
   - name: 野戰軍
     nameEn: Comitatenses
     description: 民兵系單位、騎士系單位和百夫長訓練速度 +50%，並獲得衝鋒攻擊能力。
+    age: imperial

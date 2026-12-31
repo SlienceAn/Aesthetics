@@ -1,8 +1,17 @@
 import "server-only";
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { cache } from "react";
 import { parse } from "yaml";
-import type { Building, CivilizationDetail, CivilizationSummary } from "@/types";
+import type {
+  Building,
+  CastleArticle,
+  CivilizationDetail,
+  CivilizationSummary,
+  Monastery,
+  WonderArticle,
+} from "@/types";
+import { parseArticle } from "./articles";
 
 // 目前在 build 時直接讀 data/ 的 YAML，回傳格式和後端 API 相同。
 // 之後改用後端時，只要把這個檔案換成呼叫 API。
@@ -16,10 +25,17 @@ type CivilizationFile = Pick<CivilizationDetail, "slug" | "name" | "nameEn"> &
       "emblem" | "focus" | "bonuses" | "teamBonus" | "uniqueUnits" | "uniqueTechs"
     >
   >;
-type ProfileFile = Pick<CivilizationDetail, "region" | "wonder" | "summary">;
+type ProfileFile = Pick<
+  CivilizationDetail,
+  "region" | "wonder" | "summary" | "origin" | "emblemNote" | "crestNote" | "notes"
+>;
 type BuildingFile = Omit<Building, "civilizationSlug" | "images"> & {
   civilization: string;
   images?: Building["images"];
+};
+
+type MonasteryFile = Omit<Monastery, "slug" | "image" | "civilizations" | "sections" | "minutes"> & {
+  civilizations: string[];
 };
 
 const read = <T>(path: string) => parse(readFileSync(join(DATA_DIR, path), "utf8")) as T;
@@ -28,6 +44,17 @@ const readDir = <T>(dir: string) =>
   readdirSync(join(DATA_DIR, dir))
     .filter((file) => file.endsWith(".yaml"))
     .map((file) => read<T>(`${dir}/${file}`));
+
+/** 圖片放在 public/images/<kind>/<slug>.webp；檔案不存在時回傳 undefined。 */
+function findImage(kind: "castles" | "crests" | "wonders" | "monasteries", slug: string) {
+  const path = `/images/${kind}/${slug}.webp`;
+  return existsSync(join(process.cwd(), "public", path)) ? path : undefined;
+}
+/** 讀取 Markdown 文章；沒有檔案時回傳 null。 */
+function readArticle<T>(path: string) {
+  const file = join(DATA_DIR, path);
+  return existsSync(file) ? parseArticle<T>(readFileSync(file, "utf8")) : null;
+}
 
 const byNameEn = (a: { nameEn: string }, b: { nameEn: string }) =>
   a.nameEn.localeCompare(b.nameEn, "en");
@@ -49,7 +76,7 @@ function getBuildings(): Building[] {
     .sort(byNameEn);
 }
 
-function getDetails(): CivilizationDetail[] {
+const getDetails = cache((): CivilizationDetail[] => {
   const buildings = getBuildings();
   return readDir<CivilizationFile>("civilizations")
     .map((c) => ({
@@ -59,19 +86,24 @@ function getDetails(): CivilizationDetail[] {
       ...c,
       ...read<ProfileFile>(`profiles/${c.slug}.yaml`),
       buildings: buildings.filter((b) => b.civilizationSlug === c.slug),
+      castleImage: findImage("castles", c.slug),
+      crest: findImage("crests", c.slug),
+      wonderImage: findImage("wonders", c.slug),
     }))
     .sort(byNameEn);
-}
+});
 
 export async function getCivilizations(): Promise<CivilizationSummary[]> {
-  return getDetails().map(({ slug, name, nameEn, emblem, focus, region, wonder, uniqueUnits }) => ({
-    slug,
-    name,
-    nameEn,
-    emblem,
-    focus,
-    region,
-    wonder,
+  return getDetails().map(({ uniqueUnits, ...c }) => ({
+    slug: c.slug,
+    name: c.name,
+    nameEn: c.nameEn,
+    emblem: c.emblem,
+    focus: c.focus,
+    region: c.region,
+    wonder: c.wonder,
+    castleImage: c.castleImage,
+    crest: c.crest,
     uniqueUnitNames: uniqueUnits.flatMap((u) => [u.name, u.nameEn]),
   }));
 }
@@ -81,6 +113,55 @@ export async function getCivilization(slug: string): Promise<CivilizationDetail 
   return getDetails().find((c) => c.slug === slug) ?? null;
 }
 
-export async function getMonasteries(): Promise<Building[]> {
-  return getBuildings().filter((b) => b.type === "monastery");
+/** 同一地區、依英文名稱排列的前後文明，頭尾相接。 */
+export async function getNeighbors(slug: string) {
+  const current = getDetails().find((c) => c.slug === slug);
+  const group = getDetails().filter((c) => c.region === current?.region);
+  const index = group.findIndex((c) => c.slug === slug);
+  return {
+    previous: group[(index - 1 + group.length) % group.length],
+    next: group[(index + 1) % group.length],
+  };
 }
+
+/** 尚未撰寫時回傳 null。 */
+export async function getWonderArticle(slug: string) {
+  return readArticle<WonderArticle>(`articles/wonders/${slug}.md`);
+}
+
+/** 尚未撰寫時回傳 null。 */
+export async function getCastleArticle(slug: string) {
+  return readArticle<CastleArticle>(`articles/castles/${slug}.md`);
+}
+
+/** 其他有座標的奇觀，顯示在奇觀位置地圖上。 */
+export async function getOtherWonderPlaces(slug: string) {
+  return readdirSync(join(DATA_DIR, "articles/wonders"))
+    .map((file) => file.replace(/\.md$/, ""))
+    .filter((other) => other !== slug)
+    .flatMap((other) => {
+      const article = readArticle<WonderArticle>(`articles/wonders/${other}.md`);
+      if (!article?.map) return [];
+      const { lat, lon } = article.map;
+      return [{ name: article.name, lat, lon, href: `/civilizations/${other}/history` }];
+    });
+}
+
+/** 依圖鑑順序排列。 */
+export const getMonasteries = cache(async (): Promise<Monastery[]> => {
+  const details = getDetails();
+  return readdirSync(join(DATA_DIR, "monasteries"))
+    .map((file) => {
+      const slug = file.replace(/\.md$/, "");
+      const { civilizations, ...article } = readArticle<MonasteryFile>(`monasteries/${file}`)!;
+      return {
+        ...article,
+        slug,
+        image: findImage("monasteries", slug),
+        civilizations: details
+          .filter((c) => civilizations.includes(c.slug))
+          .map(({ slug, name, nameEn, emblem }) => ({ slug, name, nameEn, emblem })),
+      };
+    })
+    .sort((a, b) => a.order - b.order);
+});

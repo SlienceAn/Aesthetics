@@ -24,6 +24,8 @@ uniqueTechs:
   - name: 絲綢之路
     nameEn: Silk Road
     description: 貿易單位便宜 50%。
+    age: castle
   - name: 火器學
     nameEn: Pirotechnia
     description: 火槍兵造成 +15% 穿透傷害且更準確。
+    age: imperial

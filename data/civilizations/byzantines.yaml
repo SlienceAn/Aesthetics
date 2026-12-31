@@ -20,6 +20,8 @@ uniqueTechs:
   - name: 希臘之火
     nameEn: Greek Fire
     description: 火戰船射程 +1；德羅蒙戰艦與火炮塔提升爆炸範圍。
+    age: castle
   - name: 後勤
     nameEn: Logistica
     description: 拜占庭聖騎兵與瓦蘭吉衛隊會造成踐踏傷害。
+    age: imperial

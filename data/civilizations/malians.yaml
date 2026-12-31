@@ -18,6 +18,8 @@ uniqueTechs:
   - name: 部落領袖
     nameEn: Tigui
     description: 沒有駐軍時，城鎮中心也能夠發射箭矢。
+    age: castle
   - name: 驃悍精神
     nameEn: Farimba
     description: 騎兵的攻擊力 +5。
+    age: imperial

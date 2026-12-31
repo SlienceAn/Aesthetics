@@ -18,6 +18,8 @@ uniqueTechs:
   - name: 胡爾切擲矛兵
     nameEn: Hul'che Javelineers
     description: 矛兵能發射額外箭矢。
+    age: castle
   - name: 霍爾坎戰士
     nameEn: Holcans
     description: 鷹勇士生命值 +40。
+    age: imperial

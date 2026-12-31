@@ -24,6 +24,8 @@ uniqueTechs:
   - name: 無政府狀態
     nameEn: Anarchy
     description: 哥德衛隊可以在兵營中訓練。
+    age: castle
   - name: 井噴
     nameEn: Perfusion
     description: 軍營生產速度 +100%。
+    age: imperial

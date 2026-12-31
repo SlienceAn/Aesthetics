@@ -28,6 +28,8 @@ uniqueTechs:
   - name: 草藥學
     nameEn: Herbalism
     description: 弓兵系與贊皮戰士移動速度 +15%。
+    age: castle
   - name: 烏拉卡斯
     nameEn: Huaracas
     description: 投石手射程 +1；訓練速度加快 50%。
+    age: imperial

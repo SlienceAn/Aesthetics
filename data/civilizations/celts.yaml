@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 堡壘
     nameEn: Stronghold
     description: 城堡和瞭望台系攻擊速度 +33%；城堡治療 7 格範圍內的友方步兵。
+    age: castle
   - name: 塞爾特狂熱
     nameEn: Furor Celtica
     description: 攻城武器 +40% 生命值。
+    age: imperial

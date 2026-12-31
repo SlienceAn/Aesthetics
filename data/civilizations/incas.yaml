@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 安地斯彈弓
     nameEn: Andean Sling
     description: 矛兵和投石手沒有最小射程；投石手 +1 攻擊力。
+    age: castle
   - name: 織物盾
     nameEn: Fabric Shields
     description: 槍隊長、投石手與贊皮戰士 +1 近戰護甲/+1 遠程護甲。
+    age: imperial

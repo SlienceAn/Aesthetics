@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 恰特拉傘
     nameEn: Chatras
     description: 矛象伕生命值 +100。
+    age: castle
   - name: 紙幣
     nameEn: Paper Money
     description: 伐木工不僅能產生木材，還能緩慢地產生黃金。
+    age: imperial

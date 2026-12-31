@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 邑城
     nameEn: Eupseong
     description: 瞭望台系 +2 射程。
+    age: castle
   - name: 投擲器
     nameEn: Shinkichon
     description: 火箭車和龜甲船 +1 射程，發射額外的砲彈。
+    age: imperial

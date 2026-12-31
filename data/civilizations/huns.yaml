@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 掠奪者
     nameEn: Marauders
     description: 答剌罕騎兵可在馬廄中訓練。
+    age: castle
   - name: 無神論
     nameEn: Atheism
     description: 敵方聖物產生的資源 -50%；世界奇觀和聖物勝利所需時間 +100 年。
+    age: imperial

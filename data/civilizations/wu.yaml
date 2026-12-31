@@ -27,6 +27,8 @@ uniqueTechs:
   - name: 赤壁戰術
     nameEn: Red Cliff Tactics
     description: 爆破船和火弓兵對船隻和建築造成火焰傷害。
+    age: castle
   - name: 虎踞砲
     nameEn: Sitting Tiger
     description: 牽引投石機和樓船巨型投石機會發射額外投射物。
+    age: imperial

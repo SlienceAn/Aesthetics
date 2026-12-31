@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 斯萬塔
     nameEn: Svan Towers
     description: 防禦工事攻擊 +2；瞭望台系能造成穿透傷害。
+    age: castle
   - name: 阿茲諾騎兵
     nameEn: Aznauri Cavalry
     description: 騎兵單位佔用人口空間 -20%。
+    age: imperial

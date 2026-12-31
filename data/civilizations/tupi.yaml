@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 卡西克斯
     nameEn: Caciques
     description: 贊皮戰士與投石手攻擊速度 +25%。
+    age: castle
   - name: 箭毒
     nameEn: Curare
     description: 弓兵與防禦工事會造成中毒傷害。
+    age: imperial

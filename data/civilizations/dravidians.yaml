@@ -24,6 +24,8 @@ uniqueTechs:
   - name: 醫療隊
     nameEn: Medical Corps
     description: 大象單位每分鐘恢復 30 生命值。
+    age: castle
   - name: 烏茲鋼
     nameEn: Wootz Steel
     description: 步兵與騎兵的攻擊無視護甲。
+    age: imperial

@@ -19,6 +19,8 @@ uniqueTechs:
   - name: 狂化
     nameEn: Hamask
     description: 步兵生命值越低，造成的傷害越高。
+    age: castle
   - name: 北人之怒
     nameEn: Northmen's Fury
     description: 輕型投石車系與重型投石弩砲戰船射程 +1；攻城武器與攻城戰艦對建築攻擊力 +40%。
+    age: imperial

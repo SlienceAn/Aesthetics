@@ -23,12 +23,16 @@ uniqueTechs:
   - name: 老練千夫長
     nameEn: Veteran Chiliarchs
     description: 招募準則的效果提升 33%。研究後將停用世界盡頭。
+    age: castle
   - name: 夥伴步兵
     nameEn: Pezhetairoi
     description: 方陣兵的最小攻擊射程減半。研究後將停用薩里沙長槍騎兵。
+    age: imperial
   - name: 世界盡頭
     nameEn: Ends of the World
     description: 強化哨站可治療附近單位。研究後將停用老練千夫長。
+    age: castle
   - name: 薩里沙長槍騎兵
     nameEn: Sarissophoroi
     description: 夥伴騎兵獲得高速衝鋒攻擊。研究後將停用夥伴步兵。
+    age: imperial

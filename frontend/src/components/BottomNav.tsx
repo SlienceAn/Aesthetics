@@ -16,7 +16,7 @@ export function BottomNav() {
       href: "/monasteries",
       label: "修道院",
       icon: "monasteries",
-      active: pathname === "/monasteries",
+      active: pathname.startsWith("/monasteries"),
     },
     { href: "/random", label: "隨機", icon: "random", active: false },
     { href: "/?visited=yes", label: "已到訪", icon: "visited", active: showingVisited },

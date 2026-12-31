@@ -9,6 +9,7 @@ import { type Civilization, DATA_DIR, PUBLIC_DIR } from "./data.js";
 const COMMIT = "e56728e76b7d08301fba7b18d5f16bc8554c109a";
 const BASE_URL = `https://raw.githubusercontent.com/SiegeEngineers/aoe2techtree/${COMMIT}`;
 const CASTLE_ID = 82;
+const AGES: Record<number, "castle" | "imperial"> = { 3: "castle", 4: "imperial" };
 const HELP_ID_OFFSET = 79000; // 與 aoe2techtree 的 js/main.js 相同
 
 interface TechTreeData {
@@ -23,6 +24,7 @@ interface TreeNode {
   name_string_id: number;
   help_string_id: number;
   picture_index: number;
+  age_id: number;
 }
 
 async function download(path: string): Promise<Response> {
@@ -125,7 +127,11 @@ async function buildCivilization(slug: string) {
     emblem: await addIcon(`img/Civs/${slug}.png`, `/aoe2/civs/${slug}.png`),
     ...parseCivText(lookup(strings, civ.help_string_id)),
     uniqueUnits,
-    uniqueTechs: techs.map(describe),
+    uniqueTechs: techs.map((node) => {
+      const age = AGES[node.age_id];
+      if (!age) throw new Error(`${node.name} 的時代 ${node.age_id} 不符預期`);
+      return { ...describe(node), age };
+    }),
   };
   return { civilization, icons };
 }

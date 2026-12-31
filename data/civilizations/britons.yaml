@@ -18,6 +18,8 @@ uniqueTechs:
   - name: 義勇騎兵
     nameEn: Yeomen
     description: 弓兵和矛兵系 +1 射程；瞭望台系 +2 攻擊力。
+    age: castle
   - name: 戰狼號
     nameEn: Warwolf
     description: 巨型投石機可造成爆炸傷害且更準確。
+    age: imperial

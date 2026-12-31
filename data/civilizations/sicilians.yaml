@@ -24,6 +24,8 @@ uniqueTechs:
   - name: 第一次十字軍東征
     nameEn: First Crusade
     description: 最多 5 座城鎮中心各產生 5 名薩金特衛兵；單位更能抵抗招降。
+    age: castle
   - name: 鎖子甲
     nameEn: Hauberk
     description: 騎士系 +1 近戰/+2 遠程護甲。
+    age: imperial

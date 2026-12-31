@@ -23,6 +23,8 @@ uniqueTechs:
   - name: 層狀護甲
     nameEn: Lamellar Armor
     description: 步兵和矛兵將 25% 的近戰傷害反彈給攻擊者。
+    age: castle
   - name: 軍團騎兵
     nameEn: Ordo Cavalry
     description: 騎兵在戰鬥中會恢復生命值。
+    age: imperial

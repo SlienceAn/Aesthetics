@@ -24,6 +24,8 @@ uniqueTechs:
   - name: 異端審判
     nameEn: Inquisition
     description: 僧侶和傳教士招降速度加快；傳教士 +1 射程。
+    age: castle
   - name: 霸權
     nameEn: Supremacy
     description: 村民 +40 生命值、+6 攻擊力、+2 近戰護甲/+2 遠程護甲。
+    age: imperial
