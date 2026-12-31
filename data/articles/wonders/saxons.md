@@ -8,7 +8,7 @@ built: 10 世紀後期，中世紀增建
 caption: 遊戲中的奇觀圖。帶直條裝飾的石塔連著教堂，旁邊是墓園。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「All Saints' Church, Earls Barton」
+  - 維基百科「All Saints' Church, Earls Barton」「Earls Barton」
 ---
 
 ## 基本資料

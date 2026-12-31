@@ -9,6 +9,7 @@ caption: 遊戲中的奇觀圖。紅瓦宮殿圍著柱廊中庭。
 sources:
   - 維基百科「Pella」
   - Greek Reporter「Restored Palace of Pella」
+  - 佩拉王宮官方網站「The Palace」
 ---
 
 ## 基本資料

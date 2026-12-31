@@ -8,7 +8,7 @@ built: 北歐神話，13 世紀寫成文字
 caption: 遊戲中的奇觀圖。大樹長在土丘上，四周立著刻有文字的符文石。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Yggdrasil」「Sacred tree at Uppsala」
+  - 維基百科「Yggdrasil」「Sacred tree at Uppsala」「Jelling stones」
   - Age of Empires 官方「Danes Civilization Deep Dive」
 ---
 

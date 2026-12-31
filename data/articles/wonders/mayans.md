@@ -8,7 +8,9 @@ built: 約 732 年
 caption: 遊戲中的奇觀圖。陡峭的單一階梯通往頂端神殿，屋脊飾高高聳立。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Tikal Temple I」
+  - 維基百科「Tikal Temple I」「Tikal」
+  - Live Science「Tikal」
+  - World History Encyclopedia「Tikal」
 ---
 
 ## 基本資料

@@ -7,7 +7,7 @@ location: 卡塔斯拉吉，巴基斯坦
 built: 約 7～10 世紀
 caption: 遊戲中的奇觀圖。方形神廟蓋著金色尖頂，旁邊是水池。
 sources:
-  - 維基百科「Katas Raj Temples」
+  - 維基百科「Katas Raj Temples」「Porus」
   - World History Encyclopedia「Katas Raj」
 ---
 

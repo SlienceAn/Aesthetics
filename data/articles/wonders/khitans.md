@@ -9,6 +9,7 @@ caption: 遊戲中的奇觀圖。八角木塔層層屋簷，頂端有鐵製塔�
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Pagoda of Fogong Temple」
+  - 中文維基百科「應縣木塔」
 ---
 
 ## 基本資料

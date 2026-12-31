@@ -8,6 +8,7 @@ built: 神像年代更早，寶座約西元前 550 年
 caption: 遊戲中的奇觀圖。柱廊中央站著持矛持弓的阿波羅巨像，旗上寫著 Λ。
 sources:
   - 維基百科「Amyclae」「Bathycles of Magnesia」
+  - 保薩尼亞斯《希臘志》第三卷
 ---
 
 ## 基本資料

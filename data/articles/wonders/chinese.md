@@ -10,6 +10,8 @@ sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Temple of Heaven」
   - His Travel「天壇」
+  - 北京旅遊網「天壇之變與祭祀之禮」
+  - Travel China Guide「Hall of Prayer for Good Harvests」
 ---
 
 ## 基本資料

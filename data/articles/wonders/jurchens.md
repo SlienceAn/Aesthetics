@@ -10,6 +10,7 @@ sources:
   - Age of Empires Series Wiki「Wonder」
   - 北京旅遊網「銀山塔林」
   - 新京報「銀山塔林」
+  - 中文維基百科「銀山塔林」
 ---
 
 ## 基本資料

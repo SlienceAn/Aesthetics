@@ -8,7 +8,9 @@ built: 520 年
 caption: 遊戲中的奇觀圖。兩層多邊形石造建築，頂上蓋著帶石耳的圓頂。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Mausoleum of Theodoric」
+  - 維基百科「Mausoleum of Theodoric」「Theodoric the Great」
+  - Structurae「Mausoleum of Theodoric」
+  - Finestre sull'Arte「The Mausoleum of Theodoric, Ravenna's Stone Giant」
 ---
 
 ## 基本資料
@@ -35,7 +37,7 @@ sources:
 
 ### 一塊石頭的屋頂
 
-陵墓分成兩層，都是十邊形，用伊斯特里亞的石材砌成。屋頂是一整塊石頭，直徑約 10～11 公尺，多數資料寫重約 230 噸，也有寫 300 噸的，邊緣有十二個石耳。當時怎麼搬上去，至今仍有不同推測。
+陵墓分成兩層，都是十邊形，用伊斯特里亞的石材砌成。屋頂是一整塊石頭，直徑約 10～11 公尺，多數資料寫重約 230 噸，也有寫 300 或 400 噸的，邊緣有十二個石耳。當時怎麼搬上去，至今仍有不同推測。
 
 ### 不像羅馬也不像拜占庭
 

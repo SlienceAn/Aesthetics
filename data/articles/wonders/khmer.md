@@ -8,7 +8,7 @@ built: 12 世紀前半
 caption: 遊戲中的奇觀圖。五座蓮花苞形的塔立在高台上，階梯非常陡。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Angkor Wat」
+  - 維基百科「Angkor Wat」「Angkor」
 ---
 
 ## 基本資料

@@ -8,7 +8,7 @@ built: 1320 年動工，1364 年祝聖，歷代增建
 caption: 遊戲中的奇觀圖。高低不一的塔樓和金頂禮拜堂擠在一起。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Wawel Cathedral」
+  - 維基百科「Wawel Cathedral」「Kraków」
 ---
 
 ## 基本資料

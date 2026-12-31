@@ -8,7 +8,7 @@ built: 1118 年祝聖，正面 1307～1312 年完成
 caption: 遊戲中的奇觀圖。黑白相間的正面、玫瑰窗和一高一低的雙塔。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Genoa Cathedral」
+  - 維基百科「Genoa Cathedral」「Operation Grog」
 ---
 
 ## 基本資料

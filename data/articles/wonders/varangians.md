@@ -8,7 +8,7 @@ built: 主要為 8～10 世紀
 caption: 遊戲中的奇觀圖。土丘剖開，露出裡面的船和桅杆，頂上排著石頭。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Ship burial」「Gokstad ship」
+  - 維基百科「Ship burial」「Gokstad ship」「Ibn Fadlan」
   - 奧斯陸大學文化史博物館「The Gjellestad Ship」
   - Smithsonian「Viking Ship Burial Excavation」
 ---

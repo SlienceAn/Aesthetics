@@ -7,7 +7,7 @@ location: 雅典，希臘
 built: 西元前 447～432 年
 caption: 遊戲中的奇觀圖。神廟保有彩繪和完整屋頂，旁邊站著持矛的雅典娜巨像。
 sources:
-  - 維基百科「Parthenon」
+  - 維基百科「Parthenon」「Acropolis of Athens」「Athena Promachos」
 ---
 
 ## 基本資料

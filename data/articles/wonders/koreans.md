@@ -8,7 +8,9 @@ built: 553 年動工，九層塔 7 世紀中葉
 caption: 遊戲中的奇觀圖。多層木塔立在迴廊圍起的院子裡。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Hwangnyongsa」
+  - 維基百科「Hwangnyongsa」「Gyeongju Historic Areas」
+  - World History Encyclopedia「Queen Seondeok」
+  - Atlas Obscura「Hwangnyonsa Temple Site」
 ---
 
 ## 基本資料

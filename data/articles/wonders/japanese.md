@@ -8,8 +8,9 @@ built: 752 年大佛開光，現存大佛殿 1709 年
 caption: 遊戲中的奇觀圖。兩層大屋頂的大佛殿，前方立著燈籠。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Tōdai-ji」
+  - 維基百科「Tōdai-ji」「Historic Monuments of Ancient Nara」
   - 文化遺產線上「東大寺金堂（大佛殿）」
+  - ニッポン旅マガジン「東大寺・大仏殿」
 ---
 
 ## 基本資料

@@ -10,6 +10,7 @@ sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Kizhi Pogost」
   - The Art Newspaper「Kizhi Pogost church is finally restored」
+  - 俄羅斯總統圖書館「Restoration of the Church of the Transfiguration on Kizhi island completed」
 ---
 
 ## 基本資料

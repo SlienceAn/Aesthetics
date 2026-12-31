@@ -8,7 +8,7 @@ built: 1420 年代
 caption: 遊戲中的奇觀圖。三層圓形建築開著拱門，屋頂放著觀測儀器。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Ulugh Beg Observatory」
+  - 維基百科「Ulugh Beg Observatory」「Samarkand」「Zij-i Sultani」「Ali Qushji」
   - 史丹佛大學「Ulugh Beg's Zij-i Sultani」
   - Archnet「Ulugh Beg Observatory」
 ---

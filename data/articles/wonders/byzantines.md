@@ -8,7 +8,7 @@ built: 532～537 年
 caption: 遊戲中的奇觀圖。四周沒有宣禮塔，呈現的是鄂圖曼征服之前的模樣。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Hagia Sophia」
+  - 維基百科「Hagia Sophia」「Istanbul」
 ---
 
 ## 基本資料

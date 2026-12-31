@@ -10,6 +10,7 @@ sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Wuhou Shrine, Chengdu」
   - 澎湃新聞「成都武侯祠」
+  - 成都武侯祠博物館「導覽」
 ---
 
 ## 基本資料

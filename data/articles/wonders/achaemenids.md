@@ -7,7 +7,9 @@ location: 波斯波利斯，伊朗
 built: 西元前 6 世紀末～5 世紀前半
 caption: 遊戲中的奇觀圖。高台、柱廳與雙向階梯都是完整的，還插著獅鷲旗。
 sources:
-  - 維基百科「Apadana」
+  - 維基百科「Apadana」「Persepolis」
+  - The History of Art「Persepolis」
+  - "Smarthistory「Persepolis: The Audience Hall of Darius and Xerxes」"
 ---
 
 ## 基本資料

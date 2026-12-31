@@ -8,7 +8,7 @@ built: 72～80 年
 caption: 遊戲中的奇觀圖。四層外牆完整，看台上還張著遮陽篷。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Colosseum」
+  - 維基百科「Colosseum」「Rome」
 ---
 
 ## 基本資料

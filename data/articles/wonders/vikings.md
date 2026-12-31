@@ -8,7 +8,8 @@ built: 約 1180～1250 年
 caption: 遊戲中的奇觀圖。層層木瓦屋頂，山牆頂端伸出龍頭。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Borgund Stave Church」
+  - 維基百科「Borgund Stave Church」「Stave church」
+  - Visit Norway「Stave churches」
 ---
 
 ## 基本資料

@@ -8,7 +8,7 @@ built: 1516～1519 年
 caption: 遊戲中的奇觀圖。白色石塔前方有突出的砲台和小圓頂角樓。
 sources:
   - Age of Empires Series Wiki「Wonder」
-  - 維基百科「Belém Tower」
+  - 維基百科「Belém Tower」「Dürer's Rhinoceros」
 ---
 
 ## 基本資料

@@ -10,6 +10,7 @@ sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Ruka」「Cuel」
   - 智利卡涅特馬普切博物館「Mapuche home」
+  - "Dillehay「Interacción Humana y Ambiente: el desarrollo de Kuel en Purén-Lumaco」"
 ---
 
 ## 基本資料
