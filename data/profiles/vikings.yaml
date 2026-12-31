@@ -1,2 +1,6 @@
 region: europe
 wonder: 博爾貢木板教堂
+wonderMap:
+  location: 博爾貢，挪威
+  lat: 61.0472
+  lon: 7.8122

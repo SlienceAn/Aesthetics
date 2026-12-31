@@ -1,2 +1,6 @@
 region: asia
 wonder: 寧福寺
+wonderMap:
+  location: 北寧，越南
+  lat: 21.0608
+  lon: 106.0222

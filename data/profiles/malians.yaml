@@ -1,2 +1,6 @@
 region: africa
 wonder: 傑內大清真寺
+wonderMap:
+  location: 傑內，馬利
+  lat: 13.9053
+  lon: -4.5556

@@ -1,2 +1,6 @@
 region: middle-east
 wonder: 塞利米耶清真寺
+wonderMap:
+  location: 埃迪爾內，土耳其
+  lat: 41.6781
+  lon: 26.5594

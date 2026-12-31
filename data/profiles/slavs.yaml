@@ -1,2 +1,6 @@
 region: europe
 wonder: 基日島木結構教堂
+wonderMap:
+  location: 基日島，俄羅斯
+  lat: 62.0667
+  lon: 35.225

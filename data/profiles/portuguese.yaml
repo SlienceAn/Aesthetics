@@ -1,2 +1,6 @@
 region: europe
 wonder: 貝倫塔
+wonderMap:
+  location: 里斯本，葡萄牙
+  lat: 38.6917
+  lon: -9.2161

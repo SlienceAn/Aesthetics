@@ -1,2 +1,6 @@
 region: americas
 wonder: 索加莫索太陽神廟
+wonderMap:
+  location: 索加莫索，哥倫比亞
+  lat: 5.7096
+  lon: -72.9264

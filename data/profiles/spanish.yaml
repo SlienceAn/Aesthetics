@@ -1,2 +1,6 @@
 region: europe
 wonder: 黃金塔
+wonderMap:
+  location: 塞維亞，西班牙
+  lat: 37.3824
+  lon: -5.9965

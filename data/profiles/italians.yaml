@@ -1,2 +1,6 @@
 region: europe
 wonder: 聖羅倫佐大教堂
+wonderMap:
+  location: 熱那亞，義大利
+  lat: 44.4075
+  lon: 8.9316

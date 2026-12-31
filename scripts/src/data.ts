@@ -21,6 +21,7 @@ export interface Civilization {
 export interface Profile {
   region: string;
   wonder?: string;
+  wonderMap?: { location: string; lat: number; lon: number };
   summary?: string;
   origin?: string;
   emblemNote?: string;

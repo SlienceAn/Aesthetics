@@ -1,3 +1,7 @@
 region: europe
 wonder: 聖索菲亞大教堂
+wonderMap:
+  location: 伊斯坦堡，土耳其
+  lat: 41.0083
+  lon: 28.98
 summary: 以君士坦丁堡為中心的東羅馬帝國，建築以大圓頂、馬賽克與集中式平面聞名。

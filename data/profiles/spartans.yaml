@@ -1,2 +1,6 @@
 region: europe
 wonder: 阿米克萊奧阿波羅聖地
+wonderMap:
+  location: 阿米克萊，希臘
+  lat: 37.0363
+  lon: 22.4502

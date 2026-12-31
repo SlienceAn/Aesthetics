@@ -1,2 +1,6 @@
 region: europe
 wonder: 卡瑟爾岩
+wonderMap:
+  location: 卡瑟爾，愛爾蘭
+  lat: 52.52
+  lon: -7.89

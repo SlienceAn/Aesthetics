@@ -27,7 +27,7 @@ type CivilizationFile = Pick<CivilizationDetail, "slug" | "name" | "nameEn"> &
   >;
 type ProfileFile = Pick<
   CivilizationDetail,
-  "region" | "wonder" | "summary" | "origin" | "emblemNote" | "crestNote" | "notes"
+  "region" | "wonder" | "wonderMap" | "summary" | "origin" | "emblemNote" | "crestNote" | "notes"
 >;
 type BuildingFile = Omit<Building, "civilizationSlug" | "images"> & {
   civilization: string;
@@ -136,15 +136,11 @@ export async function getCastleArticle(slug: string) {
 
 /** 其他有座標的奇觀，顯示在奇觀位置地圖上。 */
 export async function getOtherWonderPlaces(slug: string) {
-  return readdirSync(join(DATA_DIR, "articles/wonders"))
-    .map((file) => file.replace(/\.md$/, ""))
-    .filter((other) => other !== slug)
-    .flatMap((other) => {
-      const article = readArticle<WonderArticle>(`articles/wonders/${other}.md`);
-      if (!article?.map) return [];
-      const { lat, lon } = article.map;
-      return [{ name: article.name, lat, lon, href: `/civilizations/${other}/history` }];
-    });
+  return getDetails().flatMap(({ slug: other, wonder, wonderMap }) => {
+    if (other === slug || !wonder || !wonderMap) return [];
+    const { lat, lon } = wonderMap;
+    return [{ name: wonder, lat, lon, href: `/civilizations/${other}/history` }];
+  });
 }
 
 /** 依圖鑑順序排列。 */

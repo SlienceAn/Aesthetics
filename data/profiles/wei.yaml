@@ -1,2 +1,6 @@
 region: asia
 wonder: 嵩岳寺塔
+wonderMap:
+  location: 登封，中國
+  lat: 34.5017
+  lon: 113.0158

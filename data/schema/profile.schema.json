@@ -22,6 +22,66 @@
       "minLength": 1,
       "description": "奇觀名稱"
     },
+    "wonderMap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "location",
+        "lat",
+        "lon"
+      ],
+      "properties": {
+        "location": {
+          "type": "string",
+          "pattern": "^[^，]+，[^，]+$",
+          "description": "「地名，國家」，地名會標在地圖上"
+        },
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "lon": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "places": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "lat",
+              "lon"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "lat": {
+                "type": "number",
+                "minimum": -90,
+                "maximum": 90
+              },
+              "lon": {
+                "type": "number",
+                "minimum": -180,
+                "maximum": 180
+              }
+            }
+          },
+          "description": "參考地點；其他有座標的奇觀會自動出現，不用寫"
+        }
+      },
+      "description": "奇觀位置，顯示在奇觀歷史頁的地圖上"
+    },
     "summary": {
       "type": "string",
       "minLength": 1,
@@ -50,5 +110,10 @@
         "minLength": 1
       }
     }
+  },
+  "dependentRequired": {
+    "wonderMap": [
+      "wonder"
+    ]
   }
 }

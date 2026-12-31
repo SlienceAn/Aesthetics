@@ -1,2 +1,6 @@
 region: europe
 wonder: 瑪麗亞拉赫修道院
+wonderMap:
+  location: 格勒斯，德國
+  lat: 50.4022
+  lon: 7.2522

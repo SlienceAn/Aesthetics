@@ -13,6 +13,7 @@ export type CivilizationDetail = Omit<Schemas["CivilizationDetail"], "uniqueTech
       age: "castle" | "imperial";
     })[];
     wonderImage?: string;
+    wonderMap?: WonderMapData;
     origin?: string;
     emblemNote?: string;
     crestNote?: string;
@@ -25,6 +26,15 @@ export type ArticleContent = { sections: ArticleSection[]; minutes: number };
 
 export type Place = { name: string; lat: number; lon: number; href?: string };
 
+export type WonderMapData = {
+  /** 「地名，國家」 */
+  location: string;
+  lat: number;
+  lon: number;
+  note?: string;
+  places?: Place[];
+};
+
 export type WonderArticle = {
   name: string;
   nameEn: string;
@@ -33,7 +43,6 @@ export type WonderArticle = {
   location: string;
   built: string;
   caption?: string;
-  map?: { label: string; lat: number; lon: number; note?: string; places?: Place[] };
   sources: string[];
 };
 

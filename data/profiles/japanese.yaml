@@ -1,2 +1,6 @@
 region: asia
 wonder: 東大寺
+wonderMap:
+  location: 奈良，日本
+  lat: 34.6892
+  lon: 135.8397

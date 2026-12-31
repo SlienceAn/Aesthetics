@@ -1,2 +1,6 @@
 region: asia
 wonder: 成都武侯祠
+wonderMap:
+  location: 成都，中國
+  lat: 30.6483
+  lon: 104.047

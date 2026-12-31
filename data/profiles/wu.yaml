@@ -1,2 +1,6 @@
 region: asia
 wonder: 靜安寺
+wonderMap:
+  location: 上海，中國
+  lat: 31.2235
+  lon: 121.4453

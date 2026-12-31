@@ -1,2 +1,6 @@
 region: europe
 wonder: 普雷斯拉夫圓頂教堂
+wonderMap:
+  location: 普雷斯拉夫，保加利亞
+  lat: 43.1423
+  lon: 26.813

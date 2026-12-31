@@ -1,2 +1,6 @@
 region: asia
 wonder: 銀山塔林
+wonderMap:
+  location: 北京昌平，中國
+  lat: 40.318
+  lon: 116.3291

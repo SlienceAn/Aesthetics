@@ -1,2 +1,6 @@
 region: europe
 wonder: 布魯塞爾市政廳
+wonderMap:
+  location: 布魯塞爾，比利時
+  lat: 50.8464
+  lon: 4.3517

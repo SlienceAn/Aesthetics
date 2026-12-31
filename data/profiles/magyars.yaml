@@ -1,2 +1,6 @@
 region: europe
 wonder: 科文城堡
+wonderMap:
+  location: 胡內多阿拉，羅馬尼亞
+  lat: 45.7492
+  lon: 22.8883

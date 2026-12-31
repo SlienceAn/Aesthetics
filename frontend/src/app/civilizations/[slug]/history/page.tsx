@@ -30,7 +30,7 @@ export default async function HistoryPage({ params }: Props) {
   const c = await getCivilization(slug);
   if (!c) notFound();
   const article = (await getWonderArticle(slug)) ?? undefined;
-  const map = article?.map;
+  const map = c.wonderMap;
   const sections = article?.sections ?? PLACEHOLDER_SECTIONS;
 
   return (
@@ -66,11 +66,12 @@ export default async function HistoryPage({ params }: Props) {
         <TableOfContents
           sections={sections.map(({ id, label, title }) => ({ id, label, title }))}
         />
-        {article && map ? (
+        {c.wonder && map ? (
           <WonderMap
-            title={article.name}
-            location={article.location}
-            wonder={{ name: map.label, lat: map.lat, lon: map.lon }}
+            title={c.wonder}
+            location={map.location}
+            lat={map.lat}
+            lon={map.lon}
             note={map.note}
             places={[...(await getOtherWonderPlaces(slug)), ...(map.places ?? [])]}
           />

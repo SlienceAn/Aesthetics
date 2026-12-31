@@ -1,2 +1,6 @@
 region: asia
 wonder: 皇龍寺
+wonderMap:
+  location: 慶州，韓國
+  lat: 35.7889
+  lon: 129.2267

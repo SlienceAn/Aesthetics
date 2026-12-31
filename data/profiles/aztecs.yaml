@@ -1,2 +1,6 @@
 region: americas
 wonder: 特諾奇蒂特蘭大金字塔
+wonderMap:
+  location: 墨西哥城，墨西哥
+  lat: 19.4333
+  lon: -99.1328

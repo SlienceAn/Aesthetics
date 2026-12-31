@@ -7,9 +7,10 @@ import styles from "./WonderMap.module.css";
 
 type Props = {
   title: string;
+  /** 「地名，國家」，地名會標在地圖上 */
   location: string;
-  /** 地圖上的地名與座標 */
-  wonder: Place;
+  lat: number;
+  lon: number;
   note?: string;
   places: Place[];
 };
@@ -18,12 +19,15 @@ const INITIAL_ZOOM = 4.28; // 每 1 度經緯度的像素
 const ZOOM_STEP = 1.6;
 const MIN_ZOOM = INITIAL_ZOOM / ZOOM_STEP ** 2;
 const MAX_ZOOM = INITIAL_ZOOM * ZOOM_STEP ** 4;
-const MIN_DISTANCE = 24; // 太靠近奇觀的地點會重疊，放大後才顯示
+// 地名的大約大小（像素），用來判斷是否重疊
+const LABEL_HEIGHT = 46;
+const CHARACTER_WIDTH = 12;
 
 /** 等距長方投影的世界地圖（public/images/world.svg），經緯度可直接換算成位置。 */
-export function WonderMap({ title, location, wonder, note, places }: Props) {
+export function WonderMap({ title, location, lat, lon, note, places }: Props) {
+  const wonder = { name: location.split("，")[0], lat, lon };
   const [zoom, setZoom] = useState(INITIAL_ZOOM);
-  const [center, setCenter] = useState({ lat: wonder.lat, lon: wonder.lon });
+  const [center, setCenter] = useState({ lat, lon });
   const drag = useRef<{ x: number; y: number } | null>(null);
 
   const position = ({ lat, lon }: { lat: number; lon: number }) => ({
@@ -31,9 +35,7 @@ export function WonderMap({ title, location, wonder, note, places }: Props) {
     top: (90 - lat) * zoom,
   });
   const origin = position(center);
-  const visiblePlaces = places.filter(
-    (p) => Math.hypot(p.lat - wonder.lat, p.lon - wonder.lon) * zoom >= MIN_DISTANCE,
-  );
+  const visiblePlaces = withoutOverlap(wonder, places, zoom);
 
   function onPointerMove(e: React.PointerEvent) {
     if (!drag.current) return;
@@ -89,7 +91,7 @@ export function WonderMap({ title, location, wonder, note, places }: Props) {
           className={styles.reset}
           onClick={() => {
             setZoom(INITIAL_ZOOM);
-            setCenter({ lat: wonder.lat, lon: wonder.lon });
+            setCenter({ lat, lon });
           }}
         >
           ⌂ 回到奇觀
@@ -119,6 +121,22 @@ export function WonderMap({ title, location, wonder, note, places }: Props) {
       </p>
     </section>
   );
+}
+
+/** 由近到遠挑選不會互相重疊的地點，其餘放大後才顯示。 */
+function withoutOverlap(wonder: Place, places: Place[], zoom: number) {
+  const distance = (p: Place) => Math.hypot(p.lat - wonder.lat, p.lon - wonder.lon);
+  const shown = [wonder];
+  for (const p of places.toSorted((a, b) => distance(a) - distance(b))) {
+    const overlaps = shown.some(
+      (s) =>
+        Math.abs(p.lat - s.lat) * zoom < LABEL_HEIGHT &&
+        Math.abs(p.lon - s.lon) * zoom <
+          ((p.name.length + s.name.length) * CHARACTER_WIDTH) / 2 + 6,
+    );
+    if (!overlaps) shown.push(p);
+  }
+  return shown.slice(1);
 }
 
 /** 還沒有座標時的內容 */

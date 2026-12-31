@@ -1,2 +1,6 @@
 region: asia
 wonder: 兀魯伯天文台
+wonderMap:
+  location: 撒馬爾罕，烏茲別克
+  lat: 39.675
+  lon: 67.005

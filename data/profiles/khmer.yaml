@@ -1,2 +1,6 @@
 region: asia
 wonder: 吳哥窟
+wonderMap:
+  location: 暹粒，柬埔寨
+  lat: 13.4125
+  lon: 103.8667

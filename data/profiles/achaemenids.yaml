@@ -1,2 +1,6 @@
 region: middle-east
 wonder: 阿帕達納宮
+wonderMap:
+  location: 波斯波利斯，伊朗
+  lat: 29.935
+  lon: 52.89

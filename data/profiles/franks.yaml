@@ -1,2 +1,6 @@
 region: europe
 wonder: 沙特爾主教座堂
+wonderMap:
+  location: 沙特爾，法國
+  lat: 48.4478
+  lon: 1.4878

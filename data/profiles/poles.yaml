@@ -1,2 +1,6 @@
 region: europe
 wonder: 瓦維爾主教座堂
+wonderMap:
+  location: 克拉科夫，波蘭
+  lat: 50.0546
+  lon: 19.9354

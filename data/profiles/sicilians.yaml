@@ -1,2 +1,6 @@
 region: europe
 wonder: 蒙雷阿萊主教座堂
+wonderMap:
+  location: 蒙雷阿萊，義大利
+  lat: 38.0819
+  lon: 13.2921

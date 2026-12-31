@@ -1,2 +1,6 @@
 region: europe
 wonder: 火藥塔
+wonderMap:
+  location: 布拉格，捷克
+  lat: 50.0872
+  lon: 14.4278

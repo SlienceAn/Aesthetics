@@ -1,2 +1,6 @@
 region: asia
 wonder: 君士坦丁凱旋門
+wonderMap:
+  location: 羅馬，義大利
+  lat: 41.8897
+  lon: 12.4908

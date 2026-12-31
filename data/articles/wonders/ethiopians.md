@@ -6,14 +6,6 @@ status: 保存完好 · 持續使用中
 location: 拉利貝拉，衣索比亞
 built: 約 1185–1225 年
 caption: 遊戲中的奇觀渲染圖（現存樣貌影像待補）。教堂至今仍在使用，1978 年列入 UNESCO 世界文化遺產。
-map:
-  label: 拉利貝拉
-  lat: 12.03
-  lon: 39.04
-  note: 衣索比亞北部高原，海拔約 2,500 公尺。
-  places:
-    - { name: 開羅, lat: 30.04, lon: 31.24 }
-    - { name: 阿克蘇姆, lat: 14.13, lon: 38.72 }
 sources:
   - UNESCO World Heritage Centre《Rock-Hewn Churches, Lalibela》
   - 大都會藝術博物館

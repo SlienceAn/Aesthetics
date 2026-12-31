@@ -1,2 +1,6 @@
 region: europe
 wonder: 奇切斯特大教堂
+wonderMap:
+  location: 奇切斯特，英國
+  lat: 50.8363
+  lon: -0.7808

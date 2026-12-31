@@ -1,2 +1,6 @@
 region: europe
 wonder: 帕德嫩神廟
+wonderMap:
+  location: 雅典，希臘
+  lat: 37.9715
+  lon: 23.7266

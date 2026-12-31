@@ -1,2 +1,6 @@
 region: americas
 wonder: 大美洲豹神廟
+wonderMap:
+  location: 蒂卡爾，瓜地馬拉
+  lat: 17.2219
+  lon: -89.6236

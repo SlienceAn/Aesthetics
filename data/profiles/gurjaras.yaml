@@ -1,2 +1,6 @@
 region: asia
 wonder: 索姆納特神廟
+wonderMap:
+  location: 索姆納特，印度
+  lat: 20.888
+  lon: 70.4014

@@ -1,2 +1,6 @@
 region: asia
 wonder: 胡馬雍陵
+wonderMap:
+  location: 德里，印度
+  lat: 28.5933
+  lon: 77.2507

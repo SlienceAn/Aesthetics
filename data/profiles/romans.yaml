@@ -1,2 +1,6 @@
 region: europe
 wonder: 羅馬競技場
+wonderMap:
+  location: 羅馬，義大利
+  lat: 41.8903
+  lon: 12.4922

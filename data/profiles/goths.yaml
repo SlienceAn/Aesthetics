@@ -1,2 +1,6 @@
 region: europe
 wonder: 狄奧多里克陵墓
+wonderMap:
+  location: 拉溫納，義大利
+  lat: 44.425
+  lon: 12.2092

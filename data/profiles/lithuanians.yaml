@@ -1,2 +1,6 @@
 region: europe
 wonder: 特拉凱城堡
+wonderMap:
+  location: 特拉凱，立陶宛
+  lat: 54.6525
+  lon: 24.9331

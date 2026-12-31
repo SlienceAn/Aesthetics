@@ -1,2 +1,6 @@
 region: middle-east
 wonder: 塔克基思拉宮
+wonderMap:
+  location: 泰西封，伊拉克
+  lat: 33.0936
+  lon: 44.5808

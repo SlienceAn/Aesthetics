@@ -1,2 +1,6 @@
 region: middle-east
 wonder: 薩邁拉大清真寺
+wonderMap:
+  location: 薩邁拉，伊拉克
+  lat: 34.2058
+  lon: 43.8797
