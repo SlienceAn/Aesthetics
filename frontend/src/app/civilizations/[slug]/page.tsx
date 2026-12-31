@@ -72,7 +72,7 @@ export default async function CivilizationPage({ params }: Props) {
         <Heading number="01" title="文明加成" />
         <ul className={styles.bonuses}>
           {c.bonuses.map((bonus) => (
-            <li key={bonus}>{highlight(bonus)}</li>
+            <li key={bonus}>{bonus}</li>
           ))}
         </ul>
       </section>
@@ -141,11 +141,4 @@ function Heading({ number, title }: { number: string; title: string }) {
       <span>{number}</span> {title}
     </h2>
   );
-}
-
-/** 放大加成裡的數值，例如 +18%、-25%、免費。 */
-function highlight(text: string) {
-  return text
-    .split(/([+\-−]\d+(?:\.\d+)?%?|\d+(?:\.\d+)?%|免費)/)
-    .map((part, index) => (index % 2 === 1 ? <strong key={index}>{part}</strong> : part));
 }
