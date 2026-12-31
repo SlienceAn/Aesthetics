@@ -90,7 +90,8 @@
   font-size: 0.75rem;
 }
 
-.point {
+/* 選擇器要比 LadderCharts 的 .hasTip 具體，不能依賴 CSS 載入順序 */
+.scatterPlot > .point {
   position: absolute;
   display: grid;
   place-items: center;
@@ -218,7 +219,7 @@
     height: 23rem;
   }
 
-  .point {
+  .scatterPlot > .point {
     width: 26px;
     height: 26px;
     margin: -13px;

@@ -177,7 +177,9 @@ function Scatter({ rows, extent }: { rows: Row[]; extent: number }) {
   const picks = rows.map((r) => r.pickRate);
   const min = Math.log(Math.min(...picks) * 0.85);
   const max = Math.log(Math.max(...picks) * 1.15);
-  const x = (pickRate: number) => ((Math.log(pickRate) - min) / (max - min)) * 100;
+  // Math.log 在伺服器和瀏覽器的末位小數可能不同，取兩位小數避免 hydration 警告
+  const x = (pickRate: number) =>
+    Number((((Math.log(pickRate) - min) / (max - min)) * 100).toFixed(2));
   const ticks = [0.0025, 0.005, 0.01, 0.02, 0.04, 0.08].filter((t) => x(t) > 0 && x(t) < 100);
   return (
     <div className={styles.scatter}>
