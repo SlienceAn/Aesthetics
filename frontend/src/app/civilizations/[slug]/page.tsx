@@ -83,9 +83,14 @@ export default async function CivilizationPage({ params }: Props) {
           <div className={styles.units}>
             {c.uniqueUnits.map((unit) => (
               <article key={unit.nameEn} className={`${styles.panel} ${styles.unit}`}>
-                <span className={styles.icon}>
-                  <Image src={unit.icon} alt="" width={82} height={82} unoptimized />
-                </span>
+                <Image
+                  src={unit.icon}
+                  alt=""
+                  width={56}
+                  height={56}
+                  unoptimized
+                  className={styles.icon}
+                />
                 <div>
                   <span className={styles.tag}>獨特單位</span>
                   <h3>
