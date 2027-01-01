@@ -1,29 +1,19 @@
 .footer {
   background: var(--color-tag);
   border-top: 1px solid var(--color-border);
-  color: var(--color-muted);
-  font-size: 0.75rem;
-}
-
-.inner {
-  max-width: var(--content-width);
-  margin: 0 auto;
-  padding: 1.625rem var(--space-3);
-}
-
-.inner p {
-  margin: 0.25rem 0 0;
-}
-
-.inner .main {
-  margin: 0 0 0.625rem;
   color: var(--color-heading);
   font-size: 0.8125rem;
   font-weight: 700;
 }
 
+.footer p {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 1.625rem var(--space-3);
+}
+
 @media (max-width: 47.99rem) {
-  .inner {
+  .footer p {
     padding-inline: var(--space-2);
   }
 }
