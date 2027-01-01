@@ -75,6 +75,8 @@ pnpm sync-ladder
 | 城堡考究 | `data/articles/castles/<文明>.md` |
 | 修道院圖鑑 | `data/monasteries/<風格>.md` |
 | 奇觀圖、城堡圖、紋章 | `frontend/public/images/{wonders,castles,crests}/<文明>.webp` |
+| 網站圖示 | `frontend/src/app/icon.svg`（另有 `favicon.ico`、`apple-icon.png`） |
+| 分享預覽圖 | build 時自動產生，版面在 `frontend/src/app/**/opengraph-image.tsx` |
 | 修道院圖 | `frontend/public/images/monasteries/<風格>.webp` |
 
 放進檔案就會顯示，不用改程式；沒有的會顯示「整理中」或留空。文章寫法見 `data/articles/README.md`。

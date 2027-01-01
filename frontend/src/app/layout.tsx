@@ -10,6 +10,8 @@ import "@/styles/globals.css";
 export const metadata: Metadata = {
   title: { default: "世界奇觀 Wonders", template: "%s｜世界奇觀 Wonders" },
   description: "世紀帝國 II 文明圖鑑：查加成，也讀建築史。",
+  openGraph: { siteName: "世界奇觀 Wonders", locale: "zh_TW", type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
