@@ -55,8 +55,8 @@
     },
     "buildings": {
       "type": "array",
-      "minItems": 2,
-      "description": "城堡混合多座真實建築時填寫，頁面會條列並逐座介紹",
+      "minItems": 1,
+      "description": "城堡用到的真實建築，頁面會條列並逐座介紹；沒有確定原型時省略",
       "items": {
         "type": "object",
         "additionalProperties": false,

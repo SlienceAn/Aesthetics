@@ -70,7 +70,7 @@ export default async function CastlePage({ params }: Props) {
           title={article.name}
           subtitle={[article.nameEn, article.subtitle].filter(Boolean).join(" · ")}
           facts={[
-            // 混合多座建築時，地點寫在各座的介紹裡
+            // 有列出建築時，地點寫在各座的介紹裡
             { label: "地點", value: buildings ? undefined : article.location },
             { label: "始建", value: article.built },
             { label: "建造者", value: article.builder },
@@ -85,7 +85,7 @@ export default async function CastlePage({ params }: Props) {
               {article.note && <p className={styles.note}>{article.note}</p>}
               {buildings && (
                 <>
-                  <BuildingChips buildings={buildings} />
+                  {buildings.length > 1 && <BuildingChips buildings={buildings} />}
                   <BuildingSections buildings={buildings} />
                 </>
               )}
@@ -99,7 +99,7 @@ export default async function CastlePage({ params }: Props) {
           <ArticlePlaceholder>城堡考究整理中</ArticlePlaceholder>
         </Article>
       )}
-      {buildings && <ChapterDock sections={chapters} />}
+      {chapters.length > 1 && buildings && <ChapterDock sections={chapters} />}
     </div>
   );
 }

@@ -56,7 +56,7 @@ export type WonderArticle = {
   sources: string[];
 };
 
-/** 城堡混合的其中一座真實建築 */
+/** 城堡用到的其中一座真實建築 */
 export type CastleBuilding = {
   slug: string;
   name: string;
