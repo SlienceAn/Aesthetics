@@ -10,6 +10,12 @@ civilizations:
 location: 撒馬爾罕，烏茲別克
 subtitle: 帖木兒的大清真寺，高聳門面後藏著藍色圓頂
 wikipedia: 比比哈奴清真寺
+photo:
+  caption: 比比哈努姆清真寺的高大門面。
+  author: Шухрат Саъдиев
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%91%D0%B8%D0%B1%D0%B8_%D0%A5%D0%B0%D0%BD%D1%83%D0%BC._%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Bibi-Khanym Mosque」「Kalyan Minaret」

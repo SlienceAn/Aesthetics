@@ -14,6 +14,12 @@ civilizations:
   - teutons
 location: 諾曼第，法國
 subtitle: 厚牆、半圓拱與圓錐塔頂的石造教堂
+photo:
+  caption: 萊賽修道院的教堂。
+  author: JackyM59
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Abbaye_Sainte-Trinit%C3%A9_de_Lessay.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Lessay Abbey」「Gelati Monastery」「Cistercian architecture」

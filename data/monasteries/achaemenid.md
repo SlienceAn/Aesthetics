@@ -7,6 +7,12 @@ prototype: 祆教拜火神廟
 civilizations:
   - achaemenids
 subtitle: 柱廊環繞的方形神廟，屋頂中央敞開
+photo:
+  caption: 瑣羅亞斯德天房，位於伊朗的 Naqsh-e Rostam。它曾被當成拜火神廟，用途至今沒有定論。
+  author: Diego Delso
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Naghsh-e_rostam,_Ir%C3%A1n,_2016-09-24,_DD_14.jpg
 sources:
   - "Age of Empires Series Wiki「Chronicles: Battle for Greece」"
   - 維基百科「Fire temple」「Naqsh-e Rostam」「Ka'ba-ye Zartosht」

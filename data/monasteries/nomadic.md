@@ -12,6 +12,12 @@ civilizations:
 location: 蒙古草原
 subtitle: 石頭一圈圈疊起的祭壇，頂端插著木桿
 wikipedia: 敖包
+photo:
+  caption: 蒙古戈壁的敖包。
+  author: Marcin Konsek
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Gobi,_krajobraz_pustyni_(14).jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Ovoo」

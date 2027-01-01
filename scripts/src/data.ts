@@ -46,6 +46,7 @@ export interface UniqueUnit extends GameItem {
 interface Monastery {
   order: number;
   civilizations: string[];
+  photo?: object;
 }
 
 /** data/ladder.json；[場數, 勝場]，cuts 把分數切成 cuts.length + 1 段。 */
@@ -83,6 +84,13 @@ const ajv = new Ajv2020({ allErrors: true });
 
 function compile<T>(schema: string) {
   return ajv.compile<T>(JSON.parse(readFileSync(join(DATA_DIR, "schema", schema), "utf8")));
+}
+
+/** 照片的說明欄位與圖片檔要一起有。 */
+function checkPhoto(path: string, photo: object | undefined, image: string, errors: string[]) {
+  const hasFile = existsSync(join(PUBLIC_DIR, image));
+  if (photo && !hasFile) errors.push(`${path}: 有 photo 但缺少 public/${image}`);
+  if (!photo && hasFile) errors.push(`${path}: 有 public/${image} 但缺少 photo 欄位`);
 }
 
 /** 讀取並驗證一個 YAML，或 Markdown 開頭的 YAML；有問題時記錄錯誤並回傳 undefined。 */
@@ -182,10 +190,7 @@ export function loadData() {
       const slug = basename(file, ".md");
       if (!civSlugs.has(slug)) errors.push(`${path}: 找不到對應的文明`);
       if (!article || dir !== "wonders") continue;
-      const photo = `images/wonder-photos/${slug}.webp`;
-      const hasFile = existsSync(join(PUBLIC_DIR, photo));
-      if (article.photo && !hasFile) errors.push(`${path}: 有 photo 但缺少 public/${photo}`);
-      if (!article.photo && hasFile) errors.push(`${path}: 有 public/${photo} 但缺少 photo 欄位`);
+      checkPhoto(path, article.photo, `images/wonder-photos/${slug}.webp`, errors);
     }
   }
 
@@ -195,6 +200,7 @@ export function loadData() {
     const path = `monasteries/${file}`;
     const monastery = readYaml(path, validateMonastery, errors, ".md");
     if (!monastery) continue;
+    checkPhoto(path, monastery.photo, `images/monastery-photos/${basename(file, ".md")}.webp`, errors);
     for (const slug of monastery.civilizations) {
       if (!civSlugs.has(slug)) errors.push(`${path}: 找不到文明「${slug}」`);
       if (monasteries.some((m) => m.civilizations.includes(slug))) {

@@ -8,6 +8,7 @@ world.svg
 Made with Natural Earth (public domain, https://www.naturalearthdata.com),
 converted to an equirectangular SVG from the world-atlas 110m dataset.
 
-wonder-photos/
+wonder-photos/, monastery-photos/
 Photographs from Wikimedia Commons, resized and converted to WebP. Author, license
-and source of each are listed in the "photo" field of data/articles/wonders/<slug>.md.
+and source of each are listed in the "photo" field of data/articles/wonders/<slug>.md
+or data/monasteries/<slug>.md.

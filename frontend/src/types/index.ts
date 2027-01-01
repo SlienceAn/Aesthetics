@@ -35,8 +35,8 @@ export type WonderMapData = {
   places?: Place[];
 };
 
-/** 現實建築照片的說明與授權，圖片在 public/images/wonder-photos/<文明 slug>.webp */
-export type WonderPhoto = {
+/** 現實建築照片的說明與授權，圖片在 public/images/ 的 wonder-photos 與 monastery-photos */
+export type Photo = {
   caption: string;
   author: string;
   license: string;
@@ -52,7 +52,7 @@ export type WonderArticle = {
   location: string;
   built: string;
   caption?: string;
-  photo?: WonderPhoto;
+  photo?: Photo;
   sources: string[];
 };
 
@@ -97,6 +97,7 @@ export type Monastery = ArticleContent & {
   subtitle?: string;
   wikipedia?: string;
   image?: string;
+  photo?: Photo & { image: string };
   civilizations: Pick<CivilizationSummary, "slug" | "name" | "nameEn" | "emblem">[];
   sources?: string[];
 };

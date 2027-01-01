@@ -16,6 +16,12 @@ civilizations:
 location: 日本（無特定地點）
 subtitle: 茅草屋頂的神社，門前有鳥居，旁邊掛著佛寺的鐘
 wikipedia: 鳥居
+photo:
+  caption: 伊勢神宮內宮的茅草屋頂，看得到交叉的千木和橫放的鰹木。
+  author: N yotarou
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Naiku_04.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Torii」「Bonshō」「Shinmei-zukuri」「Ise Shrine」

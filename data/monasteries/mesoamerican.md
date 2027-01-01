@@ -11,6 +11,12 @@ civilizations:
 location: 恰帕斯州，墨西哥
 subtitle: 矮金字塔上的神廟，屋頂立著高聳的石飾
 wikipedia: 帕倫克考古區
+photo:
+  caption: 帕倫克太陽神廟，屋頂立著石造屋脊飾。
+  author: Éclusette
+  license: CC BY 3.0
+  licenseUrl: https://creativecommons.org/licenses/by/3.0
+  source: https://commons.wikimedia.org/wiki/File:Palenque_-_Las_Cruces_-_Templo_del_Sol.JPG
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Temple of the Sun (Palenque)」「Palenque」

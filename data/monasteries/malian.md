@@ -10,6 +10,12 @@ civilizations:
 location: 拉拉班加，迦納
 subtitle: 白色泥造小清真寺，牆上伸出一排排木樁
 wikipedia: 拉拉班加清真寺
+photo:
+  caption: 拉拉班加清真寺，白牆上伸出一排排木樁。
+  author: Sathyan Velumani
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Larabanga_Mosque_Ghana.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Larabanga Mosque」

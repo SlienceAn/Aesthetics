@@ -5,7 +5,7 @@
 
 沒有檔案的文明會顯示「整理中」。奇觀位置的座標寫在 `data/profiles/<文明 slug>.yaml` 的 `wonderMap`，不用等文章。修道院圖鑑的文章在 `data/monasteries/`。
 
-`wonders/` 的 `photo` 是現實建築的照片，填了頁面才會出現「遊戲／現實」切換。圖片放在 `frontend/public/images/wonder-photos/<文明 slug>.webp`，說明、攝影者、授權與來源寫在 `photo` 裡，兩者要一起有。
+`wonders/` 的 `photo` 是現實建築的照片，填了頁面才會出現「遊戲／現實」切換。圖片放在 `frontend/public/images/wonder-photos/<文明 slug>.webp`，說明、攝影者、授權與來源寫在 `photo` 裡，兩者要一起有。修道院的 `photo` 寫法相同，圖片放在 `frontend/public/images/monastery-photos/<風格 slug>.webp`。
 
 開頭 `---` 之間是欄位（格式見 `data/schema/`），後面是 Markdown 內文：
 

@@ -12,6 +12,12 @@ civilizations:
 location: 吳哥，柬埔寨
 subtitle: 高塔四面刻著微笑的巨大臉孔
 wikipedia: 巴戎寺
+photo:
+  caption: 吳哥的巴戎寺。
+  author: Diego Delso
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Bayon,_Angkor_Thom,_Camboya,_2013-08-17,_DD_37.JPG
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Bayon」「Angkor Thom」

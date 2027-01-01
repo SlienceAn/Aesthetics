@@ -12,6 +12,12 @@ civilizations:
   - saracens
 location: 開羅，埃及
 subtitle: 馬木路克石雕圓頂，配上伊拉克式的高大拱門
+photo:
+  caption: 蓋特貝清真寺，左邊是石雕圓頂，右邊是宣禮塔。
+  author: R Prazeres
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Qaytbay_mosque_DSCF3455.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Funerary complex of Sultan Qaytbay」「Mustansiriyya Madrasa」

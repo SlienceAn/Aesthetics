@@ -13,6 +13,12 @@ civilizations:
 location: 庫斯科大區，秘魯
 subtitle: 蓋在巨岩上的弧形石牆，屋頂鋪著茅草
 wikipedia: 马丘比丘
+photo:
+  caption: 從東邊看太陽神廟，弧形石牆蓋在巨岩上。
+  author: Dominic Sherony
+  license: CC BY-SA 2.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+  source: https://commons.wikimedia.org/wiki/File:Machu_Picchu_-_Temple_of_the_Sun_viewed_from_east_(5055235925).jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Machu Picchu」

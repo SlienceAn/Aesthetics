@@ -12,6 +12,12 @@ civilizations:
 location: 迪斯托莫，希臘
 subtitle: 大圓頂與紅磚石牆的拜占庭修道院
 wikipedia: 俄西俄斯羅卡斯修道院
+photo:
+  caption: 奧西奧斯·魯卡斯修道院的紅磚石牆與圓頂。
+  author: C messier
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:%CE%9C%CE%BF%CE%BD%CE%AE_%CE%9F%CF%83%CE%AF%CE%BF%CF%85_%CE%9B%CE%BF%CF%85%CE%BA%CE%AC_1290.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Hosios Loukas」

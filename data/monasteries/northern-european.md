@@ -11,6 +11,12 @@ civilizations:
   - danes
   - varangians
   - vikings
+photo:
+  caption: 舊烏普薩拉的國王土丘。神廟沒有留下來，只存在於文獻裡。
+  author: OlofE
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
+  source: https://commons.wikimedia.org/wiki/File:Gamla_uppsala.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」「Architecture set」
   - 維基百科「Temple at Uppsala」「Gamla Uppsala」

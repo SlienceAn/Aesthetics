@@ -10,6 +10,12 @@ civilizations:
 location: 拉利貝拉，衣索比亞
 subtitle: 從一整塊岩石往下鑿出的十字形教堂
 wikipedia: 拉利贝拉岩石教堂
+photo:
+  caption: 聖喬治教堂，從岩石往下鑿出來。
+  author: Sailko
+  license: CC BY 3.0
+  licenseUrl: https://creativecommons.org/licenses/by/3.0
+  source: https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Church of Saint George, Lalibela」「Rock-Hewn Churches, Lalibela」

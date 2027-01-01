@@ -12,6 +12,12 @@ civilizations:
   - gurjaras
   - dravidians
 wikipedia: 科納克太陽神廟
+photo:
+  caption: 科納克太陽神廟，現存的是前殿。
+  author: Subham9423
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Konarka_Temple.jpg
 sources:
   - AoE II Wiki「Monastery」
   - 維基百科「科納克太陽神廟」（CC BY-SA）

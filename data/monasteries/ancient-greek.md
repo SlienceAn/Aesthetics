@@ -11,6 +11,12 @@ civilizations:
 location: 希臘（無特定地點）
 subtitle: 柱子環繞、三角屋頂的古典神廟
 wikipedia: 古希臘神廟
+photo:
+  caption: 雅典衛城的雅典娜勝利神廟，柱子是愛奧尼式。遊戲沒有指定參考哪一座神廟。
+  author: Jebulon
+  license: CC0
+  licenseUrl: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  source: https://commons.wikimedia.org/wiki/File:Temple_of_Athena_Nik%C3%A8_from_Propylaea,_Acropolis,_Athens,_Greece.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - "Age of Empires Series Wiki「Chronicles: Battle for Greece」"

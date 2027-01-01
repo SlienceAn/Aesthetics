@@ -14,6 +14,12 @@ civilizations:
   - magyars
 location: 莫斯科，俄羅斯
 subtitle: 層層拱形往上堆，托起一座金色圓頂
+photo:
+  caption: 安德羅尼科夫修道院的救世主主教座堂。
+  author: Lodo27
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Holy_Mandylion_(Andronikov_Monastery)_36.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Andronikov Monastery」

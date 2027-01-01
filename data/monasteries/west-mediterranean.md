@@ -12,6 +12,12 @@ civilizations:
 location: 佛羅倫斯，義大利
 subtitle: 白綠大理石拼成的幾何立面，文藝復興的經典
 wikipedia: 新圣母大殿
+photo:
+  caption: 新聖母教堂的正面。
+  author: Armin Kleiner
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Florence,_Santa_Maria_Novella,_facade.jpg
 sources:
   - Age of Empires Series Wiki「Monastery」
   - 維基百科「Santa Maria Novella」

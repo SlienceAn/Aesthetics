@@ -6,8 +6,8 @@ import { Article, ArticlePlaceholder, SectionHeading } from "@/components/Articl
 import layout from "@/components/ArticleLayout.module.css";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { ChapterDock } from "@/components/ChapterDock";
-import { Icon } from "@/components/Icon";
 import { MobileBar } from "@/components/MobileBar";
+import { MonasteryFigure } from "@/components/MonasteryFigure";
 import { PrevNext } from "@/components/PrevNext";
 import { getMonasteries } from "@/lib/data";
 import { MONASTERY_CATEGORIES, monasteryCategoryLabel } from "@/lib/monasteries";
@@ -42,6 +42,8 @@ export default async function MonasteryPage({ params }: Props) {
   const next = monasteries[(index + 1) % count];
   const category = monasteryCategoryLabel(m.category);
   const location = m.location ?? m.place;
+  const wikipediaUrl =
+    m.wikipedia && `https://zh.wikipedia.org/wiki/${encodeURIComponent(m.wikipedia)}`;
   const hasArticle = m.sections.length > 0;
   const pad = (n: number) => String(n).padStart(2, "0");
 
@@ -113,48 +115,23 @@ export default async function MonasteryPage({ params }: Props) {
             ...(hasArticle ? [{ value: "完整文章", success: true }] : [{ value: "文章整理中" }]),
           ]}
           lead={
-            <div className={styles.compare}>
-              <figure>
-                <div className={styles.model}>
-                  {m.image && (
-                    <Image
-                      src={m.image}
-                      alt={`遊戲中的${m.name}修道院`}
-                      width={279}
-                      height={278}
-                      unoptimized
-                    />
-                  )}
-                </div>
-                <figcaption>遊戲內模型　{m.name}修道院</figcaption>
-              </figure>
-              <span className={`desktop-only ${styles.arrow}`} aria-hidden="true">
-                →
-              </span>
-              <figure className="desktop-only">
-                <div className={styles.photo}>
-                  <Icon name="wonder" width={34} />
-                  <strong>{m.prototype}</strong>
-                  <span>現實建築照片整理中</span>
-                  {m.wikipedia && (
-                    <a href={`https://zh.wikipedia.org/wiki/${encodeURIComponent(m.wikipedia)}`}>
-                      在維基百科查看 ↗
-                    </a>
-                  )}
-                </div>
-                <figcaption>
-                  現實建築　{[m.prototype, location].filter(Boolean).join("，")}
-                </figcaption>
-              </figure>
-            </div>
+            <MonasteryFigure
+              key={slug}
+              name={m.name}
+              prototype={m.prototype}
+              location={location}
+              image={m.image}
+              photo={m.photo}
+              wikipediaUrl={wikipediaUrl}
+            />
           }
           sections={m.sections}
           sources={m.sources}
         >
           {!hasArticle && <ArticlePlaceholder>設計考據整理中</ArticlePlaceholder>}
-          {m.wikipedia && (
+          {wikipediaUrl && (
             <p className={`mobile-only ${styles.wikipedia}`}>
-              <a href={`https://zh.wikipedia.org/wiki/${encodeURIComponent(m.wikipedia)}`}>
+              <a href={wikipediaUrl}>
                 在維基百科查看{m.prototype} ↗
               </a>
             </p>

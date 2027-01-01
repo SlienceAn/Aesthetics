@@ -10,6 +10,12 @@ civilizations:
   - georgians
 location: 阿納努里，喬治亞
 subtitle: 教堂外圍著城牆和圓塔，可以防守的修道院
+photo:
+  caption: 阿納努里要塞，教堂外圍著城牆和塔樓。
+  author: Vadim Tolbatov
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Georgian_Fortress_Ananuri.jpg
 sources:
   - Age of Empires Series Wiki「Fortified Church」
   - 維基百科「Ananuri」
