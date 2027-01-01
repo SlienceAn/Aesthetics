@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { LadderSource, RateChart, Tip, WinRateBar } from "@/components/LadderCharts";
 import charts from "@/components/LadderCharts.module.css";
+import { MobileBar } from "@/components/MobileBar";
 import { LadderTiles } from "@/components/LadderTiles";
 import { getCivilization, getLadder } from "@/lib/data";
 import {
@@ -63,9 +64,17 @@ export default async function CivilizationLadderPage({ params }: Props) {
     .sort((a, b) => b.rate - a.rate);
   const bestMap = mapRates.find((m) => m.games >= MIN_GAMES);
   const extent = Math.max(...mapRates.map((m) => Math.abs(m.rate - 0.5)));
+  const bucketExtent = Math.max(0.01, ...buckets.map((b) => Math.abs(b.rate - 0.5)));
 
   return (
     <>
+      <MobileBar
+        title={c.name}
+        titleAs="h1"
+        subtitle="天梯數據"
+        image={c.emblem}
+        back={{ href: "/ladder", label: "回到天梯數據" }}
+      />
       <Breadcrumb items={[{ label: "天梯數據", href: "/ladder" }, { label: c.name }]} />
       <div className={styles.head}>
         {c.emblem && <Image src={c.emblem} alt="" width={64} height={64} unoptimized />}
@@ -103,8 +112,20 @@ export default async function CivilizationLadderPage({ params }: Props) {
       <div className={styles.columns}>
         <section className={styles.panel}>
           <h2>各分數段勝率</h2>
-          <p>直線是誤差範圍，場數越少越長</p>
-          <RateChart points={buckets} />
+          <p className="desktop-only">直線是誤差範圍，場數越少越長</p>
+          <p className="mobile-only">長條從 50% 往右是贏多，往左是輸多</p>
+          <div className="desktop-only">
+            <RateChart points={buckets} />
+          </div>
+          <ul className={`mobile-only ${styles.maps}`}>
+            {buckets.map((b) => (
+              <li key={b.label} data-few={b.games < MIN_GAMES}>
+                <span>{b.label}</span>
+                <WinRateBar rate={b.rate} extent={bucketExtent} />
+                <strong>{percent(b.rate)}</strong>
+              </li>
+            ))}
+          </ul>
         </section>
         <section className={styles.panel}>
           <h2>各地圖勝率</h2>
@@ -137,6 +158,12 @@ export default async function CivilizationLadderPage({ params }: Props) {
         <p>淺色區域是誤差範圍</p>
         <RateChart points={weeks} line />
       </section>
+      <Link
+        href={`/civilizations/${slug}`}
+        className={`mobile-only button button-outline ${styles.more}`}
+      >
+        看文明介紹
+      </Link>
       <LadderSource from={ladder.from} to={ladder.to} />
     </>
   );

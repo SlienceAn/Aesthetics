@@ -26,26 +26,14 @@
 }
 
 @media (max-width: 47.99rem) {
+  /* 名稱和到訪狀態改放在 MobileBar */
   .head {
-    flex-wrap: wrap;
-    gap: 0.75rem;
+    display: none;
   }
 
-  .head > button {
-    justify-content: space-between;
-    width: 100%;
-  }
-
-  .head h1 {
-    font-size: 1.625rem;
-  }
-
-  .head small {
-    font-size: 0.875rem;
-  }
-
-  .emblem {
-    width: 56px;
-    height: 56px;
+  /* 遊戲資訊頁用 order 把主視覺排到分頁上方 */
+  .content {
+    display: flex;
+    flex-direction: column;
   }
 }

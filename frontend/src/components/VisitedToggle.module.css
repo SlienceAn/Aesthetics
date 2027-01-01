@@ -39,3 +39,31 @@
 .toggle[aria-checked="true"] .track::before {
   transform: translateX(22px);
 }
+
+.button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  height: 2.25rem;
+  padding: 0 0.75rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-heading);
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+/* 外觀 36px 高，可點範圍加到 44px */
+.button::after {
+  content: "";
+  position: absolute;
+  inset: -5px 0;
+}
+
+.button[data-visited="true"] {
+  border-color: var(--color-stamp);
+  color: var(--color-stamp);
+  font-weight: 700;
+}

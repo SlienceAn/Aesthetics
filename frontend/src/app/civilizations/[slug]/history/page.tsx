@@ -3,6 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Article } from "@/components/Article";
 import layout from "@/components/ArticleLayout.module.css";
+import { ChapterDock } from "@/components/ChapterDock";
 import { TableOfContents } from "@/components/TableOfContents";
 import { WonderMap, WonderMapPlaceholder } from "@/components/WonderMap";
 import { getCivilization, getOtherWonderPlaces, getWonderArticle } from "@/lib/data";
@@ -40,7 +41,7 @@ export default async function HistoryPage({ params }: Props) {
         subtitle={article && `${article.nameEn} · ${article.subtitle}`}
         facts={
           article && [
-            ...(article.status ? [{ value: `● ${article.status}`, success: true }] : []),
+            ...(article.status ? [{ mobileLabel: "現況", value: `● ${article.status}`, success: true }] : []),
             { label: "地點", value: article.location },
             { label: "建造", value: article.built },
             { value: `閱讀約 ${article.minutes} 分鐘` },
@@ -66,19 +67,28 @@ export default async function HistoryPage({ params }: Props) {
         <TableOfContents
           sections={sections.map(({ id, label, title }) => ({ id, label, title }))}
         />
-        {c.wonder && map ? (
-          <WonderMap
-            title={c.wonder}
-            location={map.location}
-            lat={map.lat}
-            lon={map.lon}
-            note={map.note}
-            places={[...(await getOtherWonderPlaces(slug)), ...(map.places ?? [])]}
-          />
-        ) : (
-          <WonderMapPlaceholder />
-        )}
+        <div id="wonder-map" className={styles.map}>
+          {c.wonder && map ? (
+            <WonderMap
+              title={c.wonder}
+              location={map.location}
+              lat={map.lat}
+              lon={map.lon}
+              note={map.note}
+              places={[...(await getOtherWonderPlaces(slug)), ...(map.places ?? [])]}
+            />
+          ) : (
+            <WonderMapPlaceholder />
+          )}
+        </div>
       </aside>
+      <ChapterDock
+        sections={[
+          ...sections.map(({ id, title }) => ({ id, title })),
+          ...(article?.sources.length ? [{ id: "sources", title: "參考資料" }] : []),
+          { id: "wonder-map", title: "奇觀位置" },
+        ]}
+      />
     </div>
   );
 }

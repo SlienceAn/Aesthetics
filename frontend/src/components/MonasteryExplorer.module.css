@@ -10,11 +10,15 @@
   margin-left: auto;
 }
 
-.grid {
+.groups {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.125rem 1rem;
   margin-top: 1.5rem;
+}
+
+.group {
+  display: contents;
 }
 
 .card {
@@ -132,13 +136,105 @@
 }
 
 @media (max-width: 71.99rem) {
-  .grid {
+  .groups {
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
   }
 }
 
 @media (max-width: 47.99rem) {
-  .random {
+  .random,
+  .category,
+  .civilizations,
+  .body h2 small,
+  .prototype > :not(.prototypeName) {
+    display: none;
+  }
+
+  .filters {
+    position: sticky;
+    top: var(--mobile-bar-height);
+    z-index: 5;
+    flex-wrap: nowrap;
+    margin-inline: calc(-1 * var(--space-2));
+    padding: 0.625rem var(--space-2);
+    overflow-x: auto;
+    scrollbar-width: none;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border-soft);
+  }
+
+  .filters > * {
+    flex: none;
+  }
+
+  .groups {
+    display: block;
+    margin-top: 0;
+  }
+
+  .group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.625rem;
+    margin-top: 1rem;
+  }
+
+  .groupTitle {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: 1.0625rem;
+  }
+
+  .groupTitle small {
+    color: var(--color-muted);
+    font-size: 0.8125rem;
+    font-weight: 400;
+  }
+
+  .media {
+    height: auto;
+    padding: 0.625rem 0.75rem 0.375rem;
+  }
+
+  .media img {
     width: 100%;
+    height: 6.75rem;
+    object-fit: contain;
+  }
+
+  .body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 0 0.375rem;
+    padding: 0.5625rem 0.75rem 0.6875rem;
+  }
+
+  .body h2 {
+    display: block;
+    overflow: hidden;
+    font-size: 0.9375rem;
+    line-height: 1.25rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .count {
+    color: var(--color-muted);
+    font-size: 0.75rem;
+  }
+
+  .prototype {
+    display: block;
+    grid-column: 1 / -1;
+    overflow: hidden;
+    line-height: 1.125rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .prototypeName {
+    color: var(--color-muted);
+    font-size: 0.75rem;
   }
 }

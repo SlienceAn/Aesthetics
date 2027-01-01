@@ -38,6 +38,10 @@ export function CivilizationTabs({ slug }: { slug: string }) {
           key={label}
           href={`/civilizations/${slug}${path}`}
           scroll={false}
+          onClick={() => {
+            // 手機版分頁固定在頂端，從文章中段切換時回到新分頁的開頭
+            if (window.matchMedia("(max-width: 47.99rem)").matches) window.scrollTo(0, 0);
+          }}
           aria-current={segment === active ? "page" : undefined}
         >
           {label}

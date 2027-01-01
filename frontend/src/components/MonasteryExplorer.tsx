@@ -7,6 +7,9 @@ import { useState } from "react";
 import { MONASTERY_CATEGORIES, monasteryCategoryLabel } from "@/lib/monasteries";
 import type { Monastery } from "@/types";
 import { Icon } from "./Icon";
+import { LineIcon } from "./LineIcon";
+import { MobileBar } from "./MobileBar";
+import bar from "./MobileBar.module.css";
 import styles from "./MonasteryExplorer.module.css";
 
 type Summary = Pick<
@@ -30,6 +33,12 @@ export function MonasteryExplorer({ monasteries }: { monasteries: Summary[] }) {
   return (
     <>
       <h1 className="visually-hidden">修道院圖鑑</h1>
+      <MobileBar title="修道院圖鑑">
+        <button type="button" className={bar.random} onClick={openRandom}>
+          <LineIcon name="dice" size={20} />
+          隨機
+        </button>
+      </MobileBar>
 
       <div className={styles.filters}>
         {[{ value: "", label: "全部" }, ...MONASTERY_CATEGORIES].map(({ value, label }) => (
@@ -41,6 +50,7 @@ export function MonasteryExplorer({ monasteries }: { monasteries: Summary[] }) {
             onClick={() => setCategory(value)}
           >
             {label}
+            {!value && <span className="mobile-only"> {monasteries.length}</span>}
           </button>
         ))}
         <button
@@ -53,10 +63,22 @@ export function MonasteryExplorer({ monasteries }: { monasteries: Summary[] }) {
         </button>
       </div>
 
-      <div className={styles.grid}>
-        {results.map((m) => (
-          <MonasteryCard key={m.slug} monastery={m} />
-        ))}
+      {/* 手機版依分類分組，電腦版各組接在同一個格狀版面 */}
+      <div className={styles.groups}>
+        {MONASTERY_CATEGORIES.map(({ value, label }) => {
+          const group = results.filter((m) => m.category === value);
+          if (group.length === 0) return null;
+          return (
+            <section key={value} className={styles.group}>
+              <h2 className={`mobile-only ${styles.groupTitle}`}>
+                {label} <small>{group.length} 款</small>
+              </h2>
+              {group.map((m) => (
+                <MonasteryCard key={m.slug} monastery={m} />
+              ))}
+            </section>
+          );
+        })}
       </div>
     </>
   );
@@ -75,6 +97,7 @@ function MonasteryCard({ monastery: m }: { monastery: Summary }) {
         <h2>
           {m.name} <small lang="en">{m.nameEn}</small>
         </h2>
+        <span className={`mobile-only ${styles.count}`}>{civilizations.length} 個文明</span>
         <span className={styles.category}>{monasteryCategoryLabel(m.category)}</span>
         <p className={styles.prototype}>
           <Icon name="wonder" width={16} />

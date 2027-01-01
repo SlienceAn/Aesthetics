@@ -3,8 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CivilizationHero } from "@/components/CivilizationHero";
-import { LadderSummary } from "@/components/LadderSummary";
+import { LadderStrip, LadderSummary } from "@/components/LadderSummary";
+import { LineIcon } from "@/components/LineIcon";
 import { getCivilization, getWonderArticle } from "@/lib/data";
+import { regionLabel } from "@/lib/regions";
 import styles from "./page.module.css";
 
 type Props = PageProps<"/civilizations/[slug]">;
@@ -36,6 +38,10 @@ export default async function CivilizationPage({ params }: Props) {
     },
     { term: "一句話", detail: c.summary },
   ].filter(({ detail }) => detail);
+  const symbols = [
+    { title: "文明圖徽", image: c.emblem, note: c.emblemNote },
+    { title: "文明紋章", image: c.crest, note: c.crestNote },
+  ];
 
   return (
     <>
@@ -46,7 +52,7 @@ export default async function CivilizationPage({ params }: Props) {
           wonderImage={c.wonderImage}
           wonder={c.wonder}
         />
-        <section className={`${styles.panel} ${styles.overview}`}>
+        <section className={`desktop-only ${styles.panel} ${styles.overview}`}>
           <h2>文明速覽</h2>
           <dl>
             {overview.map(({ term, detail }) => (
@@ -60,12 +66,38 @@ export default async function CivilizationPage({ params }: Props) {
         </section>
       </div>
 
+      {/* 手機版的文明速覽；團隊加成併入下面的加成清單 */}
+      <section className={`mobile-only ${styles.quick}`} aria-label="文明速覽">
+        <p className={styles.quickTags}>
+          {[regionLabel(c.region), c.focus].filter(Boolean).map((text) => (
+            <span key={text}>{text}</span>
+          ))}
+        </p>
+        {[c.origin, c.summary].filter(Boolean).map((text) => (
+          <p key={text}>{text}</p>
+        ))}
+        <LadderStrip slug={c.slug} />
+        <Link href={`/civilizations/${c.slug}/history`} className={styles.quickWonder}>
+          {c.wonderImage && <Image src={c.wonderImage} alt="" width={64} height={64} unoptimized />}
+          <span>
+            奇觀
+            <strong>{wonder?.name ?? c.wonder ?? "整理中"}</strong>
+            {wonder?.location}
+          </span>
+          <LineIcon name="next" size={20} />
+        </Link>
+      </section>
+
       <section>
         <Heading number="01" title="文明加成" />
         <ul className={styles.bonuses}>
           {c.bonuses.map((bonus) => (
             <li key={bonus}>{bonus}</li>
           ))}
+          <li className={`mobile-only ${styles.teamBonus}`}>
+            {c.teamBonus}
+            <span>團隊加成</span>
+          </li>
         </ul>
       </section>
 
@@ -114,17 +146,29 @@ export default async function CivilizationPage({ params }: Props) {
       <section>
         <Heading number="03" title="圖徽與紋章考據" />
         <div className={styles.columns}>
-          {[
-            { title: "文明圖徽", image: c.emblem, note: c.emblemNote },
-            { title: "文明紋章", image: c.crest, note: c.crestNote },
-          ].map(({ title, image, note }) => (
-            <article key={title} className={`${styles.panel} ${styles.symbol}`}>
+          {symbols.map(({ title, image, note }) => (
+            <article key={title} className={`desktop-only ${styles.panel} ${styles.symbol}`}>
               {image && <Image src={image} alt="" width={96} height={96} unoptimized />}
               <div>
                 <h3>{title}</h3>
                 <p>{note ?? "考據整理中"}</p>
               </div>
             </article>
+          ))}
+          {symbols.map(({ title, image, note }) => (
+            <details key={title} className={`mobile-only ${styles.fold}`}>
+              <summary>
+                <span>
+                  <strong>{title}</strong>
+                  <span>{note ?? "考據整理中"}</span>
+                </span>
+                <LineIcon name="down" size={20} />
+              </summary>
+              <div>
+                {image && <Image src={image} alt="" width={72} height={72} unoptimized />}
+                <p>{note ?? "考據整理中"}</p>
+              </div>
+            </details>
           ))}
         </div>
       </section>

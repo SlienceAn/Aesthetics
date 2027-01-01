@@ -29,3 +29,10 @@
 .aside {
   margin-left: auto;
 }
+
+/* 手機版改用 MobileBar 的返回鍵 */
+@media (max-width: 47.99rem) {
+  .breadcrumb {
+    display: none;
+  }
+}

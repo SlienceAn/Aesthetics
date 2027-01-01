@@ -27,7 +27,8 @@ export function PrevNext({ previous, next, framed }: Props) {
             />
           )}
           <span>
-            <small>{item.label}</small>
+            <small className="desktop-only">{item.label}</small>
+            <small className="mobile-only">{index === 0 ? "上一個" : "下一個"}</small>
             <strong>{item.name}</strong>
           </span>
         </Link>

@@ -64,3 +64,27 @@
   color: var(--color-muted);
   font-size: 0.78125rem;
 }
+
+.strip {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 0.5rem 0.75rem 1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.strip > span {
+  flex: 1;
+}
+
+.strip strong {
+  display: block;
+  color: var(--color-heading);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}

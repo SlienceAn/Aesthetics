@@ -212,27 +212,236 @@
 }
 
 @media (max-width: 47.99rem) {
+  .period {
+    padding-right: 0.5rem;
+  }
+
   .panel {
-    padding: 1rem;
+    margin-top: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
   }
 
-  .scatterPlot {
-    height: 23rem;
+  .panel[data-current="false"],
+  .panel h2 {
+    display: none;
   }
 
-  .scatterPlot > .point {
-    width: 26px;
-    height: 26px;
-    margin: -13px;
+  .filters {
+    position: sticky;
+    top: var(--mobile-bar-height);
+    z-index: 5;
+    gap: 0.5rem;
+    height: 7.6875rem;
+    margin-inline: calc(-1 * var(--space-2));
+    padding: 0.625rem var(--space-2);
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border-soft);
   }
 
-  .point img {
-    width: 20px;
-    height: 20px;
+  .filters .views {
+    flex-wrap: nowrap;
+    gap: 0;
+    width: 100%;
+    height: 3.125rem;
+    padding: 2px;
+    background: var(--color-tag);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+
+  .views button {
+    flex: 1;
+    height: 100%;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0.5625rem;
+    color: var(--color-muted);
+    font-size: 0.9375rem;
+    font-weight: 700;
+  }
+
+  .views [aria-pressed="true"] {
+    background: var(--color-accent);
+    color: #fff;
+  }
+
+  .filters label {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .filterLabel {
+    position: absolute;
+    left: 0.75rem;
+    margin: 0;
+    font-weight: 400;
+    line-height: 2.75rem;
+    pointer-events: none;
+  }
+
+  /* 小於 16px 時 iPhone 會自動放大畫面 */
+  .filters select {
+    width: 100%;
+    height: 2.75rem;
+    padding: 0 1.75rem 0 2.875rem;
+    appearance: none;
+    background: var(--color-field) url("/icons/chevron.svg") no-repeat right 0.625rem center;
+    border-radius: 0.625rem;
+    font-size: 1rem;
+    text-overflow: ellipsis;
+  }
+
+  .warning {
+    margin: 0.75rem 0 0;
+  }
+
+  .warning:empty {
+    margin: 0;
+  }
+
+  /* 排行的欄位和 .rank a 相同 */
+  .columnsHead,
+  .rank a {
+    display: grid;
+    grid-template-columns: 1.25rem 30px minmax(4.75rem, 1fr) minmax(1.25rem, 4.5rem) 3.25rem 3.375rem;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0;
+  }
+
+  .columnsHead {
+    position: sticky;
+    top: calc(var(--mobile-bar-height) + 7.6875rem);
+    z-index: 4;
+    height: 2.75rem;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-muted);
+    font-size: 0.8125rem;
+  }
+
+  .columnsHead > span {
+    grid-column: 3 / 5;
+  }
+
+  .columnsHead button {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    height: 100%;
+    padding: 0;
+    background: none;
+    border: 0;
+    white-space: nowrap;
+  }
+
+  .columnsHead [aria-pressed="true"] {
+    color: var(--color-heading);
+    font-weight: 700;
   }
 
   .rank a {
-    grid-template-columns: 1.25rem 28px 5rem minmax(0, 1fr) 3.25rem;
-    gap: 0.5rem;
+    height: 3.375rem;
+  }
+
+  .rank img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .name {
+    color: var(--color-heading);
+    font-weight: 700;
+  }
+
+  .value[data-secondary="true"] {
+    color: var(--color-muted);
+    font-size: 0.875rem;
+    font-weight: 400;
+  }
+
+  .hint {
+    margin: 0.875rem 0 0.5rem;
+  }
+
+  .scatter {
+    padding: 0.875rem 0.75rem 0.75rem 3rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+
+  .scatterPlot {
+    height: 19rem;
+  }
+
+  .dot {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    margin: -12px;
+    padding: 0;
+    background: none;
+    border: 0;
+  }
+
+  .dot::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    background: var(--color-accent);
+    border-radius: 50%;
+    box-shadow: 0 0 0 1.5px var(--color-surface);
+  }
+
+  .dot[data-few="true"]::before {
+    opacity: 0.45;
+  }
+
+  .dot[aria-pressed="true"] {
+    z-index: 1;
+  }
+
+  .dot[aria-pressed="true"]::before {
+    width: 18px;
+    height: 18px;
+    background: var(--color-stamp);
+    opacity: 1;
+  }
+
+  .selected {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0.5rem 0 0 -2.25rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--color-chart-grid);
+    color: var(--color-muted);
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    text-decoration: none;
+  }
+
+  .selected img {
+    flex: none;
+    object-fit: contain;
+  }
+
+  .selected strong {
+    display: block;
+    color: var(--color-heading);
+    font-size: 1rem;
+  }
+
+  .selected > strong {
+    flex: 1;
   }
 }

@@ -5,7 +5,9 @@ import { notFound } from "next/navigation";
 import { Article, ArticlePlaceholder, SectionHeading } from "@/components/Article";
 import layout from "@/components/ArticleLayout.module.css";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { ChapterDock } from "@/components/ChapterDock";
 import { Icon } from "@/components/Icon";
+import { MobileBar } from "@/components/MobileBar";
 import { PrevNext } from "@/components/PrevNext";
 import { getMonasteries } from "@/lib/data";
 import { MONASTERY_CATEGORIES, monasteryCategoryLabel } from "@/lib/monasteries";
@@ -45,6 +47,11 @@ export default async function MonasteryPage({ params }: Props) {
 
   return (
     <>
+      <MobileBar
+        title={m.name}
+        subtitle={`${index + 1} / ${count}`}
+        back={{ href: "/monasteries", label: "回到修道院圖鑑" }}
+      />
       <Breadcrumb
         items={[
           { label: "修道院圖鑑", href: "/monasteries" },
@@ -88,7 +95,12 @@ export default async function MonasteryPage({ params }: Props) {
         </nav>
 
         <Article
-          title={m.name}
+          title={
+            <>
+              <span className="desktop-only">{m.name}</span>
+              <span className="mobile-only">{m.prototype}</span>
+            </>
+          }
           titleAs="h1"
           subtitle={[m.nameEn, m.subtitle].filter(Boolean).join(" · ")}
           facts={[
@@ -116,10 +128,10 @@ export default async function MonasteryPage({ params }: Props) {
                 </div>
                 <figcaption>遊戲內模型　{m.name}修道院</figcaption>
               </figure>
-              <span className={styles.arrow} aria-hidden="true">
+              <span className={`desktop-only ${styles.arrow}`} aria-hidden="true">
                 →
               </span>
-              <figure>
+              <figure className="desktop-only">
                 <div className={styles.photo}>
                   <Icon name="wonder" width={34} />
                   <strong>{m.prototype}</strong>
@@ -140,7 +152,14 @@ export default async function MonasteryPage({ params }: Props) {
           sources={m.sources}
         >
           {!hasArticle && <ArticlePlaceholder>設計考據整理中</ArticlePlaceholder>}
-          <section>
+          {m.wikipedia && (
+            <p className={`mobile-only ${styles.wikipedia}`}>
+              <a href={`https://zh.wikipedia.org/wiki/${encodeURIComponent(m.wikipedia)}`}>
+                在維基百科查看{m.prototype} ↗
+              </a>
+            </p>
+          )}
+          <section id="civilizations" className={styles.users}>
             <SectionHeading label="文明" title="使用此風格的文明" />
             <ul className={styles.civilizations}>
               {m.civilizations.map((c) => (
@@ -157,6 +176,12 @@ export default async function MonasteryPage({ params }: Props) {
           </section>
         </Article>
       </div>
+      <ChapterDock
+        sections={[
+          ...m.sections.map(({ id, title }) => ({ id, title })),
+          { id: "civilizations", title: "使用此風格的文明" },
+        ]}
+      />
       <PrevNext
         framed
         previous={{

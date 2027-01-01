@@ -64,3 +64,34 @@
 .note::before {
   content: "ⓘ";
 }
+
+@media (max-width: 47.99rem) {
+  /* 圖片滿版；原型名稱和說明改放在文章開頭 */
+  .card {
+    margin-inline: calc(-1 * var(--space-2));
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .card > :not(.image) {
+    display: none;
+  }
+
+  .image {
+    height: 14.25rem;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .image img {
+    width: auto;
+    height: 13rem;
+    max-width: 90%;
+  }
+
+  .intro {
+    font-size: 0.9375rem;
+  }
+}

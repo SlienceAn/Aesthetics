@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getLadder } from "@/lib/data";
 import { bucketLabels, getStandings, percent, rankOf } from "@/lib/ladder";
+import { LineIcon } from "./LineIcon";
 import { MiniRates } from "./LadderCharts";
 import styles from "./LadderSummary.module.css";
 
@@ -46,5 +47,28 @@ export async function LadderSummary({ slug }: { slug: string }) {
       <p className={styles.caption}>各分數段勝率（中線 50%）</p>
       <MiniRates points={points} />
     </div>
+  );
+}
+
+/** 手機版文明頁的勝率與使用率，點了看完整數據。沒有天梯資料時不顯示。 */
+export async function LadderStrip({ slug }: { slug: string }) {
+  const standings = getStandings((await getLadder()).maps[0]);
+  const own = standings.find((s) => s.slug === slug);
+  if (!own) return null;
+  return (
+    <Link href={`/ladder/${slug}`} className={styles.strip}>
+      {(
+        [
+          ["winRate", "勝率"],
+          ["pickRate", "使用率"],
+        ] as const
+      ).map(([key, label]) => (
+        <span key={key}>
+          {label}
+          <strong>{percent(own[key])}</strong>第 {rankOf(standings, slug, key)} 名
+        </span>
+      ))}
+      <LineIcon name="next" size={20} />
+    </Link>
   );
 }

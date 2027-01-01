@@ -28,8 +28,24 @@
 }
 
 @media (max-width: 47.99rem) {
+  .figure {
+    order: -1;
+    margin: 0 -1.25rem;
+  }
+
   .figure img,
   .figure p {
-    height: 15rem;
+    height: 14.25rem;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .figure figcaption {
+    padding: 0 1.25rem;
+    text-align: left;
+  }
+
+  .map {
+    scroll-margin-top: calc(var(--mobile-bar-height) + 3.5rem);
   }
 }

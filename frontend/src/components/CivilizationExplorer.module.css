@@ -98,6 +98,11 @@
   gap: 0.5rem;
 }
 
+/* 電腦版和旁邊的核取方塊排在同一行 */
+.regions {
+  display: contents;
+}
+
 .checkbox {
   display: flex;
   align-items: center;
@@ -238,24 +243,137 @@
 }
 
 @media (max-width: 47.99rem) {
-  .random {
+  /* 搜尋和地區固定在頁首下方，其他條件收進面板 */
+  .panel {
+    position: sticky;
+    top: var(--mobile-bar-height);
+    z-index: 5;
+    gap: 0.625rem;
+    margin-inline: calc(-1 * var(--space-2));
+    padding: 0.625rem var(--space-2);
+    background: var(--color-bg);
+    border: 0;
+    border-bottom: 1px solid var(--color-border-soft);
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .random,
+  .select,
+  .checkbox {
     display: none;
   }
 
   .fields {
-    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
   }
 
   .search {
+    flex: 1;
+    height: 2.75rem;
+    border-radius: 999px;
+  }
+
+  /* 小於 16px 時 iPhone 會自動放大畫面 */
+  .search input {
+    font-size: 1rem;
+  }
+
+  .sheetButton {
+    position: relative;
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    color: var(--color-heading);
+  }
+
+  .sheetButton[data-applied="true"]::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0.75rem;
+    height: 0.75rem;
+    background: var(--color-stamp);
+    border: 2px solid var(--color-bg);
+    border-radius: 50%;
+  }
+
+  .regions,
+  .applied {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+    margin-inline: calc(-1 * var(--space-2));
+    padding-inline: var(--space-2);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .filters {
+    display: block;
+    min-width: 0;
+  }
+
+  .regions > *,
+  .applied > * {
     flex: none;
   }
 
+  .applied button {
+    min-height: 2rem;
+  }
+
+  /* 數量已寫在「全部」和「找到」，這裡只留給讀屏軟體 */
+  .count {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
   .grid {
-    grid-template-columns: 1fr;
-    gap: 0.75rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.625rem;
+    margin-top: 0.75rem;
   }
 
   .empty {
+    margin-top: 0.75rem;
     padding: 3rem 1rem;
+  }
+
+  .sheetGroup {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+
+  .sheetGroup h3 {
+    width: 100%;
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 0.875rem;
+  }
+
+  .sheetGroup button {
+    height: 2.75rem;
+    font-size: 0.9375rem;
+  }
+
+  .sheetActions {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    gap: 0.625rem;
+    margin-top: 1.625rem;
   }
 }

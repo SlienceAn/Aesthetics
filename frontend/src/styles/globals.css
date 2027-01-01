@@ -116,12 +116,40 @@ select {
   font-weight: 700;
 }
 
+/* 只在其中一種版面出現的內容；手機版是 48rem 以下 */
+@media (min-width: 48rem) {
+  .mobile-only {
+    display: none !important;
+  }
+}
+
 @media (max-width: 47.99rem) {
-  main {
-    padding-inline: var(--space-4);
+  .desktop-only {
+    display: none !important;
   }
 
+  main {
+    padding: 1.5rem var(--space-2) 1.75rem;
+  }
+
+  main:has([data-mobile-bar]) {
+    padding-top: 0;
+  }
+
+  /* 單一底色，固定在上方的列才不會露出邊界 */
   body {
     padding-bottom: calc(var(--bottom-nav-height) + env(safe-area-inset-bottom));
+    background: var(--color-bg);
+  }
+
+  body:has([data-chapter-dock]) {
+    padding-bottom: calc(
+      var(--bottom-nav-height) + var(--chapter-dock-height) + env(safe-area-inset-bottom)
+    );
+  }
+
+  /* 面板打開時不捲動後面的頁面 */
+  html:has(dialog[open]) {
+    overflow: hidden;
   }
 }

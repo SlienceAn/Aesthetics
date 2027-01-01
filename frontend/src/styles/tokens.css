@@ -5,6 +5,7 @@
   --color-surface: #fbf7ec;
   --color-field: #ffffff;
   --color-header: rgb(233 217 184 / 92%);
+  --color-header-solid: #ecdcbb;
   --color-tag: #efe3c8;
   --color-border: #d8c39c;
   --color-border-soft: #e0cda3;
@@ -18,7 +19,6 @@
   --color-success-bg: #eef4e6;
   --color-success-border: #c4d6b2;
   --color-stamp: #a33b2e;
-  --color-nav-active: #8a6a48;
 
   --color-win: #1f6fa8;
   --color-loss: #b4532a;
@@ -37,5 +37,7 @@
 
   --radius: 0.75rem;
   --content-width: 75rem;
-  --bottom-nav-height: 4rem;
+  --bottom-nav-height: 3.5rem;
+  --mobile-bar-height: 3.25rem;
+  --chapter-dock-height: 2.75rem;
 }

@@ -1,8 +1,9 @@
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { CivilizationBreadcrumb, CivilizationTabs } from "@/components/CivilizationNav";
+import { MobileBar } from "@/components/MobileBar";
 import { PrevNext } from "@/components/PrevNext";
-import { VisitedToggle } from "@/components/VisitedToggle";
+import { VisitedButton, VisitedToggle } from "@/components/VisitedToggle";
 import { getCivilization, getCivilizations, getNeighbors } from "@/lib/data";
 import { regionLabel } from "@/lib/regions";
 import styles from "./layout.module.css";
@@ -25,6 +26,15 @@ export default async function CivilizationLayout({
 
   return (
     <>
+      <MobileBar
+        title={c.name}
+        titleAs="h1"
+        subtitle={c.nameEn}
+        image={c.emblem}
+        back={{ href: "/", label: "回到文明總覽" }}
+      >
+        <VisitedButton slug={c.slug} />
+      </MobileBar>
       <CivilizationBreadcrumb slug={c.slug} name={c.name} region={c.region} />
       <div className={styles.head}>
         {c.emblem && (
@@ -35,8 +45,10 @@ export default async function CivilizationLayout({
         </h1>
         <VisitedToggle slug={c.slug} />
       </div>
-      <CivilizationTabs slug={c.slug} />
-      {children}
+      <div className={styles.content}>
+        <CivilizationTabs slug={c.slug} />
+        {children}
+      </div>
       <PrevNext
         previous={{
           href: `/civilizations/${previous.slug}`,

@@ -138,6 +138,15 @@
   .tools {
     display: none;
   }
+
+  .inner {
+    padding-inline: var(--space-2);
+  }
+
+  /* 頁面有自己的手機版頁首時不重複顯示 */
+  body:has([data-mobile-bar]) .header {
+    display: none;
+  }
 }
 
 .search input::-webkit-search-cancel-button {

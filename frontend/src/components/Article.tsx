@@ -1,10 +1,16 @@
 import styles from "./Article.module.css";
 import type { ArticleSection } from "@/types";
 
-type Fact = { label?: string; value: string; success?: boolean };
+type Fact = {
+  label?: string;
+  /** 電腦版不顯示標籤、手機版表格需要標籤時使用 */
+  mobileLabel?: string;
+  value: string;
+  success?: boolean;
+};
 
 type Props = {
-  title: string;
+  title: React.ReactNode;
   titleAs?: "h1" | "h2";
   subtitle?: string;
   facts?: Fact[];
@@ -35,10 +41,15 @@ export function Article({
       {subtitle && <p className={styles.subtitle}>{subtitle}</p>}
       {facts.length > 0 && (
         <ul className={styles.facts}>
-          {facts.map(({ label, value, success }) => (
-            <li key={label ?? value} data-success={success}>
-              {label && `${label} `}
-              {value}
+          {facts.map(({ label, mobileLabel, value, success }) => (
+            <li
+              key={label ?? value}
+              data-success={success}
+              className={label || mobileLabel ? undefined : "desktop-only"}
+            >
+              {label && <span>{label} </span>}
+              {mobileLabel && <span className="mobile-only">{mobileLabel}</span>}
+              <span>{value}</span>
             </li>
           ))}
         </ul>
@@ -56,7 +67,7 @@ export function Article({
       ))}
       {children}
       {sources.length > 0 && (
-        <p className={styles.sources}>
+        <p id="sources" className={styles.sources}>
           {sourcesLabel}：{sources.join(" · ")}
         </p>
       )}

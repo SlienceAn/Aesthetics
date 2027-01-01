@@ -111,11 +111,93 @@
 }
 
 @media (max-width: 47.99rem) {
+  /* 手機版直接排在頁面上，不再包一層卡片 */
   .article {
-    padding: 1.5rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    padding: 0 0.25rem;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
   }
 
   .title {
-    font-size: 1.75rem;
+    margin-top: 1.125rem;
+    font-size: 1.5625rem;
+  }
+
+  .subtitle {
+    margin-top: 0.125rem;
+  }
+
+  .facts {
+    display: grid;
+    gap: 0.375rem;
+    margin-top: 0.875rem;
+    padding: 0.75rem 0;
+    border: solid var(--color-border);
+    border-width: 1px 0;
+  }
+
+  .facts li,
+  .facts [data-success="true"] {
+    display: grid;
+    grid-template-columns: 4.25rem minmax(0, 1fr);
+    gap: 0.75rem;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+
+  .facts li > :last-child {
+    color: var(--color-heading);
+    font-weight: 400;
+  }
+
+  .facts [data-success="true"] > :last-child {
+    color: var(--color-success);
+  }
+
+  .facts [data-success="true"] > :first-child {
+    color: var(--color-muted);
+    font-weight: 400;
+  }
+
+  .section,
+  .sources {
+    scroll-margin-top: calc(var(--mobile-bar-height) + 2.875rem);
+  }
+
+  .heading {
+    margin-top: 1.875rem;
+    padding: 0;
+    border: 0;
+    font-size: 1.3125rem;
+    line-height: 1.45;
+  }
+
+  .heading span {
+    display: none;
+  }
+
+  .prose {
+    font-size: 1.0625rem;
+    line-height: 1.82;
+  }
+
+  .prose p {
+    margin: 0.75rem 0;
+  }
+
+  .prose ul {
+    padding-left: 1.25rem;
+  }
+
+  .prose h3 {
+    margin-top: 1.375rem;
   }
 }

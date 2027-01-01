@@ -38,3 +38,9 @@
     order: 1;
   }
 }
+
+@media (max-width: 47.99rem) {
+  .layout {
+    margin-top: 0;
+  }
+}

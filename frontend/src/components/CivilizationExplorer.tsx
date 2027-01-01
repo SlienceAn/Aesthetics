@@ -6,9 +6,13 @@ import { useEffect, useRef } from "react";
 import { REGIONS, regionLabel } from "@/lib/regions";
 import { useVisited } from "@/lib/visited";
 import type { CivilizationSummary } from "@/types";
+import { BottomSheet } from "./BottomSheet";
 import { CivilizationCard } from "./CivilizationCard";
 import styles from "./CivilizationExplorer.module.css";
 import { Icon } from "./Icon";
+import { LineIcon } from "./LineIcon";
+import { MobileBar } from "./MobileBar";
+import bar from "./MobileBar.module.css";
 
 // 遊戲把定位寫成「弓兵與步兵文明」這類文字，用關鍵字分類
 const TYPES = ["步兵", "弓兵", "騎兵", "駱駝", "大象", "攻城", "火藥", "僧侶", "防禦", "海軍"];
@@ -93,6 +97,35 @@ export function CivilizationExplorerView({
     },
   ].filter((item) => !!item);
 
+  // 手機版的篩選面板
+  const filterGroups = [
+    {
+      key: "sort",
+      label: "排序",
+      value: sort,
+      options: [
+        { value: "", label: "中文名稱" },
+        { value: "en", label: "英文名稱" },
+      ],
+    },
+    {
+      key: "type",
+      label: "兵種分類",
+      value: type,
+      options: [{ value: "", label: "全部" }, ...TYPES.map((t) => ({ value: t, label: t }))],
+    },
+    {
+      key: "visited",
+      label: "到訪狀態",
+      value: visitedFilter,
+      options: [
+        { value: "", label: "全部" },
+        { value: "no", label: "未到訪" },
+        { value: "yes", label: "已到訪" },
+      ],
+    },
+  ];
+
   const suggestions = civilizations
     .slice(0, 2)
     .flatMap((c) => [c.name, c.wonder, c.uniqueUnitNames[1]])
@@ -101,6 +134,12 @@ export function CivilizationExplorerView({
   return (
     <>
       <h1 className="visually-hidden">文明總覽</h1>
+      <MobileBar title="世界奇觀">
+        <Link href="/random" prefetch={false} className={bar.random}>
+          <LineIcon name="dice" size={20} />
+          隨機
+        </Link>
+      </MobileBar>
 
       <section className={styles.panel} aria-label="搜尋與篩選">
         <div className={styles.fields}>
@@ -125,6 +164,49 @@ export function CivilizationExplorerView({
               </button>
             )}
           </label>
+          <BottomSheet
+            title="篩選與排序"
+            trigger={{
+              className: `mobile-only ${styles.sheetButton}`,
+              "aria-label": "篩選與排序",
+              "data-applied": !!(type || sort || visitedFilter),
+              children: <LineIcon name="filter" />,
+            }}
+          >
+            {filterGroups.map(({ key, label, value, options }) => (
+              <div
+                key={key}
+                role="group"
+                aria-labelledby={`filter-${key}`}
+                className={styles.sheetGroup}
+              >
+                <h3 id={`filter-${key}`}>{label}</h3>
+                {options.map((option) => (
+                  <button
+                    key={option.value}
+                    type="button"
+                    className="pill"
+                    aria-pressed={value === option.value}
+                    onClick={() => update({ [key]: option.value })}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+            ))}
+            <div className={styles.sheetActions}>
+              <button
+                type="button"
+                className="button button-outline"
+                onClick={() => update({ sort: "", type: "", visited: "" })}
+              >
+                清除
+              </button>
+              <button type="button" className="button" data-close>
+                看 {results.length} 個文明
+              </button>
+            </div>
+          </BottomSheet>
           <label className={styles.select}>
             <span>分類</span>
             <select value={type} onChange={(e) => update({ type: e.target.value })}>
@@ -148,17 +230,20 @@ export function CivilizationExplorerView({
         </div>
 
         <div className={styles.filters}>
-          {[{ value: "", label: "全部" }, ...REGIONS].map(({ value, label }) => (
-            <button
-              key={value}
-              type="button"
-              className="pill"
-              aria-pressed={region === value}
-              onClick={() => update({ region: value })}
-            >
-              {label}
-            </button>
-          ))}
+          <div className={styles.regions}>
+            {[{ value: "", label: "全部" }, ...REGIONS].map(({ value, label }) => (
+              <button
+                key={value}
+                type="button"
+                className="pill"
+                aria-pressed={region === value}
+                onClick={() => update({ region: value })}
+              >
+                {label}
+                {!value && <span className="mobile-only"> {civilizations.length}</span>}
+              </button>
+            ))}
+          </div>
           <label className={styles.checkbox}>
             <input
               type="checkbox"
@@ -174,7 +259,8 @@ export function CivilizationExplorerView({
 
         {applied.length > 0 && (
           <div className={styles.applied}>
-            <span>已套用篩選</span>
+            <span className="desktop-only">已套用篩選</span>
+            <span className="mobile-only">找到 {results.length} 個</span>
             {applied.map(({ key, label }) => (
               <button
                 key={key}

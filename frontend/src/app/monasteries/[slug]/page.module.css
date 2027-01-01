@@ -172,11 +172,43 @@
 }
 
 @media (max-width: 47.99rem) {
-  .compare {
-    grid-template-columns: minmax(0, 1fr);
+  /* 改用返回鍵和上一款／下一款 */
+  .list {
+    display: none;
   }
 
-  .arrow {
-    transform: rotate(90deg);
+  .compare {
+    display: block;
+    order: -1;
+    margin: 0 -1.25rem;
+  }
+
+  .compare figcaption {
+    display: none;
+  }
+
+  .model {
+    height: 15rem;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .model img {
+    width: auto;
+    height: 13.25rem;
+  }
+
+  .wikipedia {
+    margin: 1rem 0 0;
+  }
+
+  .wikipedia a {
+    color: var(--color-accent);
+    font-size: 0.9375rem;
+    font-weight: 700;
+  }
+
+  .users {
+    scroll-margin-top: calc(var(--mobile-bar-height) + 1rem);
   }
 }

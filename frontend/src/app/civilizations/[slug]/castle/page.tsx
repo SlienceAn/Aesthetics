@@ -60,7 +60,12 @@ export default async function CastlePage({ params }: Props) {
             { label: "始建", value: article.built },
             { label: "建造者", value: article.builder },
           ].flatMap(({ label, value }) => (value ? [{ label, value }] : []))}
-          lead={article.note && <p className={styles.note}>{article.note}</p>}
+          lead={
+            <>
+              {article.intro && <p className={`mobile-only ${styles.intro}`}>{article.intro}</p>}
+              {article.note && <p className={styles.note}>{article.note}</p>}
+            </>
+          }
           sections={article.sections}
           sources={article.sources}
         />
