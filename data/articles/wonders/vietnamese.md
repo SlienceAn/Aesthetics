@@ -6,6 +6,12 @@ status: 使用中 · 國家級古蹟
 location: 北寧，越南
 built: 相傳 13 世紀創建，現貌為 17 世紀
 caption: 遊戲中的奇觀圖。三層翹起的屋簷，四周是有圍牆的庭園。
+photo:
+  caption: 寧福寺的庭院。
+  author: Jean-Pierre Dalbéra
+  license: CC BY 2.0
+  licenseUrl: https://creativecommons.org/licenses/by/2.0
+  source: https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_B%C3%BAt_Th%C3%A1p.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Bút Tháp Temple」

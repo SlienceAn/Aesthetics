@@ -6,6 +6,12 @@ status: 遺址 · 世界遺產
 location: 波斯波利斯，伊朗
 built: 西元前 6 世紀末～5 世紀前半
 caption: 遊戲中的奇觀圖。高台、柱廳與雙向階梯都是完整的，還插著獅鷲旗。
+photo:
+  caption: 波斯波利斯的阿帕達納宮遺址，只剩幾根石柱還立著。
+  author: Ahura
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Persian_city.jpg
 sources:
   - 維基百科「Apadana」「Persepolis」
   - The History of Art「Persepolis」

@@ -6,6 +6,12 @@ status: 博物館 · 20 世紀重建
 location: 特拉凱，立陶宛
 built: 14 世紀後半～1409 年
 caption: 遊戲中的奇觀圖。石造底座加上紅磚主樓，屋頂鋪紅瓦。
+photo:
+  caption: 特拉凱城堡空拍，城堡立在湖中的小島上。
+  author: BigHead
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Traku_pilis_by_Augustas_Didzgalvis.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Trakai Island Castle」

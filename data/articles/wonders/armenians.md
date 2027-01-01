@@ -6,6 +6,12 @@ status: 使用中 · 世界遺產
 location: 瓦加爾沙帕特，亞美尼亞
 built: 相傳 301～303 年創建，核心為 483～484 年
 caption: 遊戲中的奇觀圖。中央的錐形尖頂和各側的小鐘樓，是亞美尼亞教堂的典型模樣。
+photo:
+  caption: 埃奇米阿津主教座堂外觀，中央是錐形尖頂。
+  author: Yerevantsi
+  license: CC BY 4.0
+  licenseUrl: https://creativecommons.org/licenses/by/4.0
+  source: https://commons.wikimedia.org/wiki/File:Etchmiadzin_2025-3.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Etchmiadzin Cathedral」

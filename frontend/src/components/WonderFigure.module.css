@@ -43,6 +43,10 @@
   object-fit: cover;
 }
 
+.photo img[data-whole="true"] {
+  object-fit: contain;
+}
+
 .expand {
   position: absolute;
   right: 0.75rem;

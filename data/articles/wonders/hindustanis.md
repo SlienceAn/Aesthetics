@@ -6,6 +6,12 @@ status: 開放參觀 · 世界遺產
 location: 德里，印度
 built: 1565～1572 年（一說 1558 年下令興建）
 caption: 遊戲中的奇觀圖。紅砂岩主體配上白色大理石圓頂。
+photo:
+  caption: 從側面看胡馬雍陵，紅砂岩主體配上白色大理石圓頂。
+  author: Kumar Arijit
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:A_side_view_of_Humayun%27s_Tomb.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Humayun's Tomb」

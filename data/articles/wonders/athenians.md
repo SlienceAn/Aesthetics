@@ -6,6 +6,12 @@ status: 遺址 · 修復中
 location: 雅典，希臘
 built: 西元前 447～432 年
 caption: 遊戲中的奇觀圖。神廟保有彩繪和完整屋頂，旁邊站著持矛的雅典娜巨像。
+photo:
+  caption: 1978 年拍攝的帕德嫩神廟。
+  author: Steve Swayne
+  license: CC BY 2.0
+  licenseUrl: https://creativecommons.org/licenses/by/2.0
+  source: https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg
 sources:
   - 維基百科「Parthenon」「Acropolis of Athens」「Athena Promachos」
 ---

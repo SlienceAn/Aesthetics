@@ -6,6 +6,12 @@ status: 使用中
 location: 索姆納特，印度
 built: 創建年代不明，現存建築 1951 年
 caption: 遊戲中的奇觀圖。紅砂岩高塔上飄著旗幟。
+photo:
+  caption: 索姆納特神廟。現在的建築完成於 1951 年。
+  author: B. SurajPatro1997
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Somanath_mandir_(cropped).jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Somnath Temple」

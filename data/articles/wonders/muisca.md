@@ -6,6 +6,12 @@ status: 現代重建 · 博物館內
 location: 索加莫索，哥倫比亞
 built: 原建築年代不明，1537 年燒毀，1942 年後重建
 caption: 遊戲中的奇觀圖。圓形茅草屋飾有金蛇，四周立著木柱。
+photo:
+  caption: 索加莫索考古博物館內重建的太陽神廟。
+  author: Aizquier
+  license: CC BY 1.0
+  licenseUrl: https://creativecommons.org/licenses/by/1.0
+  source: https://commons.wikimedia.org/wiki/File:Templo_del_sol.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Sun Temple (Sogamoso)」

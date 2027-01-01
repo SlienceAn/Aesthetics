@@ -6,6 +6,12 @@ status: 墓葬習俗 · 非單一地點
 location: 挪威等地
 built: 主要為 8～10 世紀
 caption: 遊戲中的奇觀圖。土丘剖開，露出裡面的船和桅杆，頂上排著石頭。
+photo:
+  caption: 船葬墓裡出土的戈克斯塔號，展示在奧斯陸的維京船博物館。
+  author: Karamell
+  license: CC BY-SA 2.5
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
+  source: https://commons.wikimedia.org/wiki/File:Gokstadskipet1.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Ship burial」「Gokstad ship」「Ibn Fadlan」

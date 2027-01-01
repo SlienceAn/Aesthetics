@@ -6,6 +6,12 @@ status: 使用中 · 世界遺產
 location: 傑內，馬利
 built: 約 13 世紀創建，現存建築 1907 年
 caption: 遊戲中的奇觀圖。泥牆上插滿木樁，正面有三座塔。
+photo:
+  caption: 傑內大清真寺，泥牆上插滿木樁。
+  author: Ruud Zwart
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
+  source: https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Great Mosque of Djenné」

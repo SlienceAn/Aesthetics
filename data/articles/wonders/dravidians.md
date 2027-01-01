@@ -6,6 +6,12 @@ status: 使用中 · 世界遺產
 location: 坦賈武爾，印度
 built: 1003～1010 年
 caption: 遊戲中的奇觀圖。金字塔形高塔頂著金色塔尖，前方趴著神牛南迪。
+photo:
+  caption: 濕婆節夜晚的布里哈迪希瓦拉神廟。
+  author: Rainer Halama，UnpetitproleX 修圖
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_(edit).jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Brihadisvara Temple」

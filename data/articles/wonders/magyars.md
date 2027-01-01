@@ -6,6 +6,12 @@ status: 博物館
 location: 胡內多阿拉，羅馬尼亞
 built: 1446～1480 年，17 與 19 世紀增修
 caption: 遊戲中的奇觀圖。紅色尖頂的塔樓林立，前方有長橋通往大門。
+photo:
+  caption: 科文城堡，前方有長橋通往大門。
+  author: Paszczur01
+  license: CC BY-SA 3.0 ro
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/ro/deed.en
+  source: https://commons.wikimedia.org/wiki/File:Hunedoara_castle.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Corvin Castle」

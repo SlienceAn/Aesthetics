@@ -6,6 +6,12 @@ status: 使用中 · 世界遺產
 location: 蒲甘，緬甸
 built: 1059～1060 年動工，11 世紀末～12 世紀初完成
 caption: 遊戲中的奇觀圖。方形台階托起金色鐘形佛塔。
+photo:
+  caption: 瑞西貢佛塔，金色塔身立在方形台階上。
+  author: DIMMIS
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Shwezigon.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Shwezigon Pagoda」「Bagan」

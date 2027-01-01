@@ -6,6 +6,12 @@ status: 開放參觀 · 世界遺產
 location: 里斯本，葡萄牙
 built: 1516～1519 年
 caption: 遊戲中的奇觀圖。白色石塔前方有突出的砲台和小圓頂角樓。
+photo:
+  caption: 從東北方看貝倫塔。
+  author: Alvesgaspar
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Belém Tower」「Dürer's Rhinoceros」

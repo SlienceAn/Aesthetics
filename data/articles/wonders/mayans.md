@@ -6,6 +6,12 @@ status: 遺址 · 世界遺產
 location: 蒂卡爾，瓜地馬拉
 built: 約 732 年
 caption: 遊戲中的奇觀圖。陡峭的單一階梯通往頂端神殿，屋脊飾高高聳立。
+photo:
+  caption: 蒂卡爾的大美洲豹神廟。
+  author: Raymond Ostertag
+  license: CC BY-SA 2.5
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
+  source: https://commons.wikimedia.org/wiki/File:Tikal_Temple1_2006_08_11.JPG
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Tikal Temple I」「Tikal」

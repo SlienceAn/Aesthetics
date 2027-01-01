@@ -6,6 +6,12 @@ status: 未完工 · 世界遺產
 location: 拉巴特，摩洛哥
 built: 1191～1199 年（未完成）
 caption: 遊戲中的奇觀圖。紅色方塔四周立著殘缺的石柱，塔頂鋪著地毯。
+photo:
+  caption: 哈桑塔，沒有完工的紅砂岩方塔。
+  author: Petar Milošević
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Hassan_Tower,_Rabat,_Marocco_(%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_).jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Hassan Tower」

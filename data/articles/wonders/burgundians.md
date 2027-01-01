@@ -6,6 +6,12 @@ status: 開放參觀 · 世界遺產
 location: 布魯塞爾，比利時
 built: 1401～1455 年
 caption: 遊戲中的奇觀圖。高塔不在正中央，這點和實物一樣。
+photo:
+  caption: 布魯塞爾市政廳，高塔不在正中央。
+  author: Michielverbeek
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Brussels,_townhall_oeg2043-00090_foto3_2015-06-07_08.38.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Brussels Town Hall」

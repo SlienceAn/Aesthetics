@@ -6,6 +6,12 @@ status: 遺址 · 開放參觀
 location: 日惹，印尼
 built: 778 年（碑文紀年）
 caption: 遊戲中的奇觀圖。層層小佛塔往上堆疊，頂端是一座大佛塔。
+photo:
+  caption: 從東北方看卡拉桑神廟。
+  author: Crisco 1492
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Kalasan_Temple_from_the_north-east,_23_November_2013.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Kalasan」

@@ -6,6 +6,12 @@ status: 海事博物館
 location: 塞維亞，西班牙
 built: 1220～1221 年，14 與 18 世紀加高
 caption: 遊戲中的奇觀圖。十二邊形塔身上有小塔，頂端是小圓頂。
+photo:
+  caption: 塞維亞的黃金塔。
+  author: Jebulon
+  license: CC0
+  licenseUrl: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  source: https://commons.wikimedia.org/wiki/File:Torre_del_Oro_flag_Seville_Spain.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Torre del Oro」

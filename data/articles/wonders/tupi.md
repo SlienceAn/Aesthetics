@@ -6,6 +6,12 @@ status: 自然景觀 · 世界遺產
 location: 伊瓜蘇瀑布，巴西與阿根廷邊界
 built: 自然形成，長屋為傳統樣式
 caption: 遊戲中的奇觀圖。長屋蓋在懸崖上，下方就是瀑布。
+photo:
+  caption: 伊瓜蘇瀑布。遊戲把圖皮人的茅屋和瀑布組合在一起，現實中沒有這座建築。
+  author: Tomfriedel
+  license: CC BY 3.0
+  licenseUrl: https://creativecommons.org/licenses/by/3.0
+  source: https://commons.wikimedia.org/wiki/File:Iguazu_National_Park_Falls.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Iguazu Falls」「Oca (structure)」

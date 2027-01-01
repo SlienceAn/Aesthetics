@@ -34,7 +34,17 @@ export function WonderFigure({ title, location, gameImage, gameCaption, photo }:
             aria-label={`放大${title}的照片`}
             onClick={() => dialog.current?.showModal()}
           >
-            <Image src={photo.image} alt={photo.caption} fill unoptimized />
+            <Image
+              src={photo.image}
+              alt={photo.caption}
+              fill
+              unoptimized
+              onLoad={(e) => {
+                // 直式與接近正方形的照片完整顯示，不裁掉塔頂
+                const { naturalWidth, naturalHeight, dataset } = e.currentTarget;
+                dataset.whole = String(naturalWidth < naturalHeight * 1.2);
+              }}
+            />
             <span className={styles.expand}>
               <LineIcon name="expand" size={18} />
             </span>

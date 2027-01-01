@@ -6,6 +6,12 @@ status: 遺址 · 附設博物館
 location: 撒馬爾罕，烏茲別克
 built: 1420 年代
 caption: 遊戲中的奇觀圖。三層圓形建築開著拱門，屋頂放著觀測儀器。
+photo:
+  caption: 天文台僅存的地下部分，是巨大弧形儀器的軌道。
+  author: Igor Pinigin
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Ulugh_Beg%27s_Astronomic_Observatory.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Ulugh Beg Observatory」「Samarkand」「Zij-i Sultani」「Ali Qushji」

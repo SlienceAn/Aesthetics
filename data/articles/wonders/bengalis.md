@@ -6,6 +6,12 @@ status: 遺址 · 世界遺產
 location: 帕哈爾普爾，孟加拉
 built: 8 世紀末～9 世紀
 caption: 遊戲中的奇觀圖。十字形的紅磚高台層層內縮，頂端加上尖塔。
+photo:
+  caption: 索馬普拉大寺遺址空拍，十字形的磚造高台立在院落中央。
+  author: Abdulmominbd
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Paharpur_Buddhist_Bihar.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Somapura Mahavihara」

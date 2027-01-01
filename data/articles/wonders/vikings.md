@@ -6,6 +6,12 @@ status: 博物館
 location: 博爾貢，挪威
 built: 約 1180～1250 年
 caption: 遊戲中的奇觀圖。層層木瓦屋頂，山牆頂端伸出龍頭。
+photo:
+  caption: 博爾貢木板教堂。
+  author: Ximonic（Simo Räsänen）
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Borgund_Stave_Church_in_L%C3%A6rdalen,_2013_June.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Borgund Stave Church」「Stave church」

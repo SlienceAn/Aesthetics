@@ -6,6 +6,12 @@ status: 使用中 · 世界遺產
 location: 蒙雷阿萊，義大利
 built: 1174 年起，1267 年祝聖
 caption: 遊戲中的奇觀圖。方塔、紅瓦屋頂和後方的交錯拱裝飾。
+photo:
+  caption: 蒙雷阿萊主教座堂正面。
+  author: Holger Uwe Schmitt
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:%22Die_Kathedrale_zeigt_in_besonders_eindrucksvoller_Weise_den_normannisch-arabisch-byzantinischen_Baustil%22_02.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Monreale Cathedral」

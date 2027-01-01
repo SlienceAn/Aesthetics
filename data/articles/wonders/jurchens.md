@@ -6,6 +6,12 @@ status: 開放參觀 · 全國重點文物保護單位
 location: 北京昌平，中國
 built: 12 世紀起（金代）
 caption: 遊戲中的奇觀圖。五座八角磚塔聚在一起，和實際布局相近。
+photo:
+  caption: 銀山塔林的磚塔群。
+  author: gongfu_king
+  license: CC BY-SA 2.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+  source: https://commons.wikimedia.org/wiki/File:Yinshan_Pagoda_Forest1.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 北京旅遊網「銀山塔林」

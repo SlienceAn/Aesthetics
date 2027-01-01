@@ -6,6 +6,12 @@ status: 開放參觀 · 世界遺產
 location: 北京，中國
 built: 1420 年始建，現存大殿為 1889 年火災後重建
 caption: 遊戲中的奇觀圖。三層圓形屋頂很好認，但瓦色偏灰褐，不是實物的藍色。
+photo:
+  caption: 天壇祈年殿，三層藍瓦屋頂。
+  author: Shujianyang
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Temple of Heaven」

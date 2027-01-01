@@ -6,6 +6,12 @@ status: 保存完好 · 開放登塔
 location: 布拉格，捷克
 built: 1475 年動工，1875～1886 年完成現貌
 caption: 遊戲中的奇觀渲染圖。高聳的屋頂和四座角塔，是 19 世紀重建後的樣子。
+photo:
+  caption: 布拉格火藥塔。
+  author: Hans Peter Schaefer
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
+  source: https://commons.wikimedia.org/wiki/File:Prag_Pulverturm.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 布拉格市旅遊局「Prašná brána」

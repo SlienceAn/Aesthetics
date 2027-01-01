@@ -6,6 +6,12 @@ status: 遺址 · 世界遺產
 location: 馬丘比丘，秘魯
 built: 約 1420～1450 年代
 caption: 遊戲中的奇觀圖。梯田和岩山之上有一座茅草頂的半圓塔。
+photo:
+  caption: 從上方看太陽神廟，半圓形石牆圍著一塊岩石。
+  author: Hans Brian Brandsberg Berg
+  license: CC BY 2.0
+  licenseUrl: https://creativecommons.org/licenses/by/2.0
+  source: https://commons.wikimedia.org/wiki/File:Machu_Picchu_Torre%C3%B3n.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Machu Picchu」

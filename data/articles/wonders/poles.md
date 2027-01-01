@@ -6,6 +6,12 @@ status: 使用中 · 世界遺產
 location: 克拉科夫，波蘭
 built: 1320 年動工，1364 年祝聖，歷代增建
 caption: 遊戲中的奇觀圖。高低不一的塔樓和金頂禮拜堂擠在一起。
+photo:
+  caption: 瓦維爾主教座堂，塔樓和金頂禮拜堂高低錯落。
+  author: Jar.ciurus
+  license: CC BY-SA 3.0 pl
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+  source: https://commons.wikimedia.org/wiki/File:Wawel_katedra2.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Wawel Cathedral」「Kraków」

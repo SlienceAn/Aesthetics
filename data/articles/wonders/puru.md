@@ -6,6 +6,12 @@ status: 遺址 · 仍有朝聖者
 location: 卡塔斯拉吉，巴基斯坦
 built: 約 7～10 世紀
 caption: 遊戲中的奇觀圖。方形神廟蓋著金色尖頂，旁邊是水池。
+photo:
+  caption: 卡塔斯拉吉神廟群，旁邊就是水池。
+  author: ClicksByMohammadOmer
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Katas_Raj_Temples_2.JPG
 sources:
   - 維基百科「Katas Raj Temples」「Porus」
   - World History Encyclopedia「Katas Raj」

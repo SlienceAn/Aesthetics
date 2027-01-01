@@ -6,6 +6,12 @@ status: 遺址 · 附設博物館
 location: 墨西哥城，墨西哥
 built: 1325 年後始建，前後共七期
 caption: 遊戲中的奇觀圖。兩道並排的階梯通往頂端的兩座神殿。
+photo:
+  caption: 大金字塔遺址，就在墨西哥城市中心，部分蓋著保護棚。
+  author: Mike Peel (www.mikepeel.net)
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Templo_Mayor_2015_001.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Templo Mayor」

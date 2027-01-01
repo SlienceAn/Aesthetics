@@ -6,6 +6,12 @@ status: 遺址
 location: 普雷斯拉夫，保加利亞
 built: 10 世紀初
 caption: 遊戲中的奇觀圖。圓形主體蓋著金色圓頂，前方有兩座小塔。
+photo:
+  caption: 普雷斯拉夫圓頂教堂遺址，牆面有部分是後來重建的。
+  author: Klearchos Kapoutsis
+  license: CC BY 2.0
+  licenseUrl: https://creativecommons.org/licenses/by/2.0
+  source: https://commons.wikimedia.org/wiki/File:Preslav_Golden_Church_Klearchos_2.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Round Church, Preslav」

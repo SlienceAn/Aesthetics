@@ -6,6 +6,12 @@ status: 遺址 · 開放參觀
 location: 卡瑟爾，愛爾蘭
 built: 主要建築 12～13 世紀
 caption: 遊戲中的奇觀圖。岩台上有教堂、方塔和圓塔，牆上爬滿藤蔓。
+photo:
+  caption: 卡瑟爾岩，岩丘上是大教堂和圓塔的遺跡。
+  author: David Stanley
+  license: CC BY 2.0
+  licenseUrl: https://creativecommons.org/licenses/by/2.0
+  source: https://commons.wikimedia.org/wiki/File:Rock_of_Cashel_(49163525453).jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Rock of Cashel」

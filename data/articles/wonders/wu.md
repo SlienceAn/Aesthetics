@@ -6,6 +6,12 @@ status: 使用中
 location: 上海，中國
 built: 相傳 247 年創建，現貌為近代重建
 caption: 遊戲中的奇觀圖。金色屋頂的大殿，前方有門樓。
+photo:
+  caption: 靜安寺空拍，金色屋頂夾在高樓之間。
+  author: Legolas1024
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:%E9%9D%99%E5%AE%89%E5%AF%BA%C2%B7%E4%B8%8A%E6%B5%B7%E9%9D%99%E5%AE%89.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Jing'an Temple」

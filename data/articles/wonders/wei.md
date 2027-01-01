@@ -6,6 +6,12 @@ status: 保存完好 · 世界遺產
 location: 登封，中國
 built: 約 523 年（北魏）
 caption: 遊戲中的奇觀圖。塔身呈柔和的弧線，屋簷一層層緊密相疊。
+photo:
+  caption: 嵩岳寺塔，屋簷一層層緊密相疊。
+  author: Siyuwj
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Pagoda_of_Songyue_Temple,_2015-09-25_20.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Songyue Pagoda」「Cao Wei」

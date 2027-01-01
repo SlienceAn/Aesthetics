@@ -6,6 +6,12 @@ status: 遺址 · 世界遺產
 location: 羅馬，義大利
 built: 72～80 年
 caption: 遊戲中的奇觀圖。四層外牆完整，看台上還張著遮陽篷。
+photo:
+  caption: 羅馬競技場外觀。
+  author: FeaturedPics
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Colosseum」「Rome」

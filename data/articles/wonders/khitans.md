@@ -6,6 +6,12 @@ status: 保存中 · 限制登塔
 location: 應縣，中國
 built: 1056 年
 caption: 遊戲中的奇觀圖。八角木塔層層屋簷，頂端有鐵製塔剎。
+photo:
+  caption: 佛宮寺釋迦塔，也就是應縣木塔。
+  author: Charlie fong
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Pagodaoffogongtemple2019.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Pagoda of Fogong Temple」

@@ -6,6 +6,12 @@ status: 開放參觀 · 世界遺產
 location: 基日島，俄羅斯
 built: 1714 年
 caption: 遊戲中的奇觀圖。木造圓頂一層疊著一層，像一座小山。
+photo:
+  caption: 基日島教堂群，圓頂最多的那座就是主顯聖容教堂。
+  author: A.Savin
+  license: Free Art License
+  licenseUrl: https://artlibre.org/licence/lal/en
+  source: https://commons.wikimedia.org/wiki/File:Kizhi_06-2017_img08_Pogost_view.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Kizhi Pogost」

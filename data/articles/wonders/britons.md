@@ -6,6 +6,12 @@ status: 使用中
 location: 奇切斯特，英國
 built: 1075 年設立，1108 年祝聖，尖塔 1860 年代重建
 caption: 遊戲中的奇觀圖。中央尖塔、西側雙塔和綠色銅屋頂都看得出來。
+photo:
+  caption: 奇切斯特大教堂，中央是尖塔和綠色銅屋頂。
+  author: Evgeniy Podkopaev
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Chichester_Cathedral_epodkopaev.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Chichester Cathedral」

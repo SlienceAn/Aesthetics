@@ -6,6 +6,12 @@ status: 使用中
 location: 熱那亞，義大利
 built: 1118 年祝聖，正面 1307～1312 年完成
 caption: 遊戲中的奇觀圖。黑白相間的正面、玫瑰窗和一高一低的雙塔。
+photo:
+  caption: 聖羅倫佐大教堂正面，黑白相間的條紋和一高一低的雙塔。
+  author: Julian Lupyan
+  license: CC0
+  licenseUrl: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  source: https://commons.wikimedia.org/wiki/File:Genoa_Cathedral,_Fa%C3%A7ade,_Genoa,_Italy.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Genoa Cathedral」「Operation Grog」

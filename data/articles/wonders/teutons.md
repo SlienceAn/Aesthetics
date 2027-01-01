@@ -6,6 +6,12 @@ status: 使用中
 location: 格勒斯，德國
 built: 1093～1177 年，前庭約 1225 年
 caption: 遊戲中的奇觀圖。多座塔樓前後呼應，前方有柱廊圍起的前庭。
+photo:
+  caption: 瑪麗亞拉赫修道院的教堂，前方是柱廊前庭。
+  author: Nikanos
+  license: CC BY-SA 2.5
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
+  source: https://commons.wikimedia.org/wiki/File:Maria_Laach_02.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Maria Laach Abbey」

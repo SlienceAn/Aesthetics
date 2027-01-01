@@ -6,6 +6,12 @@ status: 遺址 · 世界遺產
 location: 薩邁拉，伊拉克
 built: 848～851 年
 caption: 遊戲中的奇觀圖。螺旋坡道繞著高塔往上，旁邊是有拱廊的圍牆。
+photo:
+  caption: 薩邁拉大清真寺的圍牆，右側是螺旋形的宣禮塔。
+  author: Fakhri Mahmood
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Samrraa_05.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Great Mosque of Samarra」

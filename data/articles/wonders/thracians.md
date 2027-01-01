@@ -6,6 +6,12 @@ status: 遺址 · 開放參觀
 location: 塔圖爾，保加利亞
 built: 早期遺物約西元前 2000 年，神廟約西元前 4～1 世紀
 caption: 遊戲中的奇觀圖。岩山上鑿出階梯，頂端是柱式神廟。
+photo:
+  caption: 塔圖爾聖所所在的岩丘。
+  author: Anton Lefterov
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:TatulSanctuaryHill.jpg
 sources:
   - 維基百科「Tatul」「Tatul Sanctuary」
   - 保加利亞國家廣播電台「Tatul」

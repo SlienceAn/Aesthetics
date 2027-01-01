@@ -6,6 +6,12 @@ status: 博物館 · 全國重點文物保護單位
 location: 成都，中國
 built: 223 年建惠陵，現存主體 1672 年重建
 caption: 遊戲中的奇觀圖。灰瓦殿堂圍成院落，院子裡種著樹。
+photo:
+  caption: 夜晚的成都武侯祠，門上掛著「武侯祠」匾額。
+  author: Mitch Altman
+  license: CC BY-SA 2.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+  source: https://commons.wikimedia.org/wiki/File:Temple_of_Marquis_Wu,_Chengdu,_Oct-2019_05.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Wuhou Shrine, Chengdu」

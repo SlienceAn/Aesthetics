@@ -6,6 +6,12 @@ status: 保存完好
 location: 羅馬，義大利
 built: 312～315 年
 caption: 遊戲中的奇觀渲染圖。凱旋門爬滿藤蔓、堆滿金銀財寶，呈現遭到劫掠後的樣子。
+photo:
+  caption: 君士坦丁凱旋門南面。
+  author: NikonZ7II
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_(Rome)_-_South_side,_from_Via_triumphalis.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Arch of Constantine」「Siege of Rome (537–538)」

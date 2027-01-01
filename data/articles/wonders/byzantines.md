@@ -6,6 +6,12 @@ status: 使用中（清真寺）· 世界遺產
 location: 伊斯坦堡，土耳其
 built: 532～537 年
 caption: 遊戲中的奇觀圖。四周沒有宣禮塔，呈現的是鄂圖曼征服之前的模樣。
+photo:
+  caption: 聖索菲亞大教堂。四周的宣禮塔是鄂圖曼時期加建的。
+  author: Adli Wahid
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Hagia Sophia」「Istanbul」

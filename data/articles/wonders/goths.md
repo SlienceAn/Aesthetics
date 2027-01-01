@@ -6,6 +6,12 @@ status: 保存完好 · 世界遺產
 location: 拉溫納，義大利
 built: 520 年
 caption: 遊戲中的奇觀圖。兩層多邊形石造建築，頂上蓋著帶石耳的圓頂。
+photo:
+  caption: 狄奧多里克陵墓，兩層多邊形石造建築。
+  author: ThePhotografer
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Mausoleum_of_Theodoric_(Ravenna)_-_Exterior.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Mausoleum of Theodoric」「Theodoric the Great」

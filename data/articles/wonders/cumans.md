@@ -6,6 +6,11 @@ status: 遺址 · 已沉入水庫
 location: 齊姆良斯克，俄羅斯
 built: 830 年代
 caption: 遊戲中的奇觀圖。殘破的磚牆之間搭著氈帳，呈現遊牧民族進駐後的樣子。
+photo:
+  caption: 1930 年代考古發掘時的 Sarkel 空拍。遺址後來沉入水庫。
+  author: 不詳
+  license: 公眾領域
+  source: https://commons.wikimedia.org/wiki/File:Sarkel.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Sarkel」

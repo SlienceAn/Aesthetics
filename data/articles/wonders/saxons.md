@@ -6,6 +6,12 @@ status: 使用中
 location: 厄爾斯巴頓，英國
 built: 10 世紀後期，中世紀增建
 caption: 遊戲中的奇觀圖。帶直條裝飾的石塔連著教堂，旁邊是墓園。
+photo:
+  caption: 厄爾斯巴頓諸聖堂。塔樓是 10 世紀撒克遜人建的，門廊是 14 世紀加建。
+  author: R Neil Marshman
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
+  source: https://commons.wikimedia.org/wiki/File:EarlsBartonChurch.JPG
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「All Saints' Church, Earls Barton」「Earls Barton」

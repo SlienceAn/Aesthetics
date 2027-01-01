@@ -6,6 +6,12 @@ status: 傳統民居 · 非單一建築
 location: 智利南部
 built: 傳統樣式，沒有單一年代
 caption: 遊戲中的奇觀圖。岩丘上的茅草屋旁立著木雕像，背後是南洋杉。
+photo:
+  caption: 智利 Quelhue 社區的魯卡茅屋。
+  author: Marco Antonio Correa Flores
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Ruca_Mapuche_en_comunidad_Quelhue.JPG
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Ruka」「Cuel」

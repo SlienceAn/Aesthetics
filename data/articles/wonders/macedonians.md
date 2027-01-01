@@ -6,6 +6,12 @@ status: 遺址 · 整修後開放
 location: 佩拉，希臘
 built: 約西元前 350～330 年起，陸續擴建
 caption: 遊戲中的奇觀圖。紅瓦宮殿圍著柱廊中庭。
+photo:
+  caption: 佩拉遺址裡「戴歐尼修斯之家」的柱廊中庭，是同時期的宅邸，不是王宮本身。
+  author: Carole Raddato
+  license: CC BY-SA 2.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+  source: https://commons.wikimedia.org/wiki/File:The_main_courtyard_of_the_House_of_Dionysos,_built_in_325-300_BC,_Ancient_Pella_(6914026352).jpg
 sources:
   - 維基百科「Pella」
   - Greek Reporter「Restored Palace of Pella」

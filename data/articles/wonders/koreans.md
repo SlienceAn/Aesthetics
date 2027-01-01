@@ -6,6 +6,12 @@ status: 遺址
 location: 慶州，韓國
 built: 553 年動工，九層塔 7 世紀中葉
 caption: 遊戲中的奇觀圖。多層木塔立在迴廊圍起的院子裡。
+photo:
+  caption: 皇龍寺九層木塔的十分之一模型。原塔在 1238 年燒毀，沒有留下來。
+  author: 慶州市
+  license: KOGL Type 1
+  licenseUrl: https://www.kogl.or.kr/info/licenseType1.do
+  source: https://commons.wikimedia.org/wiki/File:A_scale_model_of_Hwangnyongsa_pagoda.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Hwangnyongsa」「Gyeongju Historic Areas」

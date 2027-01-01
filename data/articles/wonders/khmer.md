@@ -6,6 +6,12 @@ status: 使用中 · 世界遺產
 location: 暹粒，柬埔寨
 built: 12 世紀前半
 caption: 遊戲中的奇觀圖。五座蓮花苞形的塔立在高台上，階梯非常陡。
+photo:
+  caption: 傍晚的吳哥窟正面，前方是水池。
+  author: Bjørn Christian Tørrissen
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Angkor Wat」「Angkor」

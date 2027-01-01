@@ -6,6 +6,12 @@ status: 使用中 · 世界遺產
 location: 姆茨赫塔，喬治亞
 built: 1010～1029 年
 caption: 遊戲中的奇觀圖。十字形主體上立著圓鼓座和錐形尖頂。
+photo:
+  caption: 生命之柱主教座堂外觀。
+  author: Supanut Arunoprayote
+  license: CC BY 4.0
+  licenseUrl: https://creativecommons.org/licenses/by/4.0
+  source: https://commons.wikimedia.org/wiki/File:Svetitskhoveli_Cathedral_09.23_(3).jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Svetitskhoveli Cathedral」

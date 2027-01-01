@@ -6,6 +6,12 @@ status: 遺址 · 部分坍塌
 location: 泰西封，伊拉克
 built: 3～6 世紀，確切年代不明
 caption: 遊戲中的奇觀圖。大拱門前後補成完整宮殿，還加上大圓頂。
+photo:
+  caption: 2022 年的塔克基思拉宮，中間是大拱門。
+  author: Safa Daneshvar
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:001125-TaqKasra-Iraq-IMG_7914-2.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Taq Kasra」
