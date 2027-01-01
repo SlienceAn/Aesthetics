@@ -12,6 +12,11 @@
   padding: 1.625rem var(--space-3);
 }
 
+.footer a {
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+
 @media (max-width: 47.99rem) {
   .footer p {
     padding-inline: var(--space-2);

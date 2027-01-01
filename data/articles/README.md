@@ -2,6 +2,7 @@
 
 - `wonders/<文明 slug>.md`：文明頁的「奇觀歷史」
 - `castles/<文明 slug>.md`：文明頁的「城堡考究」
+- `about.md`：「關於本站」頁，裡面的英文聲明是 Microsoft 規定要放的，不要刪改
 
 沒有檔案的文明會顯示「整理中」。奇觀位置的座標寫在 `data/profiles/<文明 slug>.yaml` 的 `wonderMap`，不用等文章。修道院圖鑑的文章在 `data/monasteries/`。
 

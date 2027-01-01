@@ -153,6 +153,11 @@ export async function getOtherWonderPlaces(slug: string) {
   });
 }
 
+/** 關於本站，包含 Microsoft Game Content Usage Rules 要求的聲明。 */
+export async function getAbout() {
+  return readArticle<{ title: string; subtitle: string }>("articles/about.md")!;
+}
+
 /** 天梯數據，由 scripts 的 sync-ladder 產生。 */
 export const getLadder = cache(
   async () => JSON.parse(readFileSync(join(DATA_DIR, "ladder.json"), "utf8")) as Ladder,
