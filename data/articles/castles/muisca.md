@@ -10,7 +10,12 @@ buildings:
     location: 昆迪博亞高原，哥倫比亞
     text: 穆伊斯卡人住在哥倫比亞安地斯山的高原上，房屋與神廟多用木材和黏土，規模不大。照片是索加莫索的太陽神廟復原建築，不是中世紀留下的原物。
     likeness: 尖錐形的茅草屋頂。
-    # photo: @bohio
+    photo:
+      caption: 索加莫索考古博物館的太陽神廟復原建築
+      author: Aizquier
+      license: CC BY 1.0
+      licenseUrl: https://creativecommons.org/licenses/by/1.0
+      source: https://commons.wikimedia.org/wiki/File:Templo_del_sol.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Muisca architecture」

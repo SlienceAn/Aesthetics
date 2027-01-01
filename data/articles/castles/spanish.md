@@ -11,7 +11,12 @@ buildings:
     built: 主要建於 15 世紀
     text: 建在西班牙中部的小丘上，「mota」就是土丘的意思。城堡以磚砌成，有內外兩道城牆。
     likeness: 最高的方形主塔，四角帶有小塔。
-    # photo: @la-mota
+    photo:
+      caption: 拉莫塔城堡與主塔
+      author: Fernando
+      license: CC BY-SA 4.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+      source: https://commons.wikimedia.org/wiki/File:Castillo_de_la_Mota_2021.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Castle of La Mota」

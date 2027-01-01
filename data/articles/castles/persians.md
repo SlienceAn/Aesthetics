@@ -11,7 +11,12 @@ buildings:
     built: 可追溯到阿契美尼德時期
     text: 位在伊朗東南部的克爾曼省，是世界上最大的泥磚建築。7 到 11 世紀，它位在絲路等商路的交會處，以生產絲綢和棉織品興盛。
     likeness: 土黃色的圓塔、層層升高的城牆，以及最高處的主塔。
-    # photo: @arg-e-bam
+    photo:
+      caption: 巴姆古城的城堡
+      author: Safa.daneshvar
+      license: CC BY-SA 4.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+      source: https://commons.wikimedia.org/wiki/File:010213-Kerman-IMG_0371-2.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Arg-e Bam」「Derafsh Kaviani」

@@ -11,7 +11,12 @@ buildings:
     built: 1239～1250 年
     text: 由神聖羅馬皇帝、西西里國王腓特烈二世興建，建築師是里卡多・達・倫蒂尼，位在西西里東岸。
     likeness: 方正的格局，角落有圓塔，牆面中間也有半圓形的塔。
-    # photo: @castello-ursino
+    photo:
+      caption: 烏爾西諾城堡的圓塔
+      author: Luca Aless
+      license: CC BY-SA 4.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+      source: https://commons.wikimedia.org/wiki/File:Catania_-_Castello_Ursino_03.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Castello Ursino」

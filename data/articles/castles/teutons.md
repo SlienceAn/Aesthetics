@@ -12,7 +12,12 @@ buildings:
     built: 1127 年
     text: 英王亨利一世把城堡交給坎特伯里大主教威廉・德・科貝爾，條件是在那裡興建防禦工事。他建起的主塔高約 34 公尺，是英格蘭最高的主塔。
     likeness: 外形方正，四角有高塔，其中一座是圓的。
-    # photo: @rochester-castle
+    photo:
+      caption: 羅切斯特城堡的主塔
+      author: chuck624
+      license: CC BY-SA 2.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+      source: https://commons.wikimedia.org/wiki/File:Rochester_Castle_keep,_2003.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Rochester Castle」

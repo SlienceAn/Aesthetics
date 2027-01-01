@@ -11,7 +11,12 @@ buildings:
     built: 15 世紀
     text: 位在印加首都庫斯科的北邊，海拔約 3,700 公尺。據西班牙編年史家記下的印加口述歷史，它從帕查庫特克在位時開始興建，由後面兩位皇帝繼續完成。工匠把巨大的石塊切割得緊密貼合，完全不用灰漿。
     likeness: 石牆和梯形大門。
-    # photo: @sacsayhuaman
+    photo:
+      caption: 薩克塞瓦曼的巨石牆
+      author: Diego Delso
+      license: CC BY-SA 4.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+      source: https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n,_Cusco,_Per%C3%BA,_2015-07-31,_DD_05.JPG
   - slug: ruka
     name: 魯卡
     nameEn: Ruka
