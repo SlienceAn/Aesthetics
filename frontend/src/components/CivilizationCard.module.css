@@ -14,7 +14,7 @@
 
 .media {
   position: relative;
-  aspect-ratio: 274 / 171.25;
+  aspect-ratio: 274 / 200;
   overflow: hidden;
   background: linear-gradient(#f7efdb, #ecd9ae);
 }
@@ -27,13 +27,15 @@
   object-fit: contain;
 }
 
-/* 寬度固定，超出的部分從底部裁切，和設計稿相同 */
+/* 整張圖縮放到放得下，靠底部對齊 */
 .castle {
   position: absolute;
-  top: 6px;
+  bottom: 6px;
   left: 8.7%;
-  width: 82.8%;
-  height: auto;
+  width: 82.6%;
+  height: calc(100% - 12px);
+  object-fit: contain;
+  object-position: center bottom;
   filter: drop-shadow(0 10px 14px rgb(74 53 32 / 28%));
 }
 
