@@ -92,6 +92,56 @@
   box-shadow: var(--shadow-card);
 }
 
+.teamBonus {
+  display: flex;
+  justify-content: space-between;
+}
+
+.teamBonus span {
+  flex: none;
+  padding: 0.1875rem 0.625rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+}
+
+@media (min-width: 48rem) {
+  .bonuses .teamBonus {
+    align-items: center;
+    gap: 1rem;
+    background: var(--color-tag);
+    border-left-color: var(--color-accent);
+  }
+
+  .teamBonus span {
+    background: var(--color-surface);
+    border: 1px solid var(--color-ornament);
+    color: var(--color-accent);
+    font-weight: 700;
+    line-height: 1.25rem;
+  }
+}
+
+/* 團隊加成排在最後，補滿那一排剩下的格子 */
+@media (min-width: 56rem) {
+  .teamBonus:nth-child(3n + 1) {
+    grid-column: span 3;
+  }
+
+  .teamBonus:nth-child(3n + 2) {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 48rem) and (max-width: 55.99rem) {
+  .bonuses {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .teamBonus:nth-child(odd) {
+    grid-column: span 2;
+  }
+}
+
 .columns {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -199,10 +249,6 @@
   .top,
   .columns {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .bonuses {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
   }
 }
 
@@ -316,9 +362,7 @@
   }
 
   .bonuses .teamBonus {
-    display: flex;
     align-items: flex-start;
-    justify-content: space-between;
     gap: 0.75rem;
   }
 

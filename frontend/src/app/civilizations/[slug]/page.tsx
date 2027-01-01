@@ -16,7 +16,7 @@ const AGES = { castle: "城堡時代", imperial: "帝王時代" };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = await getCivilization((await params).slug);
   if (!c) notFound();
-  return { title: c.name, description: c.summary ?? c.focus };
+  return { title: c.name, description: c.origin ?? c.focus };
 }
 
 export default async function CivilizationPage({ params }: Props) {
@@ -25,7 +25,6 @@ export default async function CivilizationPage({ params }: Props) {
   const wonder = await getWonderArticle(c.slug);
   const overview = [
     { term: "文明原型", detail: c.origin },
-    { term: "團隊加成", detail: c.teamBonus },
     {
       term: "奇觀",
       detail: wonder ? (
@@ -36,7 +35,6 @@ export default async function CivilizationPage({ params }: Props) {
         (c.wonder ?? "整理中")
       ),
     },
-    { term: "一句話", detail: c.summary },
   ].filter(({ detail }) => detail);
   const symbols = [
     { title: "文明圖徽", image: c.emblem, note: c.emblemNote },
@@ -66,16 +64,14 @@ export default async function CivilizationPage({ params }: Props) {
         </section>
       </div>
 
-      {/* 手機版的文明速覽；團隊加成併入下面的加成清單 */}
+      {/* 手機版的文明速覽 */}
       <section className={`mobile-only ${styles.quick}`} aria-label="文明速覽">
         <p className={styles.quickTags}>
           {[regionLabel(c.region), c.focus].filter(Boolean).map((text) => (
             <span key={text}>{text}</span>
           ))}
         </p>
-        {[c.origin, c.summary].filter(Boolean).map((text) => (
-          <p key={text}>{text}</p>
-        ))}
+        {c.origin && <p>{c.origin}</p>}
         <LadderStrip slug={c.slug} />
         <Link href={`/civilizations/${c.slug}/history`} className={styles.quickWonder}>
           {c.wonderImage && <Image src={c.wonderImage} alt="" width={64} height={64} unoptimized />}
@@ -94,7 +90,7 @@ export default async function CivilizationPage({ params }: Props) {
           {c.bonuses.map((bonus) => (
             <li key={bonus}>{bonus}</li>
           ))}
-          <li className={`mobile-only ${styles.teamBonus}`}>
+          <li className={styles.teamBonus}>
             {c.teamBonus}
             <span>團隊加成</span>
           </li>
