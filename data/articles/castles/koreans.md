@@ -11,7 +11,12 @@ buildings:
     built: 1794～1796 年
     text: 位於首爾南方約 30 公里，由朝鮮國王正祖興建，用來安奉並紀念他的生父思悼世子。城郭環繞水原市中心，有四座大門和兩座水門，1997 年列入世界遺產。
     likeness: 弧形石牆和牆上的樓閣，像華城的大門與甕城。
-    # photo: @hwaseong-fortress
+    photo:
+      caption: 水原華城的華西門與弧形甕城
+      author: OlkhichaAppa（原作 Aditya Kher）
+      license: CC BY 3.0
+      licenseUrl: https://creativecommons.org/licenses/by/3.0
+      source: https://commons.wikimedia.org/wiki/File:Hwaseong_west_gate.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Hwaseong Fortress」

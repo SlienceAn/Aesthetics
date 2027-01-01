@@ -11,7 +11,6 @@ buildings:
     built: 現代
     text: 湖北赤壁市的景區，相傳是赤壁之戰的戰場，裡面的城堡是現代人仿古興建的。
     likeness: 石造城牆、紅褐色瓦頂和門口的雙闕。
-    # photo: @chibi-battlefield
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Battle of Red Cliffs」

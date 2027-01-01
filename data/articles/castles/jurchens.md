@@ -11,7 +11,12 @@ buildings:
     built: 關城主要為明代
     text: 位在北京西北方 50 多公里的山谷中，是從蒙古高原進入北京的重要關口。「居庸」的名稱很早就有，先秦的《呂氏春秋》已把它列為天下險要的關塞之一。
     likeness: 灰磚城牆、弧形甕城和高聳的城樓；旗幟則換成一般認為屬於女真金朝的樣式。
-    # photo: @juyong-pass
+    photo:
+      caption: 居庸關的甕城與城樓
+      author: E2568
+      license: CC0
+      licenseUrl: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+      source: https://commons.wikimedia.org/wiki/File:Juyongguan_12.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Juyong Pass」

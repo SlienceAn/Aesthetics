@@ -11,7 +11,11 @@ buildings:
     location: 拘尸那揭羅，印度
     text: 英國學者珀西・布朗（Percy Brown）依照桑吉大塔上的浮雕，畫出這座城的城門。它是後人想像中的印度古城，不是某座還看得到的建築。
     likeness: 八角形的塔、塔頂階梯狀的城垛，以及牆上的拱形小窗。
-    # photo: @kushinagar-gate
+    photo:
+      caption: 拘尸那揭羅城門的推想復原圖
+      author: Percy Brown
+      license: 公眾領域
+      source: https://commons.wikimedia.org/wiki/File:Conjectural_reconstruction_of_the_main_gate_of_Kusinagara_circa_500_BCE_adapted_from_a_relief_at_Sanchi.jpg
 sources:
   - Age of Empires Series Wiki「Fort (Chronicles)」
   - 維基共享資源「Conjectural reconstruction of the main gate of Kusinagara」

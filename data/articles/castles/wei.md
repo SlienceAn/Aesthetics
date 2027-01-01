@@ -9,9 +9,14 @@ buildings:
     nameEn: Bronze Bird Terrace
     location: 臨漳，河北
     built: 210 年
-    text: 曹操興建的高台，位在他的根據地鄴城西北角。213 年，旁邊又增建金虎台和冰井台，合稱「三台」。
+    text: 曹操興建的高台，位在他的根據地鄴城西北角。213 年，旁邊又增建金虎台和冰井台，合稱「三台」。照片是鄴城博物館的復原模型。
     likeness: 高大的石台、中央的主樓，以及以弧形飛橋連接兩側的樓閣。這些取自現代的復原樣貌。
-    # photo: @bronze-bird-terrace
+    photo:
+      caption: 鄴城博物館的三台復原模型
+      author: Windmemories
+      license: CC BY-SA 4.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+      source: https://commons.wikimedia.org/wiki/File:20250913_Model_of_the_Three_Terraces.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Bronze Bird Terrace」「Ye (Hebei)」

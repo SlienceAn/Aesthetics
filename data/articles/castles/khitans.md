@@ -11,7 +11,12 @@ buildings:
     built: 1032 年
     text: 位在內蒙古西部的居延海附近，在党項人建立的西夏統治下繁榮起來。《馬可波羅遊記》裡的「亦集乃城」就是這裡。
     likeness: 厚重的白色城牆，以及牆上的覆缽式白塔。
-    # photo: @khara-khoto
+    photo:
+      caption: 黑水城的城牆與白塔（裁切自原照片）
+      author: Fandorine1959
+      license: CC BY-SA 3.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+      source: https://commons.wikimedia.org/wiki/File:Khara-khoto.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Khara-Khoto」

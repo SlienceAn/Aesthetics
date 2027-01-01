@@ -12,7 +12,12 @@ buildings:
     built: 約西元前 325～315 年
     text: 奧德里西亞國王塞夫特斯三世建立的首都，1948 年興建水庫時被發現，挖掘後沉入水底。
     likeness: 城牆和塔樓像一篇城防研究論文附的復原圖。
-    # photo: @seuthopolis
+    photo:
+      caption: 伊斯克拉博物館的塞夫托波利斯模型
+      author: Galileo01
+      license: CC BY 4.0
+      licenseUrl: https://creativecommons.org/licenses/by/4.0
+      source: https://commons.wikimedia.org/wiki/File:Seuthopolis_model_in_Iskra_museum.jpg
   - slug: sveshtari-tomb
     name: 斯維什塔里古墓
     nameEn: Thracian Tomb of Sveshtari
@@ -20,7 +25,12 @@ buildings:
     built: 西元前 3 世紀
     text: 色雷斯人的石造古墓，1982 年發現，1985 年列入世界遺產。
     likeness: 牆上的飾帶，取自古墓入口的裝飾。
-    # photo: @sveshtari-tomb
+    photo:
+      caption: 斯維什塔里古墓的入口
+      author: Interact-Bulgaria
+      license: CC BY-SA 4.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+      source: https://commons.wikimedia.org/wiki/File:Thomb-Sveshtari.jpg
 sources:
   - Age of Empires Series Wiki「Fort (Chronicles)」
   - 維基百科「Seuthopolis」「Thracian tomb of Sveshtari」

@@ -12,7 +12,6 @@ buildings:
     built: 約西元前 4 世紀末
     text: 一座圓形的大理石塔，用石塊直接堆疊，沒有灰泥。塔在納克索斯島東南部的山區，不在馬其頓本土。
     likeness: 圓形的塔身，以及用大塊石頭一層層疊起的牆。
-    # photo: @cheimarros-tower
 sources:
   - Age of Empires Series Wiki「Fort (Chronicles)」
   - 希臘旅遊網（GTP）「Pyrgos Chimarrou」

@@ -23,7 +23,12 @@ buildings:
     location: 智利與阿根廷南部
     text: 馬普切人的傳統住宅，屋頂鋪著厚厚的茅草。
     likeness: 上方的茅草屋。
-    # photo: @ruka
+    photo:
+      caption: 智利的馬普切傳統住宅
+      author: order_242
+      license: CC BY-SA 2.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+      source: https://commons.wikimedia.org/wiki/File:Ruka_(14670454404).jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Sacsayhuamán」

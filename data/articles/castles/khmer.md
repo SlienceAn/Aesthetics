@@ -11,7 +11,12 @@ buildings:
     built: 10 世紀末
     text: 位在吳哥城的王宮圍牆內，是一座印度教神廟，由蘇利耶跋摩一世完成。頂端原本有一座塔，四周環繞著迴廊。
     likeness: 層層往上收的石造基座，四面有陡峭的階梯。
-    # photo: @phimeanakas
+    photo:
+      caption: 空中宮殿的三層石造基座
+      author: dalbera
+      license: CC BY 2.0
+      licenseUrl: https://creativecommons.org/licenses/by/2.0
+      source: https://commons.wikimedia.org/wiki/File:Phimeanakas_(Angkor_Thom)_(6832283805).jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Phimeanakas」

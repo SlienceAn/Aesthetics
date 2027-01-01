@@ -10,7 +10,12 @@ buildings:
     location: 西蘇門答臘，印尼
     text: 意思是「大屋」，是蘇門答臘西部米南佳保人的傳統住宅，用木頭建造。
     likeness: 大幅彎曲的屋頂，兩端高高翹起，層層相疊。下方的石造底座是遊戲加上的。
-    # photo: @rumah-gadang
+    photo:
+      caption: 米南佳保的傳統大屋
+      author: MichaelJLowe
+      license: CC BY-SA 2.5
+      licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
+      source: https://commons.wikimedia.org/wiki/File:Rumah_Gadang.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Rumah gadang」

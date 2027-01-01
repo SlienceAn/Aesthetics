@@ -8,9 +8,14 @@ buildings:
     nameEn: Theodor de Bry
     location: 巴西沿岸
     built: 16 世紀的圖像
-    text: 特奧多爾・德・布里是 16 世紀的版畫家，以描繪歐洲人探索美洲的圖像聞名。他筆下的圖皮村落，用木柵欄圍住茅草屋。
+    text: 特奧多爾・德・布里是 16 世紀的版畫家，以描繪歐洲人探索美洲的圖像聞名。他筆下的圖皮村落，用木柵欄圍住茅草屋。照片是施塔登時代較早的木刻版畫，畫的也是這種村落。
     likeness: 一圈圈削尖的木樁圍住茅草屋，就是圖皮人的防禦方式。
-    # photo: @tupinamba-village
+    photo:
+      caption: 施塔登時代的圖皮南巴村落木刻版畫
+      author: 佚名（可能是漢斯・施塔登）
+      license: CC BY-SA 4.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+      source: https://commons.wikimedia.org/wiki/File:Aldeia_Tupinamb%C3%A1_na_%C3%A9poca_de_Hans_Staden.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Theodor de Bry」「Hans Staden」

@@ -11,7 +11,12 @@ buildings:
     built: 11 世紀
     text: 基輔城牆的主城門，建於智者雅羅斯拉夫在位的時期，名稱可能仿自君士坦丁堡的金門。照片是 1982 年重建的樣子。
     likeness: 石造拱門與兩側的牆體。
-    # photo: @golden-gate-kyiv
+    photo:
+      caption: 1982 年重建的基輔金門
+      author: Nick Grapsy
+      license: CC BY-SA 4.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+      source: https://commons.wikimedia.org/wiki/File:Golden_Gate,_Kyiv.jpg
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Golden Gate, Kyiv」

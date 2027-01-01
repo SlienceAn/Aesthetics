@@ -23,7 +23,11 @@ buildings:
     built: 11 世紀
     text: 官方介紹提到，遊戲城堡的外觀來自貝葉掛毯。掛毯上的貝葉城有座圓頂建築，立在土丘上。
     likeness: 中央的大圓頂，以及底下的土丘。
-    # photo: @bayeux-tapestry
+    photo:
+      caption: 貝葉掛毯第 22 幕中的貝葉城（裁切自原照片）
+      author: Université de Caen Normandie、CNRS、ENSICAEN
+      license: 公眾領域
+      source: https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_Scene_22_(cropped).png
 sources:
   - Age of Empires Series Wiki「Castle」
   - 維基百科「Burh」「Bayeux Tapestry」「Anglo-Saxon architecture」
