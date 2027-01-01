@@ -53,6 +53,92 @@
       "minLength": 1,
       "description": "文章開頭的提示"
     },
+    "buildings": {
+      "type": "array",
+      "minItems": 2,
+      "description": "城堡混合多座真實建築時填寫，頁面會條列並逐座介紹",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "slug",
+          "name",
+          "location",
+          "text"
+        ],
+        "properties": {
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "照片檔名，也是頁面錨點"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nameEn": {
+            "type": "string",
+            "minLength": 1
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1
+          },
+          "built": {
+            "type": "string",
+            "minLength": 1,
+            "description": "建造年代"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "description": "介紹"
+          },
+          "likeness": {
+            "type": "string",
+            "minLength": 1,
+            "description": "遊戲裡像的地方；看不出來時省略"
+          },
+          "photo": {
+            "type": "object",
+            "description": "現實建築的照片，圖片放在 frontend/public/images/castle-photos/<建築 slug>.webp",
+            "additionalProperties": false,
+            "required": [
+              "caption",
+              "author",
+              "license",
+              "source"
+            ],
+            "properties": {
+              "caption": {
+                "type": "string",
+                "minLength": 1,
+                "description": "照片說明"
+              },
+              "author": {
+                "type": "string",
+                "minLength": 1,
+                "description": "攝影者"
+              },
+              "license": {
+                "type": "string",
+                "minLength": 1,
+                "description": "授權，例如 CC BY-SA 4.0"
+              },
+              "licenseUrl": {
+                "type": "string",
+                "pattern": "^https://"
+              },
+              "source": {
+                "type": "string",
+                "pattern": "^https://",
+                "description": "照片來源頁"
+              }
+            }
+          }
+        }
+      }
+    },
     "sources": {
       "type": "array",
       "minItems": 1,

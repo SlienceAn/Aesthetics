@@ -49,6 +49,12 @@
   font-size: 0.8125rem;
 }
 
+.lead {
+  margin: 0.875rem 0 0;
+  font-size: 1.03125rem;
+  line-height: 1.9;
+}
+
 .note {
   display: flex;
   gap: 0.625rem;

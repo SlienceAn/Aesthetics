@@ -73,6 +73,7 @@ pnpm sync-ladder
 | --- | --- |
 | 奇觀歷史 | `data/articles/wonders/<文明>.md` |
 | 城堡考究 | `data/articles/castles/<文明>.md` |
+| 城堡用到的建築照片 | `frontend/public/images/castle-photos/<建築>.webp` |
 | 修道院圖鑑 | `data/monasteries/<風格>.md` |
 | 奇觀圖、城堡圖、紋章 | `frontend/public/images/{wonders,castles,crests}/<文明>.webp` |
 | 網站圖示 | `frontend/src/app/icon.svg`（另有 `favicon.ico`、`apple-icon.png`） |

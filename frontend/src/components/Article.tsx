@@ -17,7 +17,7 @@ type Props = {
   /** 標題和正文之間的圖片或提示 */
   lead?: React.ReactNode;
   /** 沒有 html 的章節顯示「整理中」 */
-  sections: (Omit<ArticleSection, "html"> & { html?: string })[];
+  sections: (Omit<ArticleSection, "label" | "html"> & { label?: string; html?: string })[];
   sources?: string[];
   sourcesLabel?: string;
   /** 正文之後、出處之前的內容 */
@@ -75,10 +75,10 @@ export function Article({
   );
 }
 
-export function SectionHeading({ label, title }: { label: string; title: string }) {
+export function SectionHeading({ label, title }: { label?: string; title: string }) {
   return (
     <h2 className={styles.heading}>
-      <span>{label}</span> {title}
+      {label && <span>{label}</span>} {title}
     </h2>
   );
 }

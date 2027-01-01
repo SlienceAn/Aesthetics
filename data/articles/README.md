@@ -8,6 +8,8 @@
 
 `wonders/` 的 `photo` 是現實建築的照片，填了頁面才會出現「遊戲／現實」切換。圖片放在 `frontend/public/images/wonder-photos/<文明 slug>.webp`，說明、攝影者、授權與來源寫在 `photo` 裡，兩者要一起有。修道院的 `photo` 寫法相同，圖片放在 `frontend/public/images/monastery-photos/<風格 slug>.webp`。
 
+`castles/` 混合多座真實建築時填 `buildings`，頁面左邊會條列、右邊逐座介紹，內文只寫補充的章節。每座的 `photo` 寫法同上，圖片放在 `frontend/public/images/castle-photos/<建築 slug>.webp`。
+
 開頭 `---` 之間是欄位（格式見 `data/schema/`），後面是 Markdown 內文：
 
 - `## 標題` 是一節，會自動編號（一、二、三…）並列入章節導覽

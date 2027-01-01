@@ -47,14 +47,19 @@ const readDir = <T>(dir: string) =>
     .filter((file) => file.endsWith(".yaml"))
     .map((file) => read<T>(`${dir}/${file}`));
 
+type PhotoKind = "wonder-photos" | "monastery-photos" | "castle-photos";
+
 /** 圖片放在 public/images/<kind>/<slug>.webp；檔案不存在時回傳 undefined。 */
-function findImage(kind: "castles" | "crests" | "wonders" | "wonder-photos" | "monasteries" | "monastery-photos", slug: string) {
+function findImage(
+  kind: "castles" | "crests" | "wonders" | "monasteries" | PhotoKind,
+  slug: string,
+) {
   const path = `/images/${kind}/${slug}.webp`;
   return existsSync(join(process.cwd(), "public", path)) ? path : undefined;
 }
 
 /** 欄位與圖片都有時才顯示照片。 */
-function withImage(photo: Photo | undefined, kind: "wonder-photos" | "monastery-photos", slug: string) {
+function withImage(photo: Photo | undefined, kind: PhotoKind, slug: string) {
   const image = findImage(kind, slug);
   return photo && image ? { ...photo, image } : undefined;
 }
@@ -141,7 +146,16 @@ export async function getWonderArticle(slug: string) {
 
 /** 尚未撰寫時回傳 null。 */
 export async function getCastleArticle(slug: string) {
-  return readArticle<CastleArticle>(`articles/castles/${slug}.md`);
+  const article = readArticle<CastleArticle>(`articles/castles/${slug}.md`);
+  return (
+    article && {
+      ...article,
+      buildings: article.buildings?.map((building) => ({
+        ...building,
+        photo: withImage(building.photo, "castle-photos", building.slug),
+      })),
+    }
+  );
 }
 
 /** 其他有座標的奇觀，顯示在奇觀位置地圖上。 */

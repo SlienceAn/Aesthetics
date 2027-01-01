@@ -35,7 +35,7 @@ export type WonderMapData = {
   places?: Place[];
 };
 
-/** 現實建築照片的說明與授權，圖片在 public/images/ 的 wonder-photos 與 monastery-photos */
+/** 現實建築照片的說明與授權，圖片在 public/images/ 的 wonder-photos、monastery-photos 與 castle-photos */
 export type Photo = {
   caption: string;
   author: string;
@@ -56,6 +56,18 @@ export type WonderArticle = {
   sources: string[];
 };
 
+/** 城堡混合的其中一座真實建築 */
+export type CastleBuilding = {
+  slug: string;
+  name: string;
+  nameEn?: string;
+  location: string;
+  built?: string;
+  text: string;
+  likeness?: string;
+  photo?: Photo & { image: string };
+};
+
 export type CastleArticle = {
   name: string;
   nameEn?: string;
@@ -66,6 +78,7 @@ export type CastleArticle = {
   overview?: string;
   intro?: string;
   note?: string;
+  buildings?: CastleBuilding[];
   sources: string[];
 };
 

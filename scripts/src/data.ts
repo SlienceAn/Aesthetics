@@ -183,13 +183,24 @@ export function loadData() {
     ["wonders", "wonder-article.schema.json"],
     ["castles", "castle-article.schema.json"],
   ]) {
-    const validate = compile<{ photo?: object }>(schema);
+    const validate = compile<{
+      photo?: object;
+      buildings?: { slug: string; photo?: object }[];
+    }>(schema);
     for (const file of readdirSync(join(DATA_DIR, "articles", dir)).sort()) {
       const path = `articles/${dir}/${file}`;
       const article = readYaml(path, validate, errors, ".md");
       const slug = basename(file, ".md");
       if (!civSlugs.has(slug)) errors.push(`${path}: 找不到對應的文明`);
-      if (!article || dir !== "wonders") continue;
+      if (!article) continue;
+      const buildings = article.buildings ?? [];
+      if (new Set(buildings.map((b) => b.slug)).size !== buildings.length) {
+        errors.push(`${path}: buildings 的 slug 重複`);
+      }
+      for (const b of buildings) {
+        checkPhoto(path, b.photo, `images/castle-photos/${b.slug}.webp`, errors);
+      }
+      if (dir !== "wonders") continue;
       checkPhoto(path, article.photo, `images/wonder-photos/${slug}.webp`, errors);
     }
   }
