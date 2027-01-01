@@ -78,6 +78,7 @@
   display: flex;
   align-items: center;
   gap: 0.875rem;
+  min-width: 0;
   margin-left: auto;
 }
 
@@ -86,6 +87,7 @@
   align-items: center;
   gap: 0.5rem;
   width: 14.375rem;
+  min-width: 0;
   height: 2.5rem;
   padding: 0 1rem;
   background: var(--color-surface);
