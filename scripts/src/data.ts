@@ -175,11 +175,17 @@ export function loadData() {
     ["wonders", "wonder-article.schema.json"],
     ["castles", "castle-article.schema.json"],
   ]) {
-    const validate = compile<object>(schema);
+    const validate = compile<{ photo?: object }>(schema);
     for (const file of readdirSync(join(DATA_DIR, "articles", dir)).sort()) {
       const path = `articles/${dir}/${file}`;
-      readYaml(path, validate, errors, ".md");
-      if (!civSlugs.has(basename(file, ".md"))) errors.push(`${path}: 找不到對應的文明`);
+      const article = readYaml(path, validate, errors, ".md");
+      const slug = basename(file, ".md");
+      if (!civSlugs.has(slug)) errors.push(`${path}: 找不到對應的文明`);
+      if (!article || dir !== "wonders") continue;
+      const photo = `images/wonder-photos/${slug}.webp`;
+      const hasFile = existsSync(join(PUBLIC_DIR, photo));
+      if (article.photo && !hasFile) errors.push(`${path}: 有 photo 但缺少 public/${photo}`);
+      if (!article.photo && hasFile) errors.push(`${path}: 有 public/${photo} 但缺少 photo 欄位`);
     }
   }
 

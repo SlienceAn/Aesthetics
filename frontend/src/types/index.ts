@@ -35,6 +35,15 @@ export type WonderMapData = {
   places?: Place[];
 };
 
+/** 現實建築照片的說明與授權，圖片在 public/images/wonder-photos/<文明 slug>.webp */
+export type WonderPhoto = {
+  caption: string;
+  author: string;
+  license: string;
+  licenseUrl?: string;
+  source: string;
+};
+
 export type WonderArticle = {
   name: string;
   nameEn: string;
@@ -43,6 +52,7 @@ export type WonderArticle = {
   location: string;
   built: string;
   caption?: string;
+  photo?: WonderPhoto;
   sources: string[];
 };
 

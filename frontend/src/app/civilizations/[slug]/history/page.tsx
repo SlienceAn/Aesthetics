@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Article } from "@/components/Article";
 import layout from "@/components/ArticleLayout.module.css";
 import { ChapterDock } from "@/components/ChapterDock";
 import { TableOfContents } from "@/components/TableOfContents";
+import { WonderFigure } from "@/components/WonderFigure";
 import { WonderMap, WonderMapPlaceholder } from "@/components/WonderMap";
 import { getCivilization, getOtherWonderPlaces, getWonderArticle } from "@/lib/data";
 import styles from "./page.module.css";
@@ -48,16 +48,13 @@ export default async function HistoryPage({ params }: Props) {
           ]
         }
         lead={
-          <figure className={styles.figure}>
-            {c.wonderImage ? (
-              <>
-                <Image src={c.wonderImage} alt="遊戲中的奇觀" width={346} height={318} unoptimized />
-                <figcaption>{article?.caption ?? "遊戲中的奇觀渲染圖"}</figcaption>
-              </>
-            ) : (
-              <p>奇觀圖片整理中</p>
-            )}
-          </figure>
+          <WonderFigure
+            title={article?.name ?? c.wonder ?? "奇觀"}
+            location={article?.location}
+            gameImage={c.wonderImage}
+            gameCaption={article?.caption}
+            photo={article?.photo}
+          />
         }
         sections={sections}
         sources={article?.sources}

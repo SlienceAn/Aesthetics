@@ -6,6 +6,12 @@ status: 使用中 · 世界遺產
 location: 埃迪爾內，土耳其
 built: 1568～1575 年
 caption: 遊戲中的奇觀圖。大圓頂四角立著四座細長的宣禮塔。
+photo:
+  caption: 塞利米耶清真寺外觀，中央大圓頂被四座宣禮塔圍住。
+  author: Dosseman
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  source: https://commons.wikimedia.org/wiki/File:Selimiye_Mosque_025.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Selimiye Mosque, Edirne」

@@ -6,6 +6,12 @@ status: 使用中 · 世界遺產
 location: 奈良，日本
 built: 752 年大佛開光，現存大佛殿 1709 年
 caption: 遊戲中的奇觀圖。兩層大屋頂的大佛殿，前方立著燈籠。
+photo:
+  caption: 東大寺大佛殿正面，前方是一座八角燈籠。
+  author: Wiiii
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Kon-d%C5%8D.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - 維基百科「Tōdai-ji」「Historic Monuments of Ancient Nara」

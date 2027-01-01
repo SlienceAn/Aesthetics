@@ -6,6 +6,12 @@ status: 保存完好 · 持續使用中
 location: 沙特爾，法國
 built: 1194～1220 年（主要工程）
 caption: 遊戲中的奇觀渲染圖。兩座尖塔幾乎相同，真正的沙特爾則是一高一矮、樣式不同。
+photo:
+  caption: 沙特爾主教座堂外觀，兩座尖塔一高一矮。
+  author: Honge，MathKnight 修圖
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  source: https://commons.wikimedia.org/wiki/File:Chartres-Cathedral.jpg
 sources:
   - Age of Empires Series Wiki「Wonder」
   - UNESCO World Heritage Centre「Chartres Cathedral」

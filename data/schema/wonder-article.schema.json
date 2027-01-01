@@ -44,6 +44,43 @@
       "minLength": 1,
       "description": "圖片說明"
     },
+    "photo": {
+      "type": "object",
+      "description": "現實建築的照片，圖片放在 frontend/public/images/wonder-photos/<文明 slug>.webp",
+      "additionalProperties": false,
+      "required": [
+        "caption",
+        "author",
+        "license",
+        "source"
+      ],
+      "properties": {
+        "caption": {
+          "type": "string",
+          "minLength": 1,
+          "description": "照片說明"
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1,
+          "description": "攝影者"
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1,
+          "description": "授權，例如 CC BY-SA 4.0"
+        },
+        "licenseUrl": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "source": {
+          "type": "string",
+          "pattern": "^https://",
+          "description": "照片來源頁"
+        }
+      }
+    },
     "sources": {
       "type": "array",
       "minItems": 1,

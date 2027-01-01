@@ -47,7 +47,7 @@ const readDir = <T>(dir: string) =>
     .map((file) => read<T>(`${dir}/${file}`));
 
 /** 圖片放在 public/images/<kind>/<slug>.webp；檔案不存在時回傳 undefined。 */
-function findImage(kind: "castles" | "crests" | "wonders" | "monasteries", slug: string) {
+function findImage(kind: "castles" | "crests" | "wonders" | "wonder-photos" | "monasteries", slug: string) {
   const path = `/images/${kind}/${slug}.webp`;
   return existsSync(join(process.cwd(), "public", path)) ? path : undefined;
 }
@@ -127,7 +127,10 @@ export async function getNeighbors(slug: string) {
 
 /** 尚未撰寫時回傳 null。 */
 export async function getWonderArticle(slug: string) {
-  return readArticle<WonderArticle>(`articles/wonders/${slug}.md`);
+  const article = readArticle<WonderArticle>(`articles/wonders/${slug}.md`);
+  const image = findImage("wonder-photos", slug);
+  if (!article) return null;
+  return { ...article, photo: article.photo && image ? { ...article.photo, image } : undefined };
 }
 
 /** 尚未撰寫時回傳 null。 */
