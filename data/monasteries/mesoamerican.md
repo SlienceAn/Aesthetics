@@ -1,5 +1,5 @@
 ---
-order: 16
+order: 17
 name: 中美洲
 nameEn: Palenque Sun Temple
 category: americas

@@ -12,7 +12,6 @@ civilizations:
   - franks
   - goths
   - teutons
-  - vikings
 location: 諾曼第，法國
 subtitle: 厚牆、半圓拱與圓錐塔頂的石造教堂
 sources:

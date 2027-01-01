@@ -1,5 +1,5 @@
 ---
-order: 17
+order: 18
 name: 南美洲
 nameEn: Machu Picchu Sun Temple
 category: americas
